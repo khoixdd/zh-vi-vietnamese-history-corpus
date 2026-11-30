@@ -1,0 +1,17 @@
+— 253 —
+
+Viên nào mỗi thành được 13, 14, 15 điểm, thì cho trúng Đệ.nhị-giáp Tiến-sĩ-xuất-thân (Hoàng-giáp).
+
+Viên nào mỗi thành được 10 điểm hoặc 11, 12 điểm, thì cho trúng Đệ.tam-giáp đồng Tiến-sĩ-xuất-thân (Tiến-sĩ).
+
+Viên nào mỗi thành được tự 7 điểm đến 9 điểm, thì đặt vào hạng Phó-bảng.
+
+Cách cộng chia điểm như sau :
+
+Đã linh thi Hội kỳ đệ-nhất 12 điểm, kỳ đệ-nhị 18 điểm, kỳ đệ-tam không điểm, kỳ đệ-tứ 14 điểm, thế là : 3 kỳ cộng 44 điểm, kỳ Điện-thi 1 điểm, được thêm 1 điểm. Hợp cộng 46 điểm, chia làm 6 thành, mỗi thành được 7 điểm thừa 4. Là hạng Phó-bảng.
+
+Quyền nào kỳ đệ nhất 15 điểm, kỳ đệ nhị không điểm, kỳ đệ tam 15 điểm, kỳ đệ tứ 10 điểm, kỳ chữ Pháp lấy số lẻ được 1 điểm, thế là 41 điểm, kỳ Điện-thi 5 điểm, được thêm 5 điểm. Hợp cộng 51 điểm, chia làm 6 thành, mỗi thành được 8 điểm thừa 3 điểm. Cũng là Phó-bảng.
+
+Quyền nào thi Hội kỳ đệ-nhất 15 điểm, kỳ đệ-nhị 13 điểm, kỳ đệ-tam 12 điểm, kỳ đệ-tứ 10 điểm, thế là 4 kỳ 50 điểm, kỳ Điện-thi 6 điểm, thêm 6 điểm. Hợp cộng 62 điểm, chia làm 6 thành, mỗi thành được 10 điểm thừa 2 điểm. Là trúng Tam-giáp-đồng-Tiến-sĩ.
+
+Quyền nào thi Hội kỳ đệ-nhất 18 điểm, kỳ đệ-nhị 14 điểm, kỳ đệ-tam 15 điểm, kỳ đệ-tứ bất-cập, kỳ chữ Pháp lấy số lẻ được 8 điểm, thế là 55 điểm, kỳ Điện-thi 12 điểm, thêm 12 điểm: Hợp cộng 79 điểm, chia làm 6 thành, mỗi thành được 13 điểm thừa 2 điểm. Là trúng Nhị-giáp

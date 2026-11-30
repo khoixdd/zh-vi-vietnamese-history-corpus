@@ -1,0 +1,164 @@
+stt	dong	dieu_muc	kieu	han	viet	loi	ghi_chu_kiem
+1	5	2.2	1-1	二曰謀大逆，謂謀毀宗廟、山陵及宮闕。	2. Mưu đại nghịch, là mưu phá hủy tông miếu, lăng tẩm và cung điện nhà vua.	OK	
+2	11	2.8	1-1	八曰不睦，謂謀殺及賣緦麻以上親，毆告夫及大功以上尊長、小功尊屬。	8. Bất mục, là giết hay đem bán những người trong họ từ hàng phải để tang 3 tháng trở lên, đánh đập và tố cáo chồng, cùng những họ hàng từ tiểu công trở lên.	OK	
+3	16	3.3	1-1	三曰議賢，謂有大德行。	3. Nghị hiền, là những người có đức hạnh lớn.	OK	
+4	40	15.1	1-1	諸流徒人在道而會赦者，並赦，依律逃亡者不赦。	Những người bị tội đồ, lưu, còn đang trên đường giải đi mà gặp dịp ân xá, thì cũng được ân xá theo luật, kẻ nào trốn thì không được ân xá.	OK	
+5	41	16.1	1-1	諸年七十以上、十五以下及廢疾（謂癡瘂、侏儒、腰脊折、壹肢廢），犯流罪以下聽贖，其犯十惡不用此律。	Những người từ 70 tuổi trở lên, 15 tuổi trở xuống cùng những người bị phế tật, phạm từ tội lưu trở xuống đều cho chuộc bằng tiền, phạm tội thập ác thì không theo luật này.	OK	
+6	56	19.1	1-1	諸盜人取財物而於財主首露者，與經官司自首同。	Phàm ăn trộm tài vật của người mà sau lại tự thú với người mất của, thì cũng coi như là thú ở cửa quan.	OK	
+7	62	22.2	1-1	其蔭官子未命爵品，倣蔭爵例減壹等。	Còn các quan viên được tập ấm mà chưa có tước phẩm gì, thì cũng được ấm lệ mà giảm một bậc.	OK	
+8	89	34.4	1-1	南策上下、新興下、烘下等路限拾叁日。	Các lộ Nam Sách Thượng Hạ, Tân Hưng Hạ, Hồng Hạ hạn 13 ngày.	OK	
+9	90	34.5	1-1	歸化、宣光、沱江、諒江等路限拾五日；諒山、太原、安邦、清化、演州限叁拾日；乂安限肆拾日。	Các lộ Quy Hóa, Tuyên Quang, Đà Giang, Lạng Giang hạn 15 ngày; Lạng Sơn, Thái Nguyên, An Bang, Thanh Hóa, Diễn Châu hạn 30 ngày; Nghệ An hạn 40 ngày.	OK	
+10	97	37.2	1-1	若一罪先發，未經論決，而餘罪後發，亦從發法。	Nếu tội phát hiện trước chưa định, mà tội sau lại phát hiện ra thì cứ theo hai tội cùng phát hiện mà xử án, kể tang vật mà định tội.	ADDITION	câu Việt gồm cả vế 以贓致罪 của cặp sau → đã gộp 1-n
+11	107	43.2	1-1	雖職非統典，臨時監守，亦是。	Tuy chức không phải là quan chánh (thống điển) nhưng tạm thời coi việc (giám chủ) cũng là quan chánh.	OK	
+12	112	45.3	1-1	於其弟子，與兄弟之子同。	Đối với học trò cũng như con anh em.	OK	
+13	118	46.6	1-1	流遠州，杖壹百。	Tội lưu đến châu xa, thì đánh 100 trượng.	OK	
+14	119	47.1	1-1	諸犯罪罪名雖同，而故意與過誤則別，必審其輕重加減，不拘常律，以協刑典「宥過無大，刑故無小」之意。	Những người phạm tội, tuy cùng tội danh, nhưng phải phân biệt tội vì lầm lỡ hay cố ý, phải xét tội nặng nhẹ mà thêm bớt, không nên câu nệ để hợp với ý nghĩa việc xét xử hình án: “Tha người lầm lỡ không kể tội nặng, bắt tội người cố ý không kể tội nhẹ”.	OK	
+15	120	48.1	1-n	諸以貶罰徒流死論者，量其所犯加減（如隱奴婢之類，審其所隱之人原犯罪係大逆妻子，則以隱大逆妻子論；餘各量所犯別論；諸條並倣此）。	Lượng xét những tội biếm, phạt, đồ, lưu, xử tử mà thêm bớt tùy theo sự can phạm (như việc giấu giếm nô tỳ, nên xét những kẻ được giấu ấy nếu đã phạm tội là vợ con kẻ đại nghịch thì luận theo tội giấu vợ con kẻ đại nghịch. Ngoài ra thì xét tội xử riêng. Các trường hợp khác đều theo như thế).	OK	
+16	132	51.5	1-1	守門不覺，減貳等。	Người giữ cửa không biết thì giảm tội hai bậc.	OK	
+17	137	52.1	1-1	諸越殿垣者，斬；禁垣，絞；皇城，流遠州；京城（謂大羅城），徒犒丁。	Người trèo qua tường điện bị xử tội chém, trèo qua tường cấm xử tôi giảo, trèo qua hoàng thành phải đày đi châu xa; trèo qua kinh thành xử tội đồ làm khao đinh.	OK	
+18	155	56.5	1-1	如失檢者，督察官、警邏官減本罪貳；故縱者，與同罪。	Nếu quan đốc sát, quan tuần canh kiểm soát không chặt chẽ, thì tội nhẹ hơn người trốn tránh hai bậc, nếu cố ý dung túng thì xử tội như đối với ngưòi trốn tránh.	OK	
+19	193	75.3	1-1	路縣鎮官故縱，與同罪；失覺，以貶罰論。	Quan lộ, huyện, trấn cố ý dung túng thì cùng một tội, vô tình không biết thì bị xử tội biếm hay phạt.	OK	
+20	198	76.5	1-1	失覺，以貶罰論。	Nếu không biết thì bị biếm hay phạt.	OK	
+21	200	77.2	1-1	若以鐵林及生金、桂皮、真珠、象牙賣與外方商船者，貶叁資。	Nếu đem gỗ lim, vàng sống, vỏ quế, trân châu, ngà voi bán cho thuyền buôn nước ngoài, thì bị xử tội biếm ba tư.	OK	
+22	217	80.1	1-1	諸奉使外方及人使入國而私通語言者（方問羅肩劉周謝人私通語言者亦同），及受財而漏泄本國事情者，並斬；使副及管押同行人員知而故縱，與同罪；不覺者，論減。	Sứ thần đi sứ nước ngoài, hay sứ thần nước ngoài vào trong nước, mà trò chuyện riêng (nhân dân dọc đường mà thông đồng riêng tư cũng đồng tội) hoặc lấy của hối lộ mà tiết lộ công việc nước nhà thì đều phải tội chém, các vị chánh phó sứ cùng các nhân viên cùng đi, biết mà cố ý dung túng thì cũng cùng một tội, nếu không biết thì được giảm tội.	OK	
+23	222	85.1	1-1	諸主司見宮殿城闕頹圮，若輦路橋梁損壞而不奏聞，及有旨修繕而不完固者，各貶壹資，失所掌；妨車馬者，加貳等。	Các chủ ty thấy cung điện, cửa thành hư hỏng hay là đường xe vua đi, cầu cống đổ nát mà không tâu trình, khi có chiếu chỉ vua sai sửa chữa mà lại không sửa cho bền chắc, thì đều phải biếm một tư và bãi chức; để tổn hại đến xa giá thì xử nặng thêm hai bậc.	OK	
+24	229	89.3	1-1	賞告者依輕重。	Người cáo giác được thưởng tùy theo việc lớn nhỏ.	OK	
+25	289	114.1	1-1	諸主司私借乘輿服御物，若借人及借之者，各以流死論。	Người chủ ty coi giữ những xe hiệu và đồ ngự dụng mà dám mượn riêng để dùng, hoặc là giấu giếm rồi đem cho người mượn, thì người giữ đồ cùng người mượn đều phải tội lưu, hay tội chết.	OK	
+26	298	119.1	1-1	諸稽緩制書者，壹日笞伍拾（謂制、敕、符、移之類皆是），叁日加壹等，罪止徒犒丁；其官文書（謂詣司公幹帖別）稽程者，壹日笞叁拾，叁日加壹等，罪止貶壹資。	Để chậm trễ những chiếu, chế, sắc chỉ không ban ngay ra, chậm một ngày thì phạt 50 roi, 3 ngày thêm một bậc, chỉ đến tội đồ làm khao đinh; để chậm trễ những công văn (là các giấy tờ về việc quan) một ngày thì phạt 30 roi, 3 ngày tăng thêm một bậc, chỉ đến tội biếm một tư.	OK	
+27	299	120.1	1-1	諸差公出幹體察事務，而回奏及上簿不以實者，以貶徒論；若親愛讐怨，依事情輕重論加；有受財者，加貳等。	Viên quan sai đi công cán, xem xét việc gì khi về tâu trình không đúng sự thực thì phải tội biếm hay đồ; nếu vì tình thân hay thù oán mà cố ý làm sai sự thực thì sẽ chiếu theo sự tình nặng nhẹ mà tăng thêm tội; nếu ăn tiền hối lộ thì xử tội tăng thêm hai bậc.	OK	
+28	301	121.2	1-1	外軍務者，別論。	Về việc quân thì lại xử khác.	OK	
+29	304	123.2	1-1	轉受者，減等。	Vì người khác truyền đạt lại cho mà thảo sai thì được giảm tội một bậc.	OK	
+30	305	124.1	1-1	諸制書有誤，不卽奏聞，輒改定者，杖捌拾。	Thấy trong chế thư có chỗ sai lầm, không tâu ngay mà tự ý sửa lại thì xử phạt 80 trượng.	OK	
+31	308	125.3	1-1	卽為名字觸犯，係故意者，以流死論。	Người nào cố ý đặt tên chính hay tên tự phạm vào chữ húy thì xử tội lưu, tội tử hình.	OK	
+32	311	127.1	1-1	諸上書言議先朝而涉譏訕者，徒種田兵；口對者，杖陸拾，貶貳資。	Dâng thư nói đến triều vua trước, lại cố ý chê bai thì phải tội đồ làm chủng điền binh, nếu nói miệng thì xử phạt 60 trượng, biếm hai tư.	OK	
+33	315	130.2	1-1	喪中而釋服從吉，若忘哀作樂，貶貳資。	Trong khi có tang mà bỏ đồ tang mặc đồ thường mà vui chơi đàn hát thì biếm hai tư.	OK	
+34	321	133.1	1-1	諸作匿名書犯國家大事者，斬；非大事者，流遠州；家產並沒官；告者賞爵，依輕重。	Những kẻ nào dâng thư nặc danh, phạm đến việc lớn của quốc gia thì xử tội chém; không phải việc đại sự thì xử tội lưu đi châu gần; gia sản đều bị tịch thu sung công; người tố cáo ra thì được thưởng tước tùy theo việc nặng nhẹ.	OK	
+35	332	139.1	1-1	諸倚托權貴以干官爵者，以貶徒論；行下官司者，與同罪。	Những người ỷ thế nhà quyền quý để cầu cạnh xin quan tước, thì xử tội biếm hay đồ; kẻ dưới quyền quan ty cũng bắt tội như thế.	OK	
+36	340	142.1	1-1	諸喪祭祀之禮及屋宇、舟車、衣冠、器服、墳塋有踰制者，以罰貶論，毀其所僭。	Những lễ tang, tế tự, cho đến nhà cửa xe thuyền, áo mũ, đồ dùng, phần mộ, nếu làm quá phép thì xử tội phạt hay biếm, và phải hủy bỏ những đồ quá phép ấy.	OK	
+37	349	147.3	1-1	口誤者，罰錢五貫。	Nói nhầm thì xử phạt tiền 5 quan.	OK	
+38	350	147.4	1-1	外家人妻妾，不在此例。	Gia nhân thê thiếp thì không theo lệ này.	OK	
+39	366	154.2	1-1	卽修乞奏陞遷簿而不對年律者，罰錢叁拾貫；屬掾笞伍拾，貶壹資。	Cho đến việc làm sổ để tâu lên xin thăng bậc hay thuyên chuyển, mà không hợp với luật hàng năm, thì xử phạt tiền 30 quan; thuộc viên xử tội xuy đánh 50 roi, và biếm một tư.	OK	
+40	371	157.1	1-1	諸監臨主司知所部屬犯法而不舉者，貶貳資；彈糾官知而不舉者，罪同。	Các quan giám lâm quan chủ ty biết thuộc viên phạm tội mà không phát giác, xử biếm hai tư; đàn cư quan biết mà không phát giác, tội cũng như thế.	OK	
+41	375	158.2	1-1	卽典籍掾妄注者，流遠州；籍司知而不舉，貶叁資；失覺者，貶壹資。	Người thuộc lại giữ sổ tự tiện biên bậy vào sổ thì xử tội lưu đi châu xa; quan chủ ty biết mà không phát giác, biếm ba tư, không biết thì biếm một tư.	OK	
+42	386	164.2	1-1	宗室二品以上，罰錢壹百貫；家掾徒犒丁。	Các quan hàng tôn thất từ nhị phẩm trở lên, phạm lỗi này thì phải phạt 100 quan, thuộc lại xử tội đồ làm khao đinh.	OK	
+43	389	165.1	1-1	諸監官奴擅文刺民丁為當色者，貶叁資。	Những quan cai quản nô tỳ tự tiện thích chữ vào dân đinh để vào hạng nô ấy, thì xử phạt biếm ba tư.	OK	
+44	404	169.1	1-1	諸定補軍時，將校位置不如法（法謂武功、武藝及軍則默集為優劣），以貶罷論；規財者，論加；奏批司失覺，罰錢叁拾貫；屬掾笞伍拾，貶壹資。	Khi bổ sung quân đội, nếu người tướng hiệu xếp đặt không đúng phép (phép nghĩa là phải lấy quân công, võ nghệ, cùng hàng ngũ lúc duyệt binh làm hơn kém), thì bị biếm hoặc cách chức; nếu lấy tiền thì định thêm tội; quan chủ sự tâu phê mà không biết bị phạt tiền 10 quan; người thuộc lại bị tội xuy đánh 50 roi, biếm một tư.	OK	
+45	419	176.1	1-1	諸田籍粟，聽路官照各社田數畝實數，督率縣官追索社官輸納本場如法。	Về số thuế thóc các ruộng, quan các lộ phải chiếu số thực có ruộng của các làng, mà đốc suất các quan huyện đòi bắt các xã trưởng đem thóc nộp vào kho cho đúng phép.	OK	
+46	428	178.1	1-1	諸陵廟令、正見殿宇有所頹壞而不奏請修繕者，以貶論；致損犯聖像者，以徒論；卽橋梁損壞儀衛者，令貶貳資，正貶壹資。	Những quan lệnh và quan chánh trong lăng miếu, nếu thấy điện đài có chỗ đổ nát mà không tâu xin xửa chữa lại thì bị tội biếm, nếu để tượng các thánh, thờ trong điện hư hỏng thì bị tội đồ, như cầu cống đổ nát làm hại đến nghi vệ nhà vua thì quan lệnh bị biếm hai tư, quan chánh bị biếm một tư.	OK	
+47	441	182.4	1-1	水漲時雖親治護，而決潰時或不親治護，與不意罪同。	Nếu khi nước sông lên to tự mình đến giữ đê nhưng khi vỡ đê không có mặt ở đó thì cũng cùng một tội với người vô ý để vỡ đê.	OK	
+48	444	183.2	1-1	妄增戶口者，貶貳資。	Những người thuộc lại đi biên hộ khẩu mà tăng thêm nhân số thì bị biếm hai tư.	OK	
+49	447	186.1	1-1	諸市監（謂京城內）妄索節料錢，笞伍拾，貶壹資；苛斂者，貶貳資，失所監，倍償錢物還民；罰錢賞告者，如律。	Những người coi chợ trong kinh thành sách nhiễu tiền lều chợ thì xử tội xuy đánh 50 roi, biếm một tư, lấy thuế chợ quá nặng biếm hai tư, mất chức coi chợ, phải bồi thường tiền trả cho dân; tiền phạt thưởng cho người cáo giác theo như lệ.	OK	
+50	463	191.2	1-1	監當官及行首失覺故縱者，以罰貶罷論；通告拿捉者，依輕重；卽供官者，加壹等。	Quan giám đương và người đứng đầu không xem xét cố ý cho thợ làm giả dối thì bị phạt hoặc bị biếm, thông cáo tróc nã, lại theo việc nặng nhẹ mà đinh phạt, nếu làm về việc công thì tội thêm một bậc.	OK	
+51	471	194.4	1-1	卽掌籍簿官有率延阻當不聽速對者，亦論罰。	Cho đến các quan giữ sổ sách có dùng dằng ngăn trở, không để cho đối chiếu được nhanh thì cũng xử tội phạt.	OK	
+52	475	195.4	1-1	致亡失者，貶貳資。	Nếu làm mất mát thì bị biếm hai tư.	OK	
+53	476	195.5	1-1	子孫不卽奏納者，亦笞伍拾。	Nếu người đã chết mà con cháu không tâu nộp ngay, thì cũng bị tội xuy đánh 50 roi, biếm một tư.	OK	
+54	496	203.1	1-1	諸造內府辭椽官物而私買賣者，各以徒論；重者論加。	Những người chế tạo vât dụng trong cung nhà vua, đem đồ vật ra ngoài mua bán, thì người mua người bán đều phải tội đồ; nếu việc nặng thì luận thêm tội.	OK	
+55	524	221.2	1-1	卽[MASK]奇之貨及書籍、藥材等物，聽從收買。	Nếu là vật quý lạ, cùng là sách vở, và các thứ thuôc men, thì cho phép được mua.	OK	
+56	543	230.2	1-1	卽事干機密者，以流死論。	Nếu là việc cơ mật thì định tội lưu hay tội chết.	OK	
+57	547	231.2	1-1	主司失覺，以貶論；不經主司者，不坐。	Quan chủ ty vô tình không biết thì bị tội biếm; nếu việc ấy không qua quan chủ ty thì không phải tội.	OK	
+58	552	236.1	1-1	諸奏事上書顛倒前後不一者，重以徒流論，輕以貶論。	Những quan tâu việc hay dân thư mà trước sau điên đảo không giống nhau, xét ra là việc nặng thì xử tội đồ hay lưu, việc nhẹ thì bị xử biếm.	OK	
+59	553	237.1	1-1	諸官司有過失，事跡已顯，自不輸情服罪，猶自遮掩欺誑者，輕以貶徒論，重以流論。	Những qua ty làm việc có điều lầm lỗi, sự tình đã rõ ràng, thế mà không chịu phục tình tạ tội, lại còn dối trá che đậy, xét lỗi nhẹ thì xử biếm hay đồ, lỗi nặng thì xử lưu.	OK	
+60	556	240.1	1-1	諸內外任衙門不在衙門視事，而在私家視事者，以貶罷論。	Các quan ty ở trong kinh hay ở ngoài trấn không làm việc công ở nha môn mà lại làm việc ở nhà riêng thì xử biếm hay cách chức.	OK	
+61	565	244.3	1-1	卽兩軍相敵，勝負相當者，勿論。	Nhưng trong khi hai bên quân đội chống chọi nếu được thua ngang nhau thì không luận tội.	OK	
+62	566	245.1	1-1	諸軍人臨陣進退不如法者，斬（法謂聞鼓[MASK]旗前麾則進，聞[MASK][MASK]旗卓[MASK]則止，聞[MASK][MASK]旗旋[MASK]則[MASK]）。	Khi ra trận, quân lính tiến lui không đúng phép thì phải chém (phép là khi nghe tiếng trống phất cờ đầu thì tiến lên, nghe tiếng chiêng bảo ngừng lại thì phải ngừng, nghe tiếng chiêng phât cờ lui quân, thì phải lui).	OK	
+63	570	248.1	1-1	諸行軍時假為主將字往來途路，及將校監軍抄記上功罪簿有所不公，傳報不實，差役不明，並斬。	Khi hành quân, giả mạo giấy tờ của chủ tướng để đi lại trên đường; cùng là các quan tướng hiệu coi việc quân, biên chép những công hay tội vào sổ để tâu lên, có điều không công bằng, hoặc truyền tin tức không đúng sự thực, và sai khiến quân lính không công minh, đều phải chém.	OK	
+64	606	264.2	1-1	正副伍長不能覺舉，各減本罪貳等；故縱者，與同罪；師還而先回者，減貳等；臨對陣時而逃亡者，斬。	Viên chánh phó ngũ trưởng không phát giác thì tội nhẹ hơn người lính trốn hai bậc, nếu trong khi đánh giặc mà bỏ trốn thì phải chém.	OMISSION	bản dịch lược 故縱者與同罪, 師還而先回者減貳等 → cắt vế Hán, ghi notes
+65	619	271.1	1-1	諸軍人詐死以圖免軍役者，以流論；本隊正副伍長及社官知情縱容，以貶徒論，依輕重。	Quân nhân giả chết, để mong tránh khỏi quân dịch, thì phải tội lưu; viên chánh phó ngũ trưởng trong đội ấy cùng các xã quan, biết mà dung túng thì xử tội biếm, hay đồ tùy theo nặng nhẹ.	OK	
+66	648	288.3	1-1	社官容縱，貶壹資；縣官失覺，以杖罰論；監臨官及本寺觀住持，各貶壹資。	Xã quan dung túng, thì phải tội biếm một tư; quan huyện vô tình không xét ra, thì bị xử tội trượng hay phạt; quan giám lâm cùng người trụ trì ở chùa, quán, đều phải biếm một tư.	OK	
+67	680	305.1	1-1	諸民丁自閹者，以流論；若容止者，減本罪壹等；鄰近家不告者，減貳等；社官不覺舉者，以徒論；通告得實者，賞爵壹資。	Dân đinh mà tự thiến mình, thì xử tội lưu; ai thiến hộ hoặc chứa chấp kẻ ấy, thì giảm tội một bậc; các nhà lân cận không tố cáo, thì xử tội nhẹ hơn hai bậc; xã quan không phát giác thì xử tội đồ; người tố cáo đúng sự thực thì được thưởng tước một tư.	OK	
+68	690	308.2	1-1	有子者，聽一年。	Nếu vợ đã có con, thì cho hạn một năm.	OK	
+69	692	308.4	1-1	若已放妻而再捕後娶者，以貶論。	Nếu đã bỏ vợ mà lại ngăn cản người khác lấy vợ cũ thì phải tội biếm.	OK	
+70	701	315.1	1-1	諸嫁女已受聘財（謂錢絹、金銀、豬酒等物）而輒止者，杖捌拾。	Gả con gái đã nhận đồ sính lễ (như tiền lụa, vàng bạc, lợn, rượu) mà lại thôi không gả nữa thì phải phạt 80 trượng.	OK	
+71	703	315.3	1-1	後娶知情，以徒論；不知者，不坐。	Người lấy sau biết thế mà cứ lấy thì xử tội đồ, nếu không biết thì không phải tội.	OK	
+72	707	317.1	1-1	諸居父母及夫喪而嫁娶者，以徒論；知而共為婚姻者，貶叁資，分異。	Người nào đang có tang cha mẹ hoặc tang chồng mà lại lấy chồng hoặc cưới vợ thì xử tội đồ, người khác biết mà vẫn cứ kết hôn thì xử biếm ba tư và đôi vợ chồng mới cưới phải chia lìa.	OK	
+73	716	323.1	1-1	諸官掾娶倡優婦女為妻妾者，杖柒拾，貶叁資；官員子孫娶者，杖陸拾；各分異。	Các quan và thuộc lại lấy đàn bà con gái hát xướng làm vợ cả, vợ lẽ, đều xử phạt 70 trượng, biếm ba tư; con cháu các quan viên mà lấy những phụ nữ nói trên, thì xử phạt 60 trượng; và đều phải ly dị.	OK	
+74	729	331.2	1-1	卽妄預軍民政事者，加壹等；夫以貶罷論。	Nếu lại can dự vào những việc quân dân chính sự, thì xử tăng thêm một bậc; người chồng xử biếm hay bãi chức.	OK	
+75	733	333.2	1-1	卽其壻以非理毀罵妻父母者，陳告官司，聽其分異。	Nếu con rể lấy chuyện phi lý mà mắng nhiếc cha mẹ vợ, đem việc thưa quan sẽ cho ly dị.	OK	
+76	740	337.2	1-1	其人以徒流論。	Những hạng vô lại nói trên đều xử tội đồ hay lưu.	OK	
+77	758	347.2	1-1	田有餘者，依公田法；卽有欠，聽本社或近便社公田支給，修簿奏呈；每肆年再修田籍。	Nếu chia ruộng còn thừa thì để vào làm ruộng công; nếu thiếu thì lấy ruộng công của bản xã hay của xã lân cận mà cấp, rồi làm sổ tâu trình, cứ 4 năm lại làm sổ ruộng lại một lần.	OK	
+78	769	351.1	1-1	諸輸田籍粟減隱不實者，杖陸拾，貶壹資，倍其粟貳分入官；賞告者，以輕重論。	Người thu lúa thuế ruộng, mà giấu giếm giảm bớt không đúng sự thực, thì bị xử phạt 60 trượng, biếm hai tư bồi thường gấp đôi số thóc vào kho; người cáo giác được thưởng tùy theo việc nặng nhẹ.	OK	
+79	771	353.1	1-1	諸無官籍田土，民久占而妄告，及以遠代文憑強爭者，各貶貳資。	Nếu những ruộng đất không vào sổ công, dân chiếm ở đã lâu, mà khai gian là của riêng mình hay là đem những văn khế và dấu vết đã lâu đời ra mà cố tranh, thì phải biếm hai tư.	OK	
+80	774	354.2	1-1	若已有囑書而強爭者，貶如之，奪其分。	Nếu đã có chúc thư mà còn cố tranh giành thì cũng xử biếm như thế và phải tước mất cả phần của mình nữa.	OK	
+81	780	358.1	1-1	諸伐人墓園竹木者，貶壹資，追懺謝錢拾貫；侵墓界者，罪如之，償其所侵；貴者論加。	Người chặt tre gỗ trong vườn mộ địa của người khác thì bị xử biếm một tư và nộp tiền tạ lỗi 10 quan; người lấn chiếm giới hạn phần một người khác cũng phải tôi như thế và phải bồi thường những chỗ lấn chiếm; nếu là mộ nhà quyền quý thì tăng thêm tội.	OK	
+82	784	359.4	1-1	不告而移，杖陸拾。	Không trình xã quan mà dời mả táng trộm đi thì phải phạt 60 trượng.	OK	
+83	799	366.2	1-1	其囑書文契以虛論。	Chúc thư văn khế ấy không có giá trị.	OK	
+84	804	369.1	1-1	諸所管部內有出產物堪充軍需國用而不查勘奏聞者，貶壹資。	Trong hạt cai quản có những sản vật có thể dùng vào quân nhu, hay quốc dụng mà không tra xét tâu lên, thì quan sở tại bị xử biếm một tư.	OK	
+85	807	370.2	1-1	三品以下加貳等，並倍償如律。	Quan tam phẩm trở xuống thì xử tội tăng thêm hai bậc và phải bồi thường như luật định.	OK	
+86	815	373.1	1-1	諸耕公田土而假稱官司耕種以圖免官稅者，依占公田土法。	Những người cày ruộng đất công mà khai dối là cày cấy cho quan ty, để mong tránh đóng thuế, thì xử tội theo luật chiếm ruộng đất công.	OK	
+87	822	377.1	1-1	諸夫沒子幼，其母改嫁而私賣其子田產者，笞伍拾，追原錢還買主，其田還子。	Vợ đi cải giá khi chồng chết, con còn nhỏ mà lại đem bán điền sản của con, thì bị xử phạt 50 roi, trả tiền lại cho người mua, trả ruộng đất cho con.	OK	
+88	828	378.2	1-1	卽知情買者，失原錢；代書及證人知情，各笞伍拾，貶壹資；不知情者，不坐。	Người biết sự việc mà mua thì mất tiền mua; người viết văn tự thay hay làm chứng mà biết sự thật thì đều xử phạt 50 roi, biếm một tư; không biết thì không xử tội.	OK	
+89	833	381.1	1-1	諸為異姓養子而復爭本宗絕嗣田產者，聽減於宗人半分。	Những người đã làm con nuôi người họ khác rồi, mà lại về tranh điền sản của người tuyệt tự trong họ thì được chia bằng một nửa phần của người thừa tự.	OK	
+90	841	384.1	1-1	諸典賣田土願贖而不聽贖，與不願贖強追贖者，各杖捌拾。	Những ruộng đất cầm mà chủ ruộng xin chuộc, người cầm không cho chuộc, hay là không muốn chuộc mà bắt phải chuộc thì đều phải phạt 80 trượng.	OK	
+91	847	385.1	1-1	諸爭田土而出假尊人者，笞伍拾，貶壹資；卽故斷卻者，杖陸拾，貶貳資，追謝錢叁拾貫。	Người nào khi tranh nhau ruộng đất mà đưa người giả làm người thân thuộc trong họ ra làm chứng, thì bị xử phạt 50 roi, biếm một tư; cố ý không theo lệnh đã xử mà cứ tranh, thì bị xử phạt 60 trượng, biếm hai tư và phải phạt tiền tạ 30 quan.	OK	
+92	860	389.6	1-1	（見洪順三年令）。	(Lệnh năm thứ 3 (1511) niên hiệu Hồng Thuận).	OK	
+93	861	390.1	1-1	一、為父母者，量其年老，造立囑書。	Người làm cha mẹ phải liệu tuổi già mà lập sẵn chúc thư.	OK	
+94	867	392.1	1-1	一、長男或有不肖并廢疾不堪奉祀，其父母以香火分付與次男監守，卽依父母命。	Người con trưởng nếu hư hỏng hay bị tật nặng không thể giữ việc thờ cúng, thì cha mẹ đem phần hương hỏa đem cho con thứ giữ, và phải theo lệnh của cha mẹ.	OK	
+95	874	396.4	1-1	至是范乙男所生全是女，而次男范丙有男子，又有男孫，其見在香火五高，應還范丙之男子男孫，不可拘以前祖香火貳畝取足，以致紛爭。	Con trai Phạm Ất lại sinh toàn con gái, mà con thứ Phạm Bính có con trai lại có cháu trai, thì số 5 sào hương hỏa hiện tại, phải giao lại cho con trai hay cháu trai Phạm Bính coi giữ, nhưng không được đòi lấy cho đủ 2 mẫu hương hỏa của tổ trước mà sinh ra tranh giành.	OK	
+96	888	401.4	1-1	未成婚者，各減壹等。	Nếu là vợ chưa cưới thì đôi bên đều được giảm một bậc.	OK	
+97	923	416.2	1-n	故夫（謂夫亡改嫁者，其被出及和離者除；餘條故夫準此）之祖父母、父母者，減壹等。	Mưu giết ông bà cha mẹ của chồng cũ thì xử tội giảm một bậc (là chồng đã chết mà mình đi cải giá, còn như bị bỏ hay ly dị thì không bị tội. Các điều sau chỗ nào nói đến chồng cũ đều theo nghĩa này).	OK	
+98	952	424.3	1-1	社官（村坊官同）知而不糾者，徒象坊兵。	Xã quan (thôn phường quan cũng vậy) biết mà không bắt, thì xử tội đồ làm tượng phường binh.	OK	
+99	953	424.4	1-1	卽以墮胎藥墮人胎，及求墮胎藥者，並以徒論。	Đem thuốc đọa thai làm cho người đọa thai, hay là người xin thuốc đọa thai, cũng đều bị xử tội đồ.	OK	
+100		425.1	1-1	諸捕殺人而私殺者，減殺人罪貳等，追償命錢入原殺人者妻。	Người nào bắt được kẻ giết người mà tự tiện giết đi, thì bị xử nhẹ hơn tội giết người hai bậc, bắt chịu tiền đền mạng, nhập thêm nửa phần ruộng đất của kẻ giết người trước để trả cho vợ con người bị giết trước.	ADDITION	"bản dịch có ""nửa phần ruộng đất"" không có trong vế Hán OCR → bỏ cặp; Cặp đã bỏ, không còn số dòng trong bảng hiện tại."
+101	964	429.1	1-1	諸盜初犯，流遠州。	Kẻ trộm mới phạm lần đầu thì phải lưu đi châu xa.	OK	
+102		429.3	1-1	卽白日小偷竊，以徒論；已得財者，並倍償壹分；停止各減壹等，償入叁分之壹。	Kẻ giữa ban ngày ăn cắp vặt cũng xử tội đồ, đã lấy được của, thì phải bồi thường một phần ba tang vật.	OMISSION	bản dịch gộp/lược 停止各減壹等 → bỏ cặp; Cặp đã bỏ, không còn số dòng trong bảng hiện tại.
+103	970	431.2	1-1	監守失覺者，以貶徒論；卽不用撫察致損壞者，以徒流論，並倍償其損失貳分。	Người giám thủ không biết để mất trộm, thì phải tội biếm hay tội đồ; nếu không để ý kiểm xét để đồ thờ hư nát, thì bị xử tội đồ hay lưu, và đều phải đền gấp ba lần những đồ hư nát ấy.	OK	
+104	981	437.1	1-1	諸監臨主守自盜者，以凡盜論，倍贓貳分。	Quan giám lâm, người coi kho mà tự lấy trộm thì phải xử như tội ăn trộm thường và phải bắt bồi thường tang vật gấp hai lần.	OK	
+105	1009	455.2	1-1	庄監減劫罪壹等；有償贓者，則追于庄主；賞告者以所奪田土拾分之壹。	Người trông nom trang trại xử nhẹ hơn tội trộm cướp một bậc; nếu có phải bồi thường tang vật, thì truy vào chủ trang trại; thưởng cho người tố cáo một phần mười số ruộng đất của trang trại bị tịch thu.	OK	
+106	1011	456.1	1-1	諸人家奴為盜而主不經官陳告者，貶[MASK]資；為劫者，貶伍資，罷職；無官，徒種田兵；並代償贓分。	Đày tớ đi ăn trộm, mà chủ không báo quan, thì bị xử biếm năm tư; đày tơ ăn cướp thì chủ bị biếm năm tư và bãi chức; chủ không có quan chức, thì bị xử đồ làm chủng điền binh và đều phải bồi thường thay những tang vật ăn trộm hay ăn cướp.	OK	
+107	1045	469.1	1-1	諸同謀共毆傷人者，以下手重者為首，原謀與同罪，從者減壹等；致死者，隨所因為重。	Đồng mưu đánh người bị thương, thì kẻ nào đánh nhiều đòn nặng là thủ phạm; kẻ chủ mưu cũng phải cùng một tội; còn người tòng phạm thì được giảm tội một bậc; đánh đến chết thì xét xem chết vì thương tích nào, kẻ đánh thương tích ấy nặng tội.	OK	
+108	1058	473.4	1-1	四品以下罵卑者，亦以次論。	Quan tứ phẩm trở xuống, mà lăng mạ quan thấp hơn thì cũng theo thứ bậc mà luận tội.	OK	
+109	1068	475.5	1-1	過失殺者，各勿論。	Ngộ sát thì đều không phải tội.	OK	
+110	1083	480.3	1-1	毆罵主之緦麻親者，加凡人貳等；小功、大功，遞加壹等；死者，皆斬。	Nô tỳ đánh chửi họ chủ từ hàng ty ma thì xử nặng hơn đánh mắng người thường hai bậc; hàng tiểu công, đại công, thì tăng dần lên từng bậc một; đánh chết thì đều phải chém.	OK	
+111	1091	482.3	1-n	卽毆妾折傷以上，各減妻貳等；若妻毆傷殺妾，與夫毆傷殺妻同。	Đánh vợ lẽ bị thương, què trở lên thì đều xử nhẹ hơn tội đánh vợ hai bậc; nếu vợ cả đánh bị thương, đánh chết vợ lẽ xử tội như chồng đánh vợ (đều có vợ cả, vợ lẽ cáo quan thì mới bắt tội, nếu bị chết thì người khác được cáo. Đánh chết vợ là bất mục).	OK	
+112	1108	486.4	1-1	卽毆舊奴婢折傷以上，減凡毆傷四等。	Nếu chủ cũ đánh những nô tỳ cũ, từ bị thương què gãy trở lên, thì xử nhẹ hơn tội đánh người bị thương bốn bậc.	OK	
+113	1109	486.5	1-1	過失殺，勿論。	Ngộ sát thì không phải tội.	OK	
+114	1121	492.1	1-1	諸訟人毆獄官者，流近州；罵者，貶叁資；毆罵獄掾者，各減貳等；並追償謝錢如律。	Người đi kiện mà đánh ngục quan thì xử tội lưu đi châu gần; lăng mạ thì xử biếm ba tư; đánh chửi ngục lại thì xử nhẹ hơn tội trên hai bậc; đều phải phạt tiền bồi thường thương tổn và tiền tạ như luật.	OK	
+115	1140	501.2	1-1	若事容不審，原情非誣者，上請。	Nếu xét ra việc tố cáo không rõ, mà bản tâm không phải là vu cáo, thì phải tâu lên để định xử.	OK	
+116	1143	502.3	1-1	其告貳人以上者，有一人無實事者，則依誣告法，不得以別人實事算除。	Nếu như tố giác tội hai người lại có một người không đúng sự thực, thì nguyên cáo vẫn bị tội vu cáo, chứ không được đem tội có sự thực ở người kia, mà tính trừ để giảm tội cho.	OK	
+117	1144	502.4	1-1	卽上書告人事有不實，亦依誣告法；罪輕者，以上書詐不實論。	Dâng thư lên vua cáo tội người mà không có sự thực, thì cũng bị khép vào tội vu cáo; nếu việc nhẹ, thì bị khép vào tội dâng thư dối trá không thực.	OK	
+118	1151	507.1	1-1	諸被囚禁，不得告舉他事；惟謀反逆叛，聽告。	Kẻ bị giam cấm không được tố cáo việc gì khác (chỉ việc phản nghịch được tố cáo.	OK	
+119	1155	509.1	1-1	諸撰作文詞訟狀誹謗官司者，貶壹資；誹謗宰相切害者，徒種田兵；非切害者，貶叁資；及時政者，從匿名書謗時政法。	"Kẻ làm đơn từ kiện cáo mà phỉ báng quan ty, thì bị xử biếm một tư; phỉ báng quan tể tướng đến mức gây nguy hại thì bị xử tội đồ làm chủng điền binh; không thậm tệ thì bị xử biếm ba tư; phỉ báng đến chính sự đương thời, thì xử tội như là tội ""gửi thư giấu tên chê bai chính sự đương thời""."	OK	
+120	1163	515.1	1-1	諸偽造太上皇帝、皇帝寶者，斬；皇太后、皇后、皇太子、皇太子妃寶者，並絞。	Những kẻ giả ấn của thái thượng hoàng, của hoàng đế đều bị xử chém; làm giả ấn của hoàng thái hậu, hoàng hậu, hoàng thái tử hay vợ hoàng thái tử đều bị xử giảo.	OK	
+121	1180	525.3	1-1	伍長故縱者，同罪；將校失覺，以貶論；卽受財而故縱者，以徒論。	Viên ngũ trưởng cố ý dung túng, thì xử cùng một tội; tướng hiệu vô ý bỏ qua thì xử tội biếm; nếu ăn tiền mà cố ý dung túng, thì xử tội đồ.	OK	
+122	1183	526.1	1-1	諸詐入皇宗者，以流論；后族者，以徒論；族人保證者，各減壹等。	Những kẻ man trá vào hàng họ tôn thất, thì xử tội lưu; vào họ hoàng thái hậu, hoàng hậu, thì xử tội đồ; nhưng người trong dòng họ trên đảm bảo làm chứng man trá thì xử nhẹ hơn tội trên một bậc.	OK	
+123	1190	530.2	1-1	貴者罰錢叁拾貫，罪其所差者。	Người có quan chức cao, thì phải phạt tiền 30 quan, và xử tội kẻ tay sai làm việc ấy.	OK	
+124	1217	543.2	1-1	若詐稱祖父母、父母及夫死以丐假，及有所避者，貶叁資。	Người nói dối là ông bà cha mẹ hay chồng chết để đi xin tiền, vay tiền, hay có ý để tránh việc gì, thì phải biếm ba tư.	OK	
+125	1218	543.3	1-1	稱叔伯父母、姑、兄弟姊死者，貶壹資。	Người nói dối là bác chú thím cô anh em chị em chết, thì phải biếm một tư.	OK	
+126	1243	556.1	1-1	諸施機槍、作坑穽者，杖捌拾；以故殺傷人者，減鬭殺傷壹等。	Những người đặt những bẫy máy hay hố sập [để bắt thú vật] thì bị xử phạt 80 trượng; nếu vì thế mà làm người bị thương hay chết, thì xử nhẹ hơn tội đánh bị thương chết người một bậc.	OK	
+127	1256	561.2	1-1	門司無故留難者，亦准此。	Người giữ cửa vô cớ mà gây khó dễ, thì cũng phải tội thế.	OK	
+128	1258	562.1	1-1	諸官物有封印，不請所由官司而主典輒開者，以杖貶論。	Đồ vật của công đã niêm phong đóng dấu, người coi giữ không xin phép quan ty phụ trách, mà tự tiện mở ra, thì phải tội trượng, hay tội biếm.	OK	
+129	1268	569.1	1-1	諸監造御前器用，無內密院給帖而輒抽遣工人者，杖捌拾；卽造私役者，以貶徒論，計功傭錢倍壹分還之。	Người trông coi chế tạo những đồ ngự dụng, chưa có giấy của viện nội mật mà đã sai công nhân làm, thì bị xử phạt 80 trượng; sai công nhân làm việc tư cho mình, thì bị xử biếm hay đồ; và phải bồi thường thêm một phần tiền công thuê.	OK	
+130	1279	575.1	1-1	諸津濟之處應造置橋航船筏而不造置，及擅移橋濟者，監當官杖陸拾；停廢行人者，杖捌拾。	Những nơi bến đò qua sông, phải làm cầu hay đặt thuyền bè nếu không làm không sắm hoặc tự tiện rời cầu rời bến đi nơi khác, thì quan trông nom ở đây phải phạt 60 trượng; làm cho người qua lại phải dừng lại, không đi được, thì phải phạt 80 trượng.	OK	
+131	1301	583.3	1-1	其人家見象觸犯，當請鄰里檢驗為憑，而經官陳告，不得妄自擊刺；違者以貶徒論，償錢伍拾貫；致死，以流論，償錢叁百貫。	Nhà nào thấy voi đến phá phách, phải gọi xóm làng đến xem xét, làm chứng, mà trình báo lên quan, chứ không được tự tiện đánh hay đâm voi, nếu trái luật này, để voi bị thương thì bị tội biếm hay đồ, và bồi thường tiền 50 quan; để voi chết, thì bị tội lưu, và phải bồi thường tiền 300 quan.	OK	
+132	1305	586.1	1-1	諸拾得亡失牛馬船隻，不請官司印記及揭榜招示，而輒收養之者，以貶徒論（人家奴婢同）。	Bắt được trâu ngựa hay thuyền lạc, không trình quan để đóng dấu chứng nhận và chiêu đề yết thị cho người mất của biết mà đến nhận, nếu giữ lấy dùng hay nuôi, thì bị xử tội biếm hay tội đồ (nô tỳ nhà người khác cũng vậy).	OK	
+133	1306	586.2	1-1	卽已印記揭榜招示，有來認者，聽押就坊社官為據，贖還如法（法謂各日錢貳拾文，奴婢止壹貫，[MASK][MASK][MASK][MASK]，馬止壹貫五陌，船止貳貫，大小依輕重）。	Đã trình quan đóng dấu và đề bảng yết thị rồi có người đến nhận, thì đưa đến trình xã, phường quan làm bằng cứ, rồi cho chuộc như luật định (luật cho phép tiền chuộc mỗi ngày 20 đồng tiền, nô tỳ thì chỉ đến 1 quan, trâu đến 1 quan, ngựa một quan năm tiền, thuyền hai quan tuỳ theo lớn nhỏ).	OK	
+134	1315	589.2	1-1	卽已給憑由而反執原契追者，笞伍拾，貶如之，反倍所償。	Đã giao giấy làm bằng rồi mà lại đem văn tự mà đòi nợ lần thứ hai, thì bị xử phạt 50 roi, biếm một tư, và bồi thường gấp đôi số tiền nợ cho người đã trả nợ.	OK	
+135	1339	608.1	1-1	諸舁屍過人空宅者，杖捌拾。	Người nào khiêng thây người chết để vào nhà bỏ không của người ta, thì phải phạt 80 trượng.	OK	
+136	1342	610.2	1-1	其守衛宮殿、廩庫及監囚者，皆不得離所守救火，違者杖捌拾。	Những quan quân canh giữ cung điện, khong tàng và viên giữ tù, đều không được rời khỏi chỗ mà đi cứu lửa; trái luật thì xử phạt 80 trượng.	OK	
+137	1356	617.2	1-1	鄉村各減壹等。	ở hương thôn thì được giảm tội một bậc.	OK	
+138	1381	628.3	1-1	若能蓋前愆立大功，及有才能者，別論。	Nếu người nào lập được công lớn, hay có tài năng, có thể chuộc được tội lỗi của ông cha, thì sẽ xử khác.	OK	
+139	1386	632.1	1-1	諸管軍民無故行下所管鄉村，及令妻妾家人往來，假以賣買為由，因而攬擾軍民，接受饋遺者，以貶罷論。	Các quan cai quản quân dân các hạt, vô cớ mà đi đến những làng, xã trong hạt, hay là cho vợ cả vợ lẽ, người nhà đi lại, mượn việc mua bán làm cớ, để quấy nhiễu quân dân, lấy của biếu xén, thì bị xử tội biếm hay bãi chức.	OK	
+140	1391	634.3	1-1	其水火盜賊力不能制者，勿論。	Nếu vì gặp lụt, cháy, hay trộm cướp, sức không chống nổi thì được miễn tội.	OK	
+141	1404	643.1	1-1	諸罪人私灼卻刺字者，加本罪壹等；為灼卻者，減本罪貳等。	Kẻ có tội mà đốt da để xoá những chữ bị thích vì phạm tội thì tăng tội thêm một bậc, người xoá hộ thì bị xử nhẹ tội nhân hai bậc.	OK	
+142	1410	645.5	1-1	雖壹人捕得，餘人亦同。	Một người bắt được, thì các người khác cũng được miễn tội.	OK	
+143	1421	649.2	1-1	若餘犯不言請而輒捕繫者，杖捌拾；殺傷者，以故殺傷論；本犯應死而殺者，以貶論。	Còn những kẻ phạm tội khác, nếu không trình quan mà đã bắt trói ngay, thì phải phạt 80 trượng; nếu đánh bị thương hay chết, thì phải khép vào tội cố ý sát thương; nếu kẻ phạm tội chết, bắt mà đánh chết, thì người giết bị xử tội biếm.	OK	
+144	1424	651.1	1-1	諸主守不覺失囚者，貶壹資，聽百日追捕；捕不得者，減囚罪貳等，代償贓分；限內能自捕得及囚自首若已死，除其罪；其已死者，代償如之。	Người trông coi tù, sơ ý mà để mất tù, thì bị biếm một tư, cho hạn 100 ngày để đi bắt; bắt không được thì bị tội nhẹ hơn tù trốn hai bậc, và nếu tên tù ấy có phải đền tang vật, thì phải đền thay, nếu trong hạn mà bắt được hay là tù tự ra thú, hay là tù đã chết, thì được trừ tội; nhưng nếu tù chết thì phải đền tang vật thay.	OK	
+145	1425	651.2	1-1	他人捕得者，貶壹資，罰錢賞者如律。	Người khác bắt được tù, thì người trông coi tù bị biếm một tư, và phạt tiền để thưởng người bắt được nhe luật định.	OK	
+146	1429	652.1	1-1	諸被囚禁拒捍官掾而走者，加本犯罪壹等；傷人者，加貳等；殺人者，斬。	Những tù bị giam chống cự ngục quan, ngục lại mà chạy trốn, thì xử nặng hơn tội cũ một bậc; chống cự mà đánh người, bị thương, thì xử nặng hơn hai bậc; đánh chết người thì xử chém.	OK	
+147	1431	654.1	1-1	諸知情藏匿罪人，若指示途路，資給衣糧，令得隱避者，各減罪人壹等。	Biết là kẻ có tội, mà còn giấu giếm và chỉ bảo đường lối, cấp áo quần lương thực cho tội nhân đi trốn, thì bị xử nhẹ hơn tội nhân một bậc.	OK	
+148	1434	657.1	1-1	諸縣社內（村莊同）容止他處逃亡浮浪者，壹人，社官以貶論；叁人，以徒論；陸人至拾人，以流論；拾五人以上，罪止流遠州；路縣官以貶罷論；逃亡浮浪者，徒象坊兵，勒還本社，並追課役錢依律入官。	Trong các huyện xã (thôn trang cũng vậy) mà chứa chấp những kẻ trốn tránh, du đãng ở nơi khác đến, một người, thì xã quan bị tội biếm; 3 người thì bị tội đồ, 6 người đến 10 người, thì bị tội lưu; 15 người trở lên thì bị tội cũng chỉ đến lưu đi châu xa; quan lộ, huyện thì bị xử tội biếm hay bãi chức; những kẻ du đãng trốn tránh ấy sẽ xử đồ làm tượng phường binh; bắt giải về bản quán và phải nộp tiền khoá dịch như luật định, sung vào của công.	OK	
+149	1441	660.2	1-1	卽已枷杻而獄監自留走脫，罪坐獄監。	Nếu tù nhân đã đeo gông cùm mà viên coi ngục để sổng cho trốn thoát, thì chỉ viên ấy phải chịu tội.	OK	
+150	1459	668.2	1-1	若贓狀露驗，理不可疑，雖不承引，卽據狀斷之。	Nếu tang chứng đã rõ ràng, tình lý không còn đáng ngờ nữa, thì dù kẻ phạm không nhận tội, cũng cứ chiếu tình trạng mà định án.	OK	
+151	1467	671.3	1-1	若告人不赴對，經壹箇月，則奏停其狀。	Nếu nguyên cáo không đến hầu kiện, qúa một tháng rồi, thì tâu lên xin bỏ việc ấy không xét nữa.	OK	
+152	1468	671.4	1-1	卽被告人已曾勾追而逃不赴對，經壹箇月者，則斷依所告。	Nếu người bị cáo đã có trát đòi, mà qúa một tháng, trốn tránh không đến hầu kiện để trả lời việc bị kiện, thì quan án cứ khép vào tội, theo như đơn nguyên cáo.	OK	
+153	1481	674.1	1-1	諸獄官勘獄事連官司若貴勢，援律應罪而掩護不寘諸法者，則以所犯者罪之減貳等。	Các ngục quan xét án thấy việc có liên can đến quan chức hay nhà quyền thế, nhưng chiếu luật đáng xử tội, mà che chở, không khép vào tội, thì sẽ xử tội như kẻ phạm tội kia mà cho giảm hai bậc.	OK	
+154	1501	680.5	1-1	卽未產而決笞者，獄官罰錢貳拾貫，獄掾杖捌拾。	Nếu khi chưa sinh mà thi hành tội xuy, thì ngục quan bị phạt tiền 20 quan, ngục lại bị tội 80 trượng.	OK	
+155	1507	682.2	1-1	若以大杖及手足毆擊折傷以上，減鬭殺傷貳等。	Nếu lấy gậy lớn hay dùng tay chân đánh người bị thương đến què gãy, thì bị tội nhẹ hơn tội đánh nhau bị thương hai bậc.	OK	
+156	1508	682.3	1-1	用刃者，從鬭殺傷法。	Nếu cầm mũi nhọn sắc [đánh người] thì bị xử theo tội đánh nhau giết người hay làm bị thương.	OK	
+157	1516	686.2	1-1	若增輕作重，減重作輕，以所增減論。	Nếu cố tăng tội nhẹ thành nặng, gỡ tội nặng ra nhẹ, thì lấy sự thêm bớt nặng nhẹ ấy mà khép tội quan xét xử.	OK	
+158	1520	686.6	1-1	入至流罪者，以徒論。	Nếu tội nhẹ lại xử nặng vào tội lưu, thì quan án sẽ bị khép vào tội đồ.	OK	
+159	1522	686.8	1-1	若減重作輕者，罪亦如之）。	Nếu xét tội nặng thành tội nhẹ thì cũng bị luận tội như thế).	OK	
+160	1523	686.9	1-1	若斷罪失於出入者，各減貳等。	Nếu xét tội kẻ phạm vì lầm lẫn mà thêm bớt tội người, thì bị tội trên nhưng được giảm hai bậc.	OK	
+161	1535	687.2	1-1	已經判決覆奏，律外而輒陳告者，笞叁拾，聽對。	Nếu việc đã xét xử được tâu lên mà còn đệ lên tờ kêu oan, thì xử 30 roi; nhưng được đối chất.	OK	
+162	1569	703.2	1-1	卽管監者詐稱蠻獠違拒，不為追勾者，失所管監。	Nếu viên quản giám nói dối là dân Man Liêu chống cự, không sai bắt kẻ bị kiện thì cách chức quản giám.	OK	
+163	1579	706.2	1-1	若犯人果不識字，聽用親便無干礙之人代寫；卽更無親便人，聽用本司別掾代寫。	Nếu phạm nhân quả thật không biết chữ; thì cho phép được nhờ người thân thích, không liên can gì viết thay; nếu không có ai là thân thích thì mới cho phép nhờ thuộc lại khác ở ty viết hộ.	OK	

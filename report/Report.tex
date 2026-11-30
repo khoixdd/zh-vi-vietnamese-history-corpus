@@ -1,0 +1,208 @@
+% Template: KOMA-Script academic report (scrartcl), A4, no separate cover.
+% XeLaTeX: xelatex Report.tex (twice), or tectonic Report.tex.
+% Single Latin family: Latin Modern Roman. CJK fallback: Noto Serif CJK TC.
+\documentclass[paper=a4,fontsize=11pt,headings=small,parskip=half,
+  numbers=noenddot,titlepage=false,captions=tableheading]{scrartcl}
+\usepackage[margin=20mm,headheight=15pt,footskip=10mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Roman}
+\setmonofont{Latin Modern Roman}
+\setCJKmainfont{Noto Serif CJK TC}
+\setCJKsansfont{Noto Serif CJK TC}
+\setCJKmonofont{Noto Serif CJK TC}
+\usepackage{booktabs,tabularx,array}
+\usepackage{capt-of}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[headsepline=0.35pt]{scrlayer-scrpage}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={CV01: Báo cáo ngữ liệu song song Hán–Việt},pdfauthor={Nhóm HVB24–HVB32}}
+\definecolor{ink}{HTML}{16344B}
+\definecolor{muted}{HTML}{52616B}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\parfillskip}{0pt plus 1fil}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setkomafont{disposition}{\rmfamily\bfseries\color{ink}}
+\setkomafont{section}{\large}
+\setkomafont{caption}{\small}
+\setkomafont{captionlabel}{\bfseries}
+\renewcommand{\tablename}{Bảng}
+\setkomafont{title}{\fontsize{21}{25}\selectfont\rmfamily\bfseries\color{ink}}
+\setkomafont{subtitle}{\large\normalfont\color{ink}}
+\setkomafont{subject}{\small\rmfamily\bfseries\color{muted}}
+\setkomafont{date}{\small}
+\setkomafont{author}{\normalsize\rmfamily\color{muted}}
+\setkomafont{pageheadfoot}{\small\rmfamily\color{muted}}
+\RedeclareSectionCommand[beforeskip=9pt,afterskip=5pt]{section}
+\setlist[enumerate]{leftmargin=*,itemsep=4pt,topsep=3pt}
+\clearpairofpagestyles
+\ihead{CS418 · Đồ án giữa kỳ CV01}
+\ohead{HVB24–HVB32}
+\ifoot*{Nhóm HVB24–HVB32}
+\ofoot*{\thepage\,/\,4}
+\pagestyle{scrheadings}
+\subject{BÁO CÁO ĐỒ ÁN GIỮA KỲ}
+\title{Xây dựng ngữ liệu song song Hán–Việt}
+\subtitle{trên tài liệu lịch sử Việt Nam}
+\author{Nhóm HVB24–HVB32}
+\date{Mã đề tài: \textbf{CV01} · Xử lý ngôn ngữ tự nhiên (CS418)\\
+Phạm vi HVB24–HVB32 · Ngày 30/11/2026}
+\emergencystretch=1.5em
+\begin{document}
+\maketitle
+\vspace{-12pt}
+\begin{tabularx}{\textwidth}{@{}l L{4.6cm} Y@{}}
+\toprule
+\textbf{MSSV} & \textbf{Thành viên} & \textbf{Phân công}\\
+\midrule
+24125034 & Đặng Trần Tuấn Khôi & Nhóm trưởng; HVB26, HVB27; tổng hợp bản nộp\\
+24125002 & Đoàn Tuấn Anh & HVB24, HVB25\\
+24125065 & Võ Quốc Linh & HVB31, HVB32\\
+24125074 & Lê Gia Phúc & HVB28, HVB29, HVB30\\
+\bottomrule
+\end{tabularx}
+
+\section{Giới thiệu}
+Đồ án CV01 xây dựng ngữ liệu song song Hán–Việt ở cấp câu hoặc nhóm câu từ chín bộ HVB24–HVB32, theo phân công giữa kỳ~\cite{phancong}. Ngữ liệu hướng đến tra cứu liên ngữ và nghiên cứu xử lý ngôn ngữ trên tài liệu lịch sử Việt Nam.
+
+Sản phẩm gồm nguồn, OCR/text trích xuất, văn bản chuẩn hóa và bảng dóng có tham chiếu. Đơn vị dóng phải bảo toàn quan hệ tương ứng giữa hai ngôn ngữ~\cite{huongdan}. Phiên bản bàn giao gồm \textbf{14.678 cặp}; các vị trí còn bất định được lưu kèm ghi chú và tham chiếu.
+
+\section{Dữ liệu và công cụ sử dụng}
+\textbf{Đặc điểm dữ liệu.} Nguồn Hán gồm ảnh chữ dọc, PDF scan và text OCR do TA hoặc Việt Điển cung cấp. Nguồn Việt gồm PDF scan và PDF có lớp chữ. Sự khác biệt về bố cục, phạm vi quyển và cách chia đoạn đòi hỏi lựa chọn phương thức trích xuất riêng cho từng bộ. Bảng~\ref{tab:nguon} thống kê số trang hoặc ảnh trong các tệp nguồn hiện có.
+
+{\small\captionof{table}{Danh mục tài liệu và quy mô nguồn hiện có.}\label{tab:nguon}
+\begin{tabularx}{\textwidth}{@{}l Y r r@{}}
+\toprule
+\textbf{Bộ} & \textbf{Tác phẩm, phạm vi} & \textbf{Hán} & \textbf{Việt}\\
+\midrule
+HVB24 & Ngự chế Việt sử tổng vịnh, ba tập & 733 & 757\\
+HVB25 & Đăng khoa lục sưu giảng & 146 & 241\\
+HVB26 & Đại Nam điển lệ toát yếu, bốn quyển & 251 & 566\\
+HVB27 & Quốc triều hình luật, sáu quyển & 156 & 125\\
+HVB28 & Công dư tiệp ký & 60 ảnh & 493\\
+HVB29 & Trung Kì dân biến thỉ mạt kí & 58 ảnh* & 93 ảnh*\\
+HVB30 & Quốc triều đăng khoa lục, quyển 4 & 23 ảnh & 58\\
+HVB31 & Lịch triều hiến chương loại chí, Nhân vật chí, q.6–12 & 237 & 276\\
+HVB32 & Lịch triều hiến chương loại chí, Văn tịch chí, q.42–45 & 106 & 144\\
+\bottomrule
+\end{tabularx}}
+{\footnotesize * HVB29 lưu ảnh trang 94–151 (Hán), 1–93 (Việt), trích từ cùng tài liệu 151 trang. HVB24 còn có ba PDF song ngữ gốc (1.496 trang); bảng chỉ tính các PDF Hán/Việt đã tách. Số trang nguồn không biểu thị số trang đã dóng đầy đủ.}
+
+\newpage
+\textbf{Công cụ và phương pháp theo bộ.} Các quy trình sử dụng công cụ khác nhau tùy đặc tính nguồn (Bảng~\ref{tab:congcu}). Thông tin được tổng hợp từ hồ sơ phương pháp và metadata OCR~\cite{hoso,metadata}. Đối với những bộ chưa có mô tả thuật toán hoặc tên mô hình, báo cáo chỉ ghi thông tin xác định được từ sản phẩm hiện có.
+
+{\small\captionof{table}{Công cụ nhận dạng, trích xuất và dóng hàng.}\label{tab:congcu}
+\begin{tabularx}{\textwidth}{@{}L{1.45cm} Y Y@{}}
+\toprule
+\textbf{Bộ} & \textbf{Nhận dạng / trích xuất} & \textbf{Xử lý và dóng hàng}\\
+\midrule
+HVB24, 25 & Hán: OCR Việt Điển. Việt: Tesseract \textrm{vie}, \textrm{tessdata\_best}, 300 DPI. & Dóng đơn điệu, lưu mã cặp và trang nguồn. HVB24 có xử lý kênh màu đỏ để giảm dấu triện.\\
+HVB26 & Hán: text TA và Hán in kèm bản Việt. Việt: PaddleOCR trên Kaggle. & Khớp theo mục, niên hiệu/năm và độ dài; đặc tả lô lưu tham chiếu Việt. PyMuPDF xử lý PDF; openpyxl xuất XLSX.\\
+HVB27 & Hán: HunyuanOCR trên Kaggle và Kim Hán Nôm. Việt: lớp chữ trích bằng PyMuPDF. & Đối chứng OCR và ảnh; khớp theo điều, độ dài và tín hiệu từ vựng; xuất kết quả theo lô.\\
+HVB28–30 & Hán: OCR vùng theo thứ tự cột. Việt: Luna Vision (nhật ký ghi \textrm{cx/gpt-5.6-luna}). & Dóng theo cửa sổ có mã câu/trang; nhật ký hiệu chỉnh của thành viên và rà ghép hai cột ở bước cuối.\\
+HVB31 & Hán: text Việt Điển. Việt: OCR; chưa có tên công cụ/mô hình trong hồ sơ. & Phân đoạn, bổ sung dấu câu và dóng; lưu dị biệt và các vị trí cần đối chiếu.\\
+HVB32 & Hán: text Việt Điển. Việt: OCR dùng mô hình tiếng Anh; chưa có tên công cụ. & OCR hỗ trợ định vị; biên tập và dóng theo lô, lưu tham chiếu trong bảng tra cứu.\\
+\bottomrule
+\end{tabularx}}
+
+\section{Quy trình thực hiện}
+\textbf{Chuẩn bị và trích xuất.} Tài liệu được tổ chức theo hai phía Hán/Việt và theo phạm vi quyển, tập hoặc trang được giao. Nguồn ảnh và PDF scan được nhận dạng bằng OCR; PDF có lớp chữ được trích xuất trực tiếp. Kết quả ban đầu được lưu tách biệt với văn bản chuẩn hóa để hỗ trợ truy nguyên.
+
+\textbf{Chuẩn hóa và xác định đơn vị.} Các bước xử lý gồm loại nhiễu bố cục, nối phần nội dung bị ngắt qua trang và bổ sung dấu câu. Đơn vị phân đoạn được xác định theo quan hệ ngữ nghĩa, thay vì chia cơ học tại dấu phẩy. Những chữ chưa nhận diện chắc chắn trong các bộ có quy trình đối chiếu ảnh được biểu diễn bằng \textrm{[MASK]}; dị biệt giữa các bản được lưu trong ghi chú.
+
+\textbf{Thiết lập tương ứng Hán–Việt.} HVB26 sử dụng mục và niên hiệu/năm làm mốc; HVB27 sử dụng số điều. Độ dài và tín hiệu từ vựng hỗ trợ lựa chọn đoạn đối ứng. HVB24/25 áp dụng dóng đơn điệu theo trình tự văn bản. HVB31/32 được phân đoạn và biên tập kèm tham chiếu nguồn. Các kiểu ghép một–một, một–nhiều hoặc nhiều–một được sử dụng tùy cách tổ chức bản dịch.
+
+\textbf{Hiệu đính và xuất dữ liệu.} Ở HVB26/27, bản Việt được lấy theo tham chiếu nguồn; chênh lệch dịch được ghi riêng trong notes. Claude và Codex hỗ trợ script, dấu câu và đối chiếu theo hồ sơ hai bộ này. Bảng TSV và sheet \textrm{DONG\_HANG} của XLSX lưu cùng hai trường Hán/Việt; thông tin trang và mã đơn vị được lưu trong bảng tra cứu khi có.
+
+\newpage
+\section{Kết quả đạt được}
+Ngữ liệu bàn giao gồm \textbf{14.678 đơn vị dóng hàng} trong chín bộ (Bảng~\ref{tab:ketqua}). HVB28–30 có 811 cặp sau hiệu chỉnh liên kết và phạm vi. Số lượng giảm do gộp các đơn vị đối ứng, không loại chữ khỏi hai phía; các phần chọn thêm đều có khoảng tham chiếu trong text nguồn.
+
+{\small\captionof{table}{Số cặp và phạm vi có dấu vết xử lý trong dữ liệu hiện có.}\label{tab:ketqua}
+\begin{tabularx}{\textwidth}{@{}l r Y@{}}
+\toprule
+\textbf{Bộ} & \textbf{Cặp} & \textbf{Phạm vi ghi nhận}\\
+\midrule
+HVB24 & 3.200 & 159 tệp trang OCR Hán, 757 tệp trang OCR Việt; hồ sơ ghi 154 trang Hán có tham chiếu.\\
+HVB25 & 1.453 & 143 tệp trang OCR Hán, 241 tệp trang OCR Việt; hồ sơ ghi 141 trang Hán có tham chiếu.\\
+HVB26 & 2.976 & 566 marker PDF Việt, trong đó hồ sơ ghi 276 trang dịch nghĩa; Hán chủ yếu đối chiếu phần in kèm bản Việt.\\
+HVB27 & 1.629 & OCR Hán 156 trang; text Việt 125 marker. Phạm vi chính văn Việt: trang 6–101; 706/722 điều có cặp.\\
+HVB28 & 439 & 60 TXT OCR Hán, 185 TXT OCR Việt theo trang; lưu kèm JSONL vùng/câu và tham chiếu cửa sổ.\\
+HVB29 & 205 & 58 TXT OCR Hán, 66 TXT OCR Việt theo trang; nguồn gồm 58 ảnh Hán và 93 ảnh Việt.\\
+HVB30 & 167 & 23 TXT OCR Hán, 58 TXT OCR Việt theo trang; có nhật ký và ánh xạ dòng sau hiệu chỉnh.\\
+HVB31 & 2.391 & Hồ sơ ghi tham chiếu đến 276 trang Việt; phạm vi Hán: quyển 6–12.\\
+HVB32 & 2.218 & Hồ sơ ghi tham chiếu đến 144 trang Việt; phạm vi Hán: quyển 42–45.\\
+\midrule
+\textbf{Tổng hiện có} & \textbf{14.678} & \textbf{Hai cột TSV và XLSX khớp giá trị.}\\
+\bottomrule
+\end{tabularx}}
+{\footnotesize Sự hiện diện của bản ghi OCR hoặc tham chiếu trang không xác nhận độ phủ đầy đủ nội dung trang.}
+
+Mỗi đơn vị tương ứng một dòng Hán và một dòng Việt trong bảng dóng. Số dòng vật lý của text chuẩn hóa có thể khác số cặp do chứa marker hoặc sử dụng cấu trúc đoạn. Trang PDF, trang in và mốc trong text được phân biệt khi tra cứu; các loại mốc này không được cộng thành một chỉ số tổng về số trang hoàn tất.
+
+{\small\captionof{table}{Ví dụ trích nguyên văn từ kết quả dóng hàng.}\label{tab:vidu}
+\begin{tabularx}{\textwidth}{@{}L{2cm} Y@{}}
+\toprule
+\textbf{Vị trí} & \textbf{Hán / Việt}\\
+\midrule
+HVB26, dòng 157 & 例成泰元年七月日定北圻文武官員現額。\par
+31. - Lệ ngày tháng bảy năm đầu niên hiệu Thành thái, định ngạch hiện thời về quan chức văn và vũ ở Bắc kỳ.\\
+\addlinespace[4pt]
+HVB27, dòng 4 & 一曰謀反，謂謀危社稷。\par
+1. Mưu phản, là mưu mô làm nguy đến xã tắc.\\
+\bottomrule
+\end{tabularx}}
+
+Sản phẩm được tổ chức theo bốn lớp: nguồn, OCR thô, text chuẩn hóa và dóng hàng. Các bộ có hồ sơ bổ sung giữ bảng tra cứu, notes và mẫu tự kiểm tra. Cấu trúc này cho phép đối chiếu từ một cặp về văn bản trung gian và tài liệu nguồn.
+
+\newpage
+\section{Đánh giá và thảo luận}
+\textbf{Phương pháp đánh giá.} Mẫu HVB26/27 dùng các nhãn OMISSION, ADDITION, MISSING theo hướng dẫn~\cite{huongdan}. Rà HVB28–30 chỉ xét đoạn ghép/phạm vi hai vế, ghi cờ lệch hoặc chưa chốt; không chấm lời dịch. Mức độ kiểm tra giữa các bộ chưa đồng đều (Bảng~\ref{tab:danhgia})~\cite{hoso}.
+
+{\small\captionof{table}{Tình trạng tự kiểm tra trong hồ sơ hiện có.}\label{tab:danhgia}
+\begin{tabularx}{\textwidth}{@{}L{1.4cm} r Y@{}}
+\toprule
+\textbf{Bộ} & \textbf{Mẫu lưu} & \textbf{Kết quả ghi nhận}\\
+\midrule
+HVB24 & 320 & Seed 20261120; chưa hoàn tất đối chiếu ảnh độc lập toàn mẫu; chưa có tỷ lệ lỗi xác nhận.\\
+HVB25 & 146 & Seed 20261120; chưa hoàn tất đối chiếu ảnh độc lập toàn mẫu; chưa có tỷ lệ lỗi xác nhận.\\
+HVB26 & 300 & 6 OMISSION, 0 ADDITION, 0 MISSING trước sửa; 2,00\%, khoảng Wilson 95\%: 0,92–4,29\%.\\
+HVB27 & 163 & 2 OMISSION, 2 ADDITION, 0 MISSING trước sửa; 2,45\%, khoảng Wilson 95\%: 0,96–6,14\%.\\
+HVB28 & 44 & Đã xử lý 5/10 dòng mẫu có cờ lệch; còn 5 cờ lệch và 13 dòng chưa chốt.\\
+HVB29 & 22 & Đã xử lý 4/8 dòng mẫu có cờ lệch; còn 4 cờ lệch và 6 dòng chưa chốt.\\
+HVB30 & 18 & Đã xử lý 4/6 dòng mẫu có cờ lệch; còn 2 cờ lệch và 2 dòng chưa chốt.\\
+HVB31 & 240 & Hai cặp được ghi nhận đã đối chiếu cả hai ảnh; chưa có tỷ lệ lỗi xác nhận.\\
+HVB32 & 222 & Có trạng thái kiểm theo dòng và đối chiếu ảnh chọn mẫu; chưa có tỷ lệ lỗi toàn bộ.\\
+\bottomrule
+\end{tabularx}}
+
+HVB28–30 dùng seed 20261158/59/60. Trước sửa, mẫu 84 cặp có 24 cờ lệch, 21 chưa chốt và 39 chưa thấy lệch. Sau 12 nhóm thao tác, 13 dòng mẫu được xử lý; còn 11 cờ lệch và 21 chưa chốt trong notes. Mẫu được giữ nguyên; sau gộp, nhiều dòng có thể cùng trỏ một cặp mới. Chưa xác minh ảnh toàn mẫu, không dùng kết quả để chứng nhận độ chính xác bản dịch.
+
+HVB26 lưu hai tầng 228/72 cặp (seed 20261119/20261120); Wilson được tính gộp, chưa mô hình hóa phân tầng. HVB27 dùng seed 20261118. Các lỗi ghi nhận ở hai mẫu đã được xử lý; tỷ lệ trong bảng là kết quả trước sửa, không phải tỷ lệ lỗi OCR/dịch hiện tại. Chưa có tỷ lệ lỗi chung cho chín bộ.
+
+\textbf{Hạn chế dữ liệu.} Nét mờ, chữ dọc và chú thích nhỏ gây khó khăn cho nhận dạng; khác biệt ấn bản ảnh hưởng đến thứ tự và khả năng tìm đoạn đối ứng. HVB26 thiếu trang in 323–324 và 349–350; HVB27 còn điều chưa có cặp. Hồ sơ HVB31/32 ghi các tham chiếu Hán chưa xác định và vị trí \textrm{[MASK]}. Những hạn chế này ảnh hưởng đến độ phủ và khả năng truy nguyên, cần được phân biệt với lỗi ngữ nghĩa đã xác minh.
+
+\textbf{Tính nhất quán định dạng.} Bảng TSV và XLSX hiện có đã được đối chiếu về số dòng và giá trị hai cột. Kiểm tra cấu trúc gồm mã hóa UTF-8, ký tự tab, dòng trống, ô gộp và công thức trong sheet \textrm{DONG\_HANG}. Đây là kiểm tra tính nhất quán của sản phẩm, độc lập với đánh giá quan hệ dịch giữa hai vế.
+
+\section{Kết luận và hướng phát triển}
+Nhóm bàn giao chín bộ tài liệu với 14.678 đơn vị dóng hàng, kèm nguồn, văn bản trung gian và hồ sơ truy vết. Quy trình kết hợp OCR, trích lớp chữ và biên tập theo đặc điểm từng bộ. Các sửa cuối chỉ điều chỉnh dóng hàng, giữ nguyên chữ và bản dịch theo nguồn. Hạn chế còn lại là các vùng chưa chốt phạm vi và mức độ kiểm tra chưa đồng đều; cần tiếp tục đối chiếu và đánh giá thống nhất trên toàn bộ ngữ liệu.
+
+\begingroup
+\footnotesize
+\setlength{\parskip}{0pt}
+\renewcommand{\refname}{Tài liệu tham chiếu}
+\begin{thebibliography}{4}
+\setlength{\itemsep}{0pt}
+\bibitem{phancong} \textit{Project\_List.xlsx}, sheet MidTerm, CV01; \textit{DAGK\_CV01.xlsx}, bảng phân công HVB24–HVB32.
+\bibitem{huongdan} \textit{Guideline.pdf}. Hướng dẫn thực hiện đồ án dóng hàng Hán–Việt, mục 2–3 và 7–8.
+\bibitem{hoso} Hồ sơ các bộ HVB24–HVB32: README, bảng tra cứu, notes và mẫu tự kiểm tra trong phiên bản tổng hợp ngày 30/11/2026.
+\bibitem{metadata} Metadata JSONL OCR, nhật ký cửa sổ và bảng sửa dóng trong các thư mục dữ liệu HVB28–30.
+\end{thebibliography}
+\endgroup
+\end{document}
