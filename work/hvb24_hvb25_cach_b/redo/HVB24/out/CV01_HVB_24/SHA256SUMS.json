@@ -1,0 +1,172 @@
+[
+  {
+    "path": "01_nguon/han/README.md",
+    "bytes": 404,
+    "sha256": "d75e0e9693017c6a2a1890f9db84103397567e0465237824b5a01c8c80d04e18"
+  },
+  {
+    "path": "01_nguon/viet/README.md",
+    "bytes": 404,
+    "sha256": "d75e0e9693017c6a2a1890f9db84103397567e0465237824b5a01c8c80d04e18"
+  },
+  {
+    "path": "02_ocr_tho/han/han_ocr_tho_theo_trang.txt",
+    "bytes": 227887,
+    "sha256": "4a75f67cca2d877145cc39d9d92737b6633da5355d5bfbcffebc12feaea88c8b"
+  },
+  {
+    "path": "02_ocr_tho/viet/tap_ha_ocr_tho_theo_trang.txt",
+    "bytes": 227416,
+    "sha256": "00f215f7b5ce333916d61a47bfa118153dc323658e1785258abed7e014ff9082"
+  },
+  {
+    "path": "02_ocr_tho/viet/tap_thuong_ocr_tho_theo_trang.txt",
+    "bytes": 409905,
+    "sha256": "72067b1ea66ec8133c33ea150a8f2ce67e97ebc9a5449c746395d4b3deb68ce3"
+  },
+  {
+    "path": "02_ocr_tho/viet/tap_trung_ocr_tho_theo_trang.txt",
+    "bytes": 275879,
+    "sha256": "822c978c0c914c00ea18d8ceeb9844c58cb0f8cd891793154eb8cac8658a69ab"
+  },
+  {
+    "path": "03_text_sach/han.txt",
+    "bytes": 217068,
+    "sha256": "66fcd4110df3e97380ae423d4d2d8a6884f4d51886c937c202e6829c152e530b"
+  },
+  {
+    "path": "03_text_sach/viet.txt",
+    "bytes": 639037,
+    "sha256": "16230259482776ad6bd8e74b31f94c25eefffc851e7c31cd3c7a47661f8b6024"
+  },
+  {
+    "path": "04_dong_hang/HVB_24_parallel.tsv",
+    "bytes": 856105,
+    "sha256": "562550d59101c3fc847e8bae06159f0467eccc2a0705828e5f4f31425c2744b5"
+  },
+  {
+    "path": "04_dong_hang/HVB_24_parallel.xlsx",
+    "bytes": 612325,
+    "sha256": "12b74471d826d2261094a7dedd185fac201a284a0f1c985a46de2d12c584157b"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5699,
+    "sha256": "8e18e23c58c3865ca7dbb62165e7db126640992cd4c703abc67c2242c9baab26"
+  },
+  {
+    "path": "doan_khong_dong.tsv",
+    "bytes": 286561,
+    "sha256": "ed18e6da212d767b7add24516376b9940cf8a755977a2f7ce40774a5d5a89614"
+  },
+  {
+    "path": "kiem_tra/README.md",
+    "bytes": 722,
+    "sha256": "a50c97c5f401d1369714c72afe3b58c0ffe0442893e4a2569863c4ce511d4365"
+  },
+  {
+    "path": "kiem_tra/bo_moc_trang_sau_gop.json",
+    "bytes": 400,
+    "sha256": "53f492d50847227af4ef6a60873ec8eb36585c1815ec60b781a0cc4731e81072"
+  },
+  {
+    "path": "kiem_tra/cham_10pct.json",
+    "bytes": 105966,
+    "sha256": "a60146f632c367075e5be1dc1aaa3c59eca0f12fc7d1f7fc16e52514ca055eda"
+  },
+  {
+    "path": "kiem_tra/export24.log",
+    "bytes": 2023,
+    "sha256": "ecce417861590fe63e11974c440986381129fcaf5d8bd003259b57dcdd396423"
+  },
+  {
+    "path": "kiem_tra/khoi_phuc_ocr_nguyen_van.json",
+    "bytes": 21573,
+    "sha256": "75945eb1d71ed5d5cf0253cfed6e5bba4b5e483535234c6d6eb96624fb5efabb"
+  },
+  {
+    "path": "kiem_tra/lam_sach_dau_cuoi.tsv",
+    "bytes": 7273,
+    "sha256": "b7737167aa57456ed1ffb623240545a95db6441e987a678fb905b97b76e82a3a"
+  },
+  {
+    "path": "kiem_tra/mau_10pct.json",
+    "bytes": 172,
+    "sha256": "23eccc6f24a951e8c48307574f8710afc8b36d56d71f6564057def4968690bc8"
+  },
+  {
+    "path": "kiem_tra/mau_10pct_goc.tsv",
+    "bytes": 114140,
+    "sha256": "0ab1c5ab76913059cf7225bdc3d604e7feeb23cf984bc99a3423d0e7040b134f"
+  },
+  {
+    "path": "kiem_tra/merge_map.json",
+    "bytes": 1346,
+    "sha256": "3325b056c982ea005798d346ff50855e76239a5d874227783bbb634a828f65bc"
+  },
+  {
+    "path": "kiem_tra/nguon_sha256.json",
+    "bytes": 164360,
+    "sha256": "0ec071405b9d34179d99af7db020906de9e117b8b01a81972597f75e5f737ba2"
+  },
+  {
+    "path": "kiem_tra/ra_soat_cung_kieu_bo_sung.json",
+    "bytes": 957,
+    "sha256": "3aefecad6827e5a650f496b68cafe9147c7a7ca23f9531fa1e3bbfb54b6d7b3a"
+  },
+  {
+    "path": "kiem_tra/ra_soat_ranh_gioi_va_ve_cat.json",
+    "bytes": 2910,
+    "sha256": "9736ea0d65ba9ed63a9cbc3817b9d9e446ea6cdbb25ffc2c75bfa74f75f97ae1"
+  },
+  {
+    "path": "kiem_tra/rebuild_cuoi.log",
+    "bytes": 4671,
+    "sha256": "7105c8758ff89e17e4ad0ee09b141b2b409e799795d3d8d2b3b2ba1e3352239f"
+  },
+  {
+    "path": "kiem_tra/rebuild_sau_ra_soat.log",
+    "bytes": 4670,
+    "sha256": "310d7ad1031ed764b0d4aadd657964a5e715dfec39f88968410b2aa93da7ba3e"
+  },
+  {
+    "path": "kiem_tra/rebuild_sau_tu_kiem.log",
+    "bytes": 4670,
+    "sha256": "c0f27027a528b59c7d94372ed9f2d51c15c9c3b10409af7966b79f4de6915e59"
+  },
+  {
+    "path": "kiem_tra/soat_tay_nghi_van_validate.tsv",
+    "bytes": 1041,
+    "sha256": "d6053993d783e47c9213ff0422952915d8f36657d397b76ed24ebf3b0caf1bfb"
+  },
+  {
+    "path": "kiem_tra/sua_sau_tu_kiem.json",
+    "bytes": 7665,
+    "sha256": "e0b349b77729577f4bff3760fd7e0dc77a7bcf9a43c0bc086548b5870dfcc72f"
+  },
+  {
+    "path": "kiem_tra/validate_dist.log",
+    "bytes": 734,
+    "sha256": "e9610ea121cdd67d37d57e1744de3bc016ed0fc9e31aabbcd3bcc6a3b6664c53"
+  },
+  {
+    "path": "kiem_tra/validate_package.log",
+    "bytes": 733,
+    "sha256": "e3971f9cb2c51d6934d6892767c001a264412362d277ff82f04eafe3bd42e9a3"
+  },
+  {
+    "path": "notes.xlsx",
+    "bytes": 524451,
+    "sha256": "38ac0f24f2d4d3b37576a835ddccbcd54878052c113005b7494d7c6927ee4527"
+  },
+  {
+    "path": "thong_ke.json",
+    "bytes": 2023,
+    "sha256": "ecce417861590fe63e11974c440986381129fcaf5d8bd003259b57dcdd396423"
+  },
+  {
+    "path": "tu_kiem_tra_10pct.tsv",
+    "bytes": 200521,
+    "sha256": "c0c56127310efdd0daf710324ef8274dd45292e3d36d3ba5a32a5b0614344483"
+  }
+]

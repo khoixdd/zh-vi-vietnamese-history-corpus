@@ -1,4 +1,4 @@
-24-003-01 | Phàm lệ (凡例) | 1-n | 凡例一集中詩…詞約而意已該 | PHÀM LỆ…bao quát đây đủ. ~ =Kk “ Và nấy=>— TẬP nầy | Ghép tiêu đề Việt. OCR chữ hoa đầu đoạn sửa theo ảnh ("— TẬP nầy"). |
+24-003-01 | Phàm lệ (凡例) | 1-n | 凡例一集中詩…詞約而意已該 | PHÀM LỆ…bao quát đây đủ. | Ghép tiêu đề Việt. OCR chữ hoa đầu đoạn sửa theo ảnh ("— TẬP nầy"). Rà nguyên văn: bỏ phép sửa OCR cũ =Kk “ Và nấy=>— TẬP nầy; giữ chữ trong luồng, cần ảnh. | Có
 24-003-02 | Phàm lệ (凡例) | 1-1 | 惟佳事膾炙…體例自别 | Duy thơ vinh các giai sự…giữ thề-lệ riêng biệt. |  |
 24-003-03 | Phàm lệ (凡例) | 1-1 | 一犬越史記…已詳於佳詠 | — Sách Đại-Việt Sử-Ký…đề vinh các giai sự. | File ghi 犬越史記 (大越史記). |
 24-003-04 | Phàm lệ (凡例) | 1-1 | 百男一篇…以示簡當 | Trong bài vinh «trăm trai»…cho được giản đáng. |  |
@@ -14,7 +14,7 @@
 24-003-X2 | Chức danh, mục lục | BO | 節次奉旨…總泳集卷一帝王上二十首 |  | Danh sách chức danh người kiểm duyệt (dạng bảng, văn bản Hán OCR nhiều chữ sai), tổng mục, tên quyển: không phải câu văn, không dóng. |
 24-003-B1 | Chức danh, mục lục | BOV |  | = Tm TƯỚC.-PHẦM…2o BÀI | Danh sách chức danh, mục lục, tên quyển và người dịch của bản dịch (Việt Thượng tr.24–36): không dóng. |
 24-004-01 | Hùng Vương (雄王) | 1-n | 雄王史記外紀…生貉龍君 | HÙNG - VƯƠNG…sinh ra Lạc-long-quản. | Ghép tiêu đề Việt. |
-24-004-02 | Hùng Vương (雄王) | 1-1 | 貉龍店娶…生雄王 | I1ac-long-quân lấy…rồi sinh Hùng-vương. ~ I1ac-long-quân=>Lạc-long-quân | File ghi 店 (văn cảnh: 君). |
+24-004-02 | Hùng Vương (雄王) | 1-1 | 貉龍店娶…生雄王 | I1ac-long-quân lấy…rồi sinh Hùng-vương. | File ghi 店 (văn cảnh: 君). Rà nguyên văn: bỏ phép sửa OCR cũ I1ac-long-quân=>Lạc-long-quân; giữ chữ trong luồng, cần ảnh. | Có
 24-004-03 | Hùng Vương (雄王) | 1-1 | 建國號日文郎…九德 | Vua Hùng-vương dựng nước…(còn sót mất một bộ). | Chú thích nhỏ (tên 15 bộ) chép liền trong file. |
 24-004-04 | Hùng Vương (雄王) | 1-1 | 置官名…媚族银 | Hùng-vương sắp-đặt tên các quan…gọi là Bö-chánh). |  |
 24-004-05 | Hùng Vương (雄王) | 1-1 | 世世以父傳子…日父道 | Đời đời cha truyền…phụ-đạo (đạo cha). |  |

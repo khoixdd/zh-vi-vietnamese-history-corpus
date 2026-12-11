@@ -14,10 +14,10 @@
 24-009-13 | Lý Nam Đế (李南帝) | 1-1 | 南征北拒…萬千春 | Tạm dịch:…pạn ngàn Ẻxuân. | Bài thơ. |
 24-010-01 | Triệu Việt Vương (趙越王) | 1-n | 趙越王史記外紀…趙肅之子 | TRIỆU VIỆT.VƯƠNG (23)…là Triệu-Túc.. | Ghép tiêu đề Việt. |
 24-010-02 | Triệu Việt Vương (趙越王) | 1-1 | 從南帝征伐…拜左將軍 | Nguyên Vương theo…Tả-tưởng quản. |  |
-24-010-03 | Triệu Việt Vương (趙越王) | 1-1 | 南帝退保屈獠…擊伯先 | Đến khi Lý Nam-đẽ…đánh lại Trần-bá-Tiên. ~ [tờ †O.b] => |  |
+24-010-03 | Triệu Việt Vương (趙越王) | 1-1 | 南帝退保屈獠…擊伯先 | Đến khi Lý Nam-đẽ…đánh lại Trần-bá-Tiên. - 「[tờ †O.b]@@Mốc trang/tiêu đề chạy, không thuộc lời dịch; bỏ riêng và giữ nguyên chữ còn lại.」 | Rà nguyên văn: bỏ phép sửa OCR cũ [tờ †O.b] =>; giữ chữ trong luồng, cần ảnh. | Có
 24-010-04 | Triệu Việt Vương (趙越王) | 1-1 | 霸先軍甚盛…今在東安縣 | Bá-Tiền có quân số…(tại huyện Đỏng-vên). |  |
 24-010-05 | Triệu Việt Vương (趙越王) | 1-1 | 共澤在朱鳶…四面沮洳 | Đầm Dạ-trạch ở về…đều là bùn-lầy cả. |  |
-24-010-06 | Triệu Việt Vương (趙越王) | 1-n | 光復率二萬…爲持乆計 | lriệu Quang-phục đốc-suất…đề làm kế lâu dài. ~ lriệu=>Triệu |  |
+24-010-06 | Triệu Việt Vương (趙越王) | 1-n | 光復率二萬…爲持乆計 | lriệu Quang-phục đốc-suất…đề làm kế lâu dài. | Rà nguyên văn: bỏ phép sửa OCR cũ lriệu=>Triệu; giữ chữ trong luồng, cần ảnh. | Có
 24-010-07 | Triệu Việt Vương (趙越王) | 1-1 | 霸先攻之竟不能得 | Bọn Trần-bá-Tiên tấn công…không thắng được trận nào. |  |
 24-010-08 | Triệu Việt Vương (趙越王) | n-n | 及李南帝崩…所向無敵 | Đến khi Lý Nam-đế…cũng không có ai địch nồi. ~ [tờ 1J-a] => |  |
 24-010-09 | Triệu Việt Vương (趙越王) | 1-1 | 會鿄有候景之亂…楊孱攻王 | Gặp lúc nhà Lương…đánh Triệu-vương. |  |
@@ -42,12 +42,12 @@
 24-012-B1 | Hậu Lý Nam Đế (後李南帝) | BOV |  | (27) llậu-Lý…NHẤT Z. 59 | Chú thích (27) và chữ đầu trang. |
 24-012-05 | Hậu Lý Nam Đế (後李南帝) | 1-1 | 在位三十二年 | Hạu-Lý Nam-dế ở ngồi được 32 năm. l ~ 32 năm. l=>32 năm. |  |
 24-012-06 | Hậu Lý Nam Đế (後李南帝) | 1-1 | 隋將楊方來侵…北歸崩 | Đến khi tướng nhà Tùy…dưa về Tàu rồi mất. |  |
-24-012-07 | Hậu Lý Nam Đế (後李南帝) | 1-1 | 民潟立祠…對趙越王祠 | Dân đia-phương lập…Triệu Việt-vương, |  |
+24-012-07 | Hậu Lý Nam Đế (後李南帝) | 1-1 | 民潟立祠…對趙越王祠 | Dân đia-phương lập…Triệu Việt-vương, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-012-B2 | Hậu Lý Nam Đế (後李南帝) | BOV |  | ị Thơ vinh…hưởng từ hoành 5, | Dòng dẫn, "Nguyên văn", phiên âm của bản dịch. |
 24-012-08 | Hậu Lý Nam Đế (後李南帝) | 1-1 | 君臣洲上…两祠横 | Tạm dịch:…đối diện nhau 5. | Bài thơ (bản dịch có hai bản dịch thơ). |
 24-013-01 | Phụ: Mai Hắc Đế (附梅黑帝) | 1-n | 附梅黒帝…香攬人 | oOo ¶ Phụ chép :…tỉnh Hà-tĩnh ngày nay). |  |
 24-013-02 | Phụ: Mai Hắc Đế (附梅黑帝) | 1-1 | 唐玄尊開玄十年據黑帝 | Vào năm thứ 10…tư xưng Hắc-đế. | File ghi 據黑帝 (thiếu 驩州稱). |
-24-013-03 | Phụ: Mai Hắc Đế (附梅黑帝) | n-n | 外結林邑…討平之 | Đối ngoại, Đế liên-kết…Mai Hắc-dế, |  |
+24-013-03 | Phụ: Mai Hắc Đế (附梅黑帝) | n-n | 外結林邑…討平之 | Đối ngoại, Đế liên-kết…Mai Hắc-dế, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-014-01 | Phụ: Phùng Hưng (馮興) | 1-n | 馮興舊史…唐林人 | oOo ¶ Phụ chép:…thuộc Giao-châu. ~ [ở 15 b] => |  |
 24-014-02 | Phụ: Phùng Hưng (馮興) | 1-1 | 豪富有勇力…能排牛搏虎 | Phùng.Hưng vốn con nhà…dễ như chơi. |  |
 24-014-03 | Phụ: Phùng Hưng (馮興) | 1-1 | 店大曆中…駭號都保 | Vào giữa khoảng…hiệu là Đô-bảo. |  |
@@ -58,22 +58,22 @@
 24-014-08 | Phụ: Phùng Hưng (馮興) | 1-1 | 眾立子安…朱巖洞 | Quan quản lập con…động Chậu-nham. |  |
 24-014-09 | Phụ: Phùng Hưng (馮興) | 1-1 | 安旣立…布葢大王 | Được lập lên…Bố-Cái đạai-vương. |  |
 24-014-10 | Phụ: Phùng Hưng (馮興) | 1-1 | 土人以其靈異…立祠祀之 | Người dia-phương cho…phía Tây Đỏô-phủ. |  |
-24-014-11 | Phụ: Phùng Hưng (馮興) | 1-n | 後唐置柔逺軍…安率眾降 | Đến sau, nhà Đường…ra hàng, |  |
+24-014-11 | Phụ: Phùng Hưng (馮興) | 1-n | 後唐置柔逺軍…安率眾降 | Đến sau, nhà Đường…ra hàng, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-014-12 | Phụ: Phùng Hưng (馮興) | 1-1 | 按唐書…不載鸿興事 | (Xét sách Đường thư…việc của Phùng-Hưng). |  |
 24-014-B1 | Phụ: Phùng Hưng (馮興) | BOV |  | oQOo (30) Trinh-nguyên…công-nguyên. | Chú thích (30) của bản dịch. |
-24-015-01 | Phụ: Khúc chúa (附曲主) | 1-n | 附曲主别史曲顥鴻州人 | Phụ chép :…ở đất Hồng-châu. ~ „ +‹HKhúc-Hạo=>Khúc-Hạo |  |
+24-015-01 | Phụ: Khúc chúa (附曲主) | 1-n | 附曲主别史曲顥鴻州人 | Phụ chép :…ở đất Hồng-châu. | Rà nguyên văn: bỏ phép sửa OCR cũ „ +‹HKhúc-Hạo=>Khúc-Hạo; giữ chữ trong luồng, cần ảnh. | Có
 24-015-02 | Phụ: Khúc chúa (附曲主) | 1-1 | 世爲世族…爲眾所推服 | Nối đời làm cự tộc…suy-tôn và cảm-phục. |  |
-24-015-03 | Phụ: Khúc chúa (附曲主) | 1-1 | 唐曾衮棄府城…請命于朝 | w„ Gặplúc Đường Tăng-Côn…triều-đình nhà Đường. ~ w„ Gặplúc=>Gặp lúc |  |
+24-015-03 | Phụ: Khúc chúa (附曲主) | 1-1 | 唐曾衮棄府城…請命于朝 | w„ Gặplúc Đường Tăng-Côn…triều-đình nhà Đường. | Rà nguyên văn: bỏ phép sửa OCR cũ w„ Gặplúc=>Gặp lúc; giữ chữ trong luồng, cần ảnh. | Có
 24-015-04 | Phụ: Khúc chúa (附曲主) | 1-1 | 唐帝因授之 | Vua Đường nhàn dịp ấy…chức quan Tiết-độ. |  |
 24-015-05 | Phụ: Khúc chúa (附曲主) | 1-1 | 颢憑籍舊業…稱節度 | Khúc-Hạo chỉ trông-cậy…tự xưng Tiết-độ. |  |
 24-015-06 | Phụ: Khúc chúa (附曲主) | 1-1 | 分定各處…蠲力役 | Khúc-Hạo phân định…lựa chọn lực.dich... |  |
 24-015-07 | Phụ: Khúc chúa (附曲主) | 1-1 | 又造户簿…甲長帥之 | Khúc-Hạo lại tạo-lập…đốc-suất thi-hành. |  |
 24-015-08 | Phụ: Khúc chúa (附曲主) | 1-1 | 政尚寬簡民獲蘇愈 | Về chính-sự…thoải-mái. |  |
 24-015-09 | Phụ: Khúc chúa (附曲主) | 1-1 | 额死承美襲位 | Đến khi Thừa-Hạao mất…nối ngôi. |  |
-24-015-10 | Phụ: Khúc chúa (附曲主) | 1-n | 鿄授之節钺…一十二州 | Nhà Lương trao cờ tiết…có 12 chân. ~ „ Ð “Địa hạt=>Địa hạt |  |
+24-015-10 | Phụ: Khúc chúa (附曲主) | 1-n | 鿄授之節钺…一十二州 | Nhà Lương trao cờ tiết…có 12 chân. | Rà nguyên văn: bỏ phép sửa OCR cũ „ Ð “Địa hạt=>Địa hạt; giữ chữ trong luồng, cần ảnh. | Có
 24-015-11 | Phụ: Khúc chúa (附曲主) | 1-1 | 後爲南漢主…所擒 | Sau Thừa-Mỹ bị chúa Nam-Hán…là Yềm bất. |  |
 24-015-12 | Phụ: Khúc chúa (附曲主) | 1-1 | 按唐書不載…不及承裕 | „ (Xét Đường-thư…Thừa-Du). i ~ Thừa-Du). i=>Thừa-Du). |  |
-24-016-01 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-n | 楊廷藝交州人 | oÕo - Phụ chép:…người đất Ái-châu). ~ Ể-„ => |  |
+24-016-01 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-n | 楊廷藝交州人 | oÕo - Phụ chép:…người đất Ái-châu). | Rà nguyên văn: bỏ phép sửa OCR cũ Ể-„ =>; giữ chữ trong luồng, cần ảnh. | Có
 24-016-02 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 初爲曲颢牙將 | Nguyên trước kia…cho Khúc Thừa-Hao. |  |
 24-016-03 | Phụ: Dương Đình Nghệ (楊廷藝) | n-n | 漢主龑遣…同謀舉事 | Đến khi chúa Nam.Hán…làm việc to lớn. |  |
 24-016-B1 | Phụ: Dương Đình Nghệ (楊廷藝) | BOV |  | (32) Trong bản Việt-sử…Trương-Lương, Trần-Bình. | Chú thích (32), (33) của bản dịch. |
@@ -83,7 +83,7 @@
 24-016-07 | Phụ: Dương Đình Nghệ (楊廷藝) | n-n | 寳至圍城…領州事 | Trần-Báu đến vậy thành…công việc của Giao-châu. |  |
 24-016-08 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 後爲牙將矯公羡所殺 | Đến sau, Dương-dinh-Nghệ…sát-hai. |  |
 24-016-B2 | Phụ: Dương Đình Nghệ (楊廷藝) | BOV |  | (31) Trường-hưng…1 tư { Ác mm | Chú thích (34) của bản dịch và chữ chân trang. |
-24-017-01 | Ngô Tiên Chúa (吳先主) | 1-n | 吳先主史記外紀…先主舉兵改羡 | NGÔ TIÊN-CHÚA (35)…mới cất quản đánh Công-liện. ~ S ACH=>SÁCH | Ghép tiêu đề Việt. |
+24-017-01 | Ngô Tiên Chúa (吳先主) | 1-n | 吳先主史記外紀…先主舉兵改羡 | NGÔ TIÊN-CHÚA (35)…mới cất quản đánh Công-liện. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ S ACH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-017-02 | Ngô Tiên Chúa (吳先主) | 1-1 | 羡以赂求救…劉龔 | Kiều-công-liện đem của…là Lưu-Yêm. |  |
 24-017-03 | Ngô Tiên Chúa (吳先主) | 1-1 | 襲欲因其亂…將宾救羡 | Lưu-Yêm muốn nhân lúc…cứu giúp Kiều-công-Tiện. |  |
 24-017-04 | Ngô Tiên Chúa (吳先主) | 1-1 | 獒自將屯之海門…聲援 | Lưu-Yêm tự làm tướng…cửu Kiên-công-Tiện. |  |
@@ -99,4 +99,4 @@
 24-017-13 | Ngô Tiên Chúa (吳先主) | 1-1 | 在位六年而薨 | Ngô-vương tại vị được 6 năm thì mất. |  |
 24-017-14 | Ngô Tiên Chúa (吳先主) | 1-1 | 遺命后兄…三哥遂簒位 | Trước khi làm chung…cướp lấy ngôi Vương. |  |
 24-017-B2 | Ngô Tiên Chúa (吳先主) | BOV |  | - Thơ vinh Ngô Tiên-chúa…ủu Tam-Kha». | Dòng dẫn, "Nguyên văn", phiên âm của bản dịch. |
-24-017-15 | Ngô Tiên Chúa (吳先主) | 1-1 | 戎衣一洗…成葉委三哥 | Tạm dịch:…Tam-Khahp». ~ Tam-Khahp»=>Tam-Kha» | Bài thơ. |
+24-017-15 | Ngô Tiên Chúa (吳先主) | 1-1 | 戎衣一洗…成葉委三哥 | Tạm dịch:…Tam-Khahp». | Bài thơ. Rà nguyên văn: bỏ phép sửa OCR cũ Tam-Khahp»=>Tam-Kha»; giữ chữ trong luồng, cần ảnh. | Có

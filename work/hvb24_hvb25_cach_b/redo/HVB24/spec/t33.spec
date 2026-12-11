@@ -55,7 +55,7 @@
 24-157-20 | Nguyễn Bỉnh Khiêm (阮秉謙) | 1-1 | 遂定計 |  Nguyễn-triề…bèn định kế. |  | 
 24-157-21 | Nguyễn Bỉnh Khiêm (阮秉謙) | 1-1 | 其後清使周燦稱之曰安南理學有程泉 |  Đến sau sứ …). (tờ 25a). |  | 
 24-157-B1 | Nguyễn Bỉnh Khiêm (阮秉謙) | BOV |  |  ¶ -T tư x Í…cự như nhiên | Dòng đầu trang, dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-157-22 | Nguyễn Bỉnh Khiêm (阮秉謙) | 1-1 | 曽聞理學有程泉世運隆污黙…臣閏莫希夷康節色矣詎如然 |  Tạm dịch: :…g như nhiên, | Bài thơ; Hán câu cuối có chữ hỏng; dấu phẩy cuối trọn bài OCR. | Có
+24-157-22 | Nguyễn Bỉnh Khiêm (阮秉謙) | 1-1 | 曽聞理學有程泉世運隆污黙…臣閏莫希夷康節色矣詎如然 | Tạm dịch: :…g như nhiên, | Bài thơ; Hán câu cuối có chữ hỏng; dấu phẩy cuối trọn bài OCR. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-158-01 | Võ Công Đạo (武公道) | 1-n | 武公道史記武公道唐安慕澤人少以俊爽稱 |  ¶ VÕ-CÔNG-Đ…à tuấn sáng. | Ghép tiêu đề Việt. | 
 24-158-02 | Võ Công Đạo (武公道) | 1-1 | 黎嘉尊永夀進士 |  Năm niên. h…đậu Tiến-sĩ. |  | 
 24-158-03 | Võ Công Đạo (武公道) | n-n | 熙尊正和初爲都御史㑹尚書武惟㫁奉命赴闗受莫俘 |  Đầu năm Chá… của họ Mạc. | Lỗi nghĩa: 受莫俘 (nhận tù binh họ Mạc), Việt "thọ phong". | 

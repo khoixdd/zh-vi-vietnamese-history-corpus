@@ -9,7 +9,7 @@
 24-196-07 | Đỗ Thích (杜釋) | 1-1 | 遂收捕斬之臠慮轉切音妾割也其肉國人争啖音淡之 |  Thích bị bắ…anh nhau ăn. | Chú âm nghĩa 臠 啖 chép liền trong Hán. | 
 24-196-08 | Đỗ Thích (杜釋) | 1-1 | 按太平立年得誠文曰社釋弑…路絶人行人以爲天数自定云 |  ¶ Xét: Niên…iời đã định. | Giữ trọn sấm bốn câu; khác số năm trong Hán 太平立年 (OCR) và Việt năm thứ 5. | Có
 24-196-B2 | Đỗ Thích (杜釋) | BOV |  |  ¶ Thơ uịnh …ỉ khát phầu. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-196-09 | Đỗ Thích (杜釋) | 1-1 | 逆弑丁丁䜟語浮徒然希覬速…簷霤承飛雨八口流星正渴不 |  “Tạm dịch.—…t khát liền, | Bài thơ; chữ cuối Hán 不 nghi OCR sai, cần ảnh. | Có
+24-196-09 | Đỗ Thích (杜釋) | 1-1 | 逆弑丁丁䜟語浮徒然希覬速…簷霤承飛雨八口流星正渴不 | “Tạm dịch.—…t khát liền, | Bài thơ; chữ cuối Hán 不 nghi OCR sai, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-197-01 | Lê Văn Thịnh (黎文盛) | 1-n | 黎文盛史記黎文盛嘉定東究…預選進侍帝學累遷兵部侍郎 |  ¶ LH LÊ-VĂN…Bộ Thị Lang. ~ LH LÊ=>LÊ | Ghép tiêu đề; bỏ rác trước tiêu đề. | 
 24-197-02 | Lê Văn Thịnh (黎文盛) | 1-1 | 九年以宋人侵疆命如宋議順…因以保樂六縣宿桑六峒歸之 |  Năm thứ 9, …ng Túc Tang. | Gộp vì Việt nối bằng dấu phẩy. | 
 24-197-03 | Lê Văn Thịnh (黎文盛) | 1-1 | 還進太師 |  Khi về nước…ong Thái Sư. |  | 
@@ -17,13 +17,13 @@
 24-197-05 | Lê Văn Thịnh (黎文盛) | 1-1 | 帝以戈投之 |  Vua mới cảm…áo ném sang. |  | 
 24-197-06 | Lê Văn Thịnh (黎文盛) | 1-1 | 須臾霧散 |  Sương mù thoáng tan. |  | 
 24-197-07 | Lê Văn Thịnh (黎文盛) | 1-n | 船中有虎獲之乃太師文盛也 |  Trong thuyề…ê Văn Thịnh. |  | 
-24-197-08 | Lê Văn Thịnh (黎文盛) | 1-1 | 帝以大臣有裨贊功不忍殺流洮江 |  Vua thương … Thao Giang, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-197-08 | Lê Văn Thịnh (黎文盛) | 1-1 | 帝以大臣有裨贊功不忍殺流洮江 | Vua thương … Thao Giang, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-197-B1 | Lê Văn Thịnh (黎文盛) | BOV |  |  ¶ T ti. í A…thi Thái sư. | Dòng đầu trang, dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-197-09 | Lê Văn Thịnh (黎文盛) | 1-1 | 文學徒爲進取資蠻奴私畜日…一擊昏氛散妖虎原來是太師 |  Tụm-dịch.— …nh Dại thần, | Bài thơ. | 
+24-197-09 | Lê Văn Thịnh (黎文盛) | 1-1 | 文學徒爲進取資蠻奴私畜日…一擊昏氛散妖虎原來是太師 | Tụm-dịch.— …nh Dại thần, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-198-01 | Đỗ Anh Vũ (杜英武) | 1-n | 杜英武史記杜英武李神尊母杜太后之弟 |  ¶ ˆ ĐÔ-ANH-…ý Thần Tông. ~ ˆ ĐÔ=>ĐÔ | Ghép tiêu đề; bỏ rác đầu vế. | 
 24-198-02 | Đỗ Anh Vũ (杜英武) | 1-1 | 收貌瓌姑囬切此瑰同竒也偉善舞能歌 |  Mặt mũi khô…ghề múa hát. | Chú âm nghĩa 瓌 chép liền. | 
 24-198-03 | Đỗ Anh Vũ (杜英武) | 1-n | 八嵗神尊選補上林弟子年十六擢八内侍惟幄寵冠六尚 |  Khi lên tắm… hơn ai hết. | Gộp tuổi tám và mười sáu do dấu phẩy. | 
-24-198-04 | Đỗ Anh Vũ (杜英武) | 1-1 | 神尊后黎乆欲私之 |  Thần Tông H…m đã từ lâu. |  | 
+24-198-04 | Đỗ Anh Vũ (杜英武) | 1-1 | 神尊后黎乆欲私之 | Thần Tông H…m đã từ lâu. | Hán 乆欲私之 (từ lâu muốn tư thông), Việt kể đã thông dâm từ lâu; giữ khác nghĩa về tình trạng. |
 24-198-05 | Đỗ Anh Vũ (杜英武) | 1-1 | 神尊崩 |  Thân Tôn mất. |  | 
 24-198-06 | Đỗ Anh Vũ (杜英武) | 1-1 | 太子立是爲英尊 |  Thái Tử lên…là Ảnh Tông. |  | 
 24-198-07 | Đỗ Anh Vũ (杜英武) | 1-1 | 黎太后以英武爲宮殿令知内外事 |  Lê Thái Hậu…trong ngoài. |  | 
@@ -35,10 +35,10 @@
 24-198-13 | Đỗ Anh Vũ (杜英武) | 1-1 | 英武因此益驕居朝廷則攘臂…頤指氣使眾皆側目而莫敢言 |  Vì thế, Anh…ông dám nói. |  | 
 24-198-14 | Đỗ Anh Vũ (杜英武) | 1-n | 駙馬楊嗣明將一軍武帶等謀…不克五十餘人皆爲英武所害 |  Phò Mã Dươn…Vũ giết hại. |  | 
 24-198-15 | Đỗ Anh Vũ (杜英武) | 1-n | 後阮國使宋回請置銅匦古委…也於庭令有言事者投書其中 |  Sau có Nguy…bỏ giấy vào. | Chú âm nghĩa 匦 chép liền trong Hán. | 
-24-198-16 | Đỗ Anh Vũ (杜英武) | 1-1 | 有暗投匿名書言英武作亂英武誣國所爲酖殺之 |  Có giấy nặc…ốc độc chết, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
-24-198-17 | Đỗ Anh Vũ (杜英武) | 1-1 | 大定十九年死 |  ¶ Năm Độl D…Ánh Vũ giẾt, | OCR Việt hỏng niên hiệu và chết/giết, giữ nguyên, cần ảnh. | Có
+24-198-16 | Đỗ Anh Vũ (杜英武) | 1-1 | 有暗投匿名書言英武作亂英武誣國所爲酖殺之 | Có giấy nặc…ốc độc chết, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-198-17 | Đỗ Anh Vũ (杜英武) | 1-1 | 大定十九年死 | ¶ Năm Độl D…Ánh Vũ giẾt, | OCR Việt hỏng niên hiệu và chết/giết, giữ nguyên, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-198-B1 | Đỗ Anh Vũ (杜英武) | BOV |  |  ¶ Thơ uịnh …u thùy than, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-198-18 | Đỗ Anh Vũ (杜英武) | 1-1 | 上林子弟意中人别殿金吾不…歸泉全首領公鄉駢戮有誰伸 |  Tạm dịch.— …n công thần, | Bài thơ. | 
+24-198-18 | Đỗ Anh Vũ (杜英武) | 1-1 | 上林子弟意中人别殿金吾不…歸泉全首領公鄉駢戮有誰伸 | Tạm dịch.— …n công thần, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-199-01 | Trần Thủ Độ (陳守度) | 1-n | 陳守度史記陳守度天長卽墨人陳太尊叔父 |  ¶ ˆ 9 „I TR…n Thái Tông. ~ ˆ 9 „I TRẦN=>TRẦN | Ghép tiêu đề; bỏ rác OCR trước tiêu đề. | 
 24-199-02 | Trần Thủ Độ (陳守度) | 1-1 | 李末以外戚進用 |  Cuối triều …bồ làm quan. |  | 
 24-199-03 | Trần Thủ Độ (陳守度) | n-1 | 昭皇初爲殿前都指揮使知城…八嵗以守度姪選爲祗候正首 |  Xưa, thời v…u Chính Thủ. | Gộp vì dấu phẩy sau chức Đô chỉ huy sứ. | 
@@ -54,14 +54,14 @@
 24-199-13 | Trần Thủ Độ (陳守度) | 1-1 | 守度聞之拔一劔厲聲曰殺賊桞 |  Thủ Độ được… "giặc Liễu. |  | 
 24-199-14 | Trần Thủ Độ (陳守度) | 1-1 | 杏尊匿柳于舶 |  Thái Đô dấu…oang thuyền. | Hán 杏尊 và Việt Thái Đô đều OCR hỏng, cần ảnh. | Có
 24-199-15 | Trần Thủ Độ (陳守度) | 1-n | 守度大怒投劍于江晟是走狗耳安知爾父兄之順逆乎 |  Thủ Độ giận…ười như thế. |  | 
-24-199-16 | Trần Thủ Độ (陳守度) | 1-n | 太宗和觧之乃止 |  Thải lòng d…c thành yên, | Trọn đoạn, dấu câu cuối OCR cần ảnh. | Có
+24-199-16 | Trần Thủ Độ (陳守度) | 1-n | 太宗和觧之乃止 | Thải lòng d…c thành yên, | Trọn đoạn, dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-199-17 | Trần Thủ Độ (陳守度) | 1-n | 守度無學問而才畧遇一人 |  ¶ Thủ Đỏ vố…ì hơn người. |  | 
 24-199-18 | Trần Thủ Độ (陳守度) | 1-n | 太尊得天下皆其謀力爲國倚…言告之守度卽以金錢與其人 |  Thải Tông đ…bạc đưa cho. | Gộp do dấu phẩy nối các vế từ vua được nước đến người đàn hặc. | 
 24-199-19 | Trần Thủ Độ (陳守度) | 1-1 | 太尊嘗欷以守度兄安國爲相 |  Thải Tòng t…c làm Tướng. |  | 
 24-199-20 | Trần Thủ Độ (陳守度) | 1-n | 守度曰如以安國爲賢則臣請…弟並相朝廷之事如之何乃止 |  Thủ Đô nói:…ng mới thôi. | Giữ trọn lời Thủ Độ về hai anh em cùng làm tướng. | 
-24-199-21 | Trần Thủ Độ (陳守度) | 1-1 | 後歷聖尊朝而卒年七十一贈尚父太師忠武大王 - 「尚父」 |  Rồi qua tới…ũ Đại Vương. | Việt lược danh xưng 尚父, cắt riêng Hán. | 
+24-199-21 | Trần Thủ Độ (陳守度) | 1-1 | 後歷聖尊朝而卒年七十一贈尚父太師忠武大王 | Rồi qua tới…ũ Đại Vương. | Việt lược danh xưng 尚父 trong chức tước, giữ cặp theo quy tắc khác/lược vài chữ về chức danh. |
 24-199-B1 | Trần Thủ Độ (陳守度) | BOV |  |  ¶ 1hơ uịnh …bại gia quy. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-199-22 | Trần Thủ Độ (陳守度) | 1-1 | 昭皇有尚及靈慈拔草生坑虐…安知人道重陳家自是敗家規 |  Tạm dịch .—…ần từ đó tệ, | Bài thơ. | 
+24-199-22 | Trần Thủ Độ (陳守度) | 1-1 | 昭皇有尚及靈慈拔草生坑虐…安知人道重陳家自是敗家規 | Tạm dịch .—…ần từ đó tệ, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-200-01 | Trần Ích Tắc (陳益稷) | 1-n | 陳益稷史記陳益稷陳太尊次子封昭國王 |  › ¶ TRĂN-ÍC… Quốc Vương. | Ghép tiêu đề. | 
 24-200-02 | Trần Ích Tắc (陳益稷) | 1-1 | 聰明好學通缱六藝文章冠世 |  Thỏng minh,…ng nhất đời. |  | 
 24-200-03 | Trần Ích Tắc (陳益稷) | 1-n | 嘗開學堂于第之右集四方文士就學給以衣食 |  Thường ngôi… ăn, áo mặc. | Lỗi nghĩa: Hán mở học đường bên phải phủ, Việt ngồi bên hữu học đường giảng sách. | 
@@ -76,11 +76,11 @@
 24-200-12 | Trần Ích Tắc (陳益稷) | 1-n | 及元兵敗隨北歸鄂州元人遥授湖廣行省平章 |  Đến khi (qu…h Hồ, Quảng. | Lỗi nghĩa: Hán ban chức Hồ Quảng hành tỉnh Bình chương, Việt "giao cho các quan". | 
 24-200-13 | Trần Ích Tắc (陳益稷) | 1-1 | 後陳復通好于元 |  ¶ Về sau, T… với Nguyên. |  | 
 24-200-14 | Trần Ích Tắc (陳益稷) | 1-1 | 阮代乏使至鄠州見益稷與諸…稷曰汝無乃昭道王家書兒乎 |  Nguyễn Đại …Vương không. | OCR Việt đứt/hỏng lời đối thoại qua trang, giữ nguyên và cần ảnh. | Có
-24-200-15 | Trần Ích Tắc (陳益稷) | 1-n | 代之曰世異事遷代乏素爲昭…平章初爲帝子今反爲降虜也 - 「代之曰」 |  Đại Phạp tr…à hàng giặc. | Giữ trọn lời đáp; Việt mất lời dẫn Đại Phạp đáp, Hán 代之曰 cắt riêng. | 
+24-200-15 | Trần Ích Tắc (陳益稷) | 1-n | 代之曰世異事遷代乏素爲昭…平章初爲帝子今反爲降虜也 - 「世異事遷」 | Đại Phạp tr…à hàng giặc. | Giữ lời dẫn Đại Phạp đáp vì câu Việt là lời đáp; Việt lược trọn vế thế đổi việc dời (世異事遷), cắt riêng vế này. |
 24-200-16 | Trần Ích Tắc (陳益稷) | 1-1 | 益稷有慚色 |  Ích Tắc có …) dáng thẹn. |  | 
 24-200-17 | Trần Ích Tắc (陳益稷) | 1-1 | 元成尊世賜漢陽田五百項旣而奪之 |  ¶ Nguyên Th…sau thu lại. |  | 
 24-200-18 | Trần Ích Tắc (陳益稷) | 1-1 | 武尊重給如故 |  Đời vua Vũ … cấp như cũ. |  | 
 24-200-19 | Trần Ích Tắc (陳益稷) | 1-1 | 年七十餘卒于北 |  Đến năn ngo… ở nước Tàu. |  | 
 24-200-X1 | Trần Ích Tắc (陳益稷) | BO | 嘻笑出之更勝於怨 |  | Lời bình chữ nhỏ không có dịch tương ứng. | 
 24-200-B1 | Trần Ích Tắc (陳益稷) | BOV |  |  ¶ Thơ uiịnh…thận vật cơ. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-200-20 | Trần Ích Tắc (陳益稷) | 1-1 | 三眼何來復驟歸一生學行両…虜寕無恥昭道書兒罵愼勿譏 |  Tạm dịnh.— …hẳng bỏ chê, | Bài thơ. | 
+24-200-20 | Trần Ích Tắc (陳益稷) | 1-1 | 三眼何來復驟歸一生學行両…虜寕無恥昭道書兒罵愼勿譏 | Tạm dịnh.— …hẳng bỏ chê, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

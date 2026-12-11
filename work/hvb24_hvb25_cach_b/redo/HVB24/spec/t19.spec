@@ -1,17 +1,16 @@
-24-092-01 | Mạc Đĩnh Chi (莫挺之) | 1-n | 莫挺之史記…以自擬 | MẠC ĐỈNH-CHI…đề tự nói mình (216), | Ghép tiêu đề Việt. |
-24-092-02 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 陳英尊狀元充内書家奉使如元 | lờ 6-b] Thi đậu…(nhà Nguyên). |  |
+24-092-01 | Mạc Đĩnh Chi (莫挺之) | n-n | 莫挺之史記…陳英尊狀元充内書家奉使如元 | MẠC ĐỈNH-CHI…(nhà Nguyên). - 「lờ 6-b]@@Mốc tờ OCR chen giữa đoạn qua trang, không thuộc lời dịch.」 | Ghép tiêu đề; gộp đoạn kể qua trang vì bản Việt nối dấu phẩy, bỏ riêng mốc tờ OCR, cần ảnh dấu câu. | Có
 24-092-03 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 元人以貌陋鄙之 | Vua tôi nhà Nguyên…xem thường. |  |
 24-092-04 | Mạc Đĩnh Chi (莫挺之) | 1-n | 一日宰臣召八府…我爲聖朝除之 | Một hôm, quan Tê-tướng…trừ khử đi (217). - 「(216) Bài phú…ý chí của mình.」 |  |
 24-092-05 | Mạc Đĩnh Chi (莫挺之) | n-n | 眾其服共能…命爲銘 | Mọi người phải phục…vào chiếc quạt. |  |
 24-092-06 | Mạc Đĩnh Chi (莫挺之) | 1-n | 挺之秉筆立就…有是夫 | Ông lập tức cầm bút…rõ rành giống nhau ». - 「Nguyên-văn :…hữu thị phù!」 - 「(217) Hàn phi-.Tử…thêm trưởng ác」 | Bài minh quạt; bỏ "Nguyên văn", phiên âm. |
-24-092-07 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 元人益嘉嘆焉 | Từ hôm đó…thần phục ông. |  |
+24-092-07 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 元人益嘉嘆焉 | Từ hôm đó…thần phục ông. | Lỗi nghĩa: 嘉嘆 là khen ngợi thán phục, Việt thần phục; giữ nguyên cặp. |
 24-092-08 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 明尊朝寵遇尤至 | Tới đời Trần Minh-Tông…hơn nữa. |  |
 24-092-09 | Mạc Đĩnh Chi (莫挺之) | 1-n | 居官清潔…其清操如此 | Ông làm quan liêm khiết…đại đề là như thế. |  |
-24-092-10 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 歴事憲尊終大僚班左僕射 | Thờ trải triều…tả-bộc-xa. ~ Đại- liêu=>Đại-liêu |  |
+24-092-10 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 歴事憲尊終大僚班左僕射 | Thờ trải triều…tả-bộc-xa. | Rà nguyên văn: bỏ phép sửa OCR cũ Đại- liêu=>Đại-liêu; giữ chữ trong luồng, cần ảnh. | Có
 24-092-B1 | Mạc Đĩnh Chi (莫挺之) | BOV |  | Thơ vinh: Mạc Đỉnh-Chi…hậu duê tr». (220) | Dòng dẫn, "Nguyên văn", chú thích (218), (219), phiên âm. |
 24-092-11 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 玉井蓮花…後裔私 | Tạm dịch:…đề cháu con». | Bài thơ. |
 24-092-12 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 英登庸是其孫 | (220) Theo chú thích của nguyên bản;…Mạc-đỉnh-Chi. | Lời chú của bản Hán; bản dịch để thành chú thích (220). |
-24-093-01 | Chu An (朱安) | 1-n | 朱安史記朱安清潭光烈人 | CHU-AN…(nay là Thanh-trì). ~ TnEo Sử-ký=>Theo Sử-ký | Ghép tiêu đề Việt. |
+24-093-01 | Chu An (朱安) | 1-n | 朱安史記朱安清潭光烈人 | CHU-AN…(nay là Thanh-trì). | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ TnEo Sử-ký=>Theo Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-093-02 | Chu An (朱安) | n-n | 性刚介清修…及門成就者眾 | Tính tình cương trực…thành đạt. |  |
 24-093-03 | Chu An (朱安) | 1-1 | 陳明尊以道學…國子監司業 | [Jờ 8-a] Triều Trần Minh-Tông…Quốc-Lử-giám. |  |
 24-093-04 | Chu An (朱安) | 1-n | 後裕尊怠于政事…乃掛冠歸田 | Tới triều Dụ-Tòông…xin về cầy ruộng. |  |
@@ -32,7 +31,7 @@
 24-094-05 | Trương Đỗ (張杜) | 1-1 | 陳睿尊朝爲御史大夫 | Vào triều Trần Duê-Tòng…Đạai-phu. |  |
 24-094-06 | Trương Đỗ (張杜) | 1-1 | 邊臣杜子平…宜加兵討之 | Hồi đó…cất quân đánh. |  |
 24-094-07 | Trương Đỗ (張杜) | 1-1 | 睿尊大怒下詔舰征 | Vua Trần Duê-Tòng nồi giận…thân chỉnh. |  |
-24-094-08 | Trương Đỗ (張杜) | n-n | 杜諫曰占城…掛冠而去 | Ông bèn can rằng:…từ quan về. ~ chưa muộn. êm m Ba lần=>chưa muộn. Ba lần |  |
+24-094-08 | Trương Đỗ (張杜) | n-n | 杜諫曰占城…掛冠而去 | Ông bèn can rằng:…từ quan về. | Rà nguyên văn: bỏ phép sửa OCR cũ chưa muộn. êm m Ba lần=>chưa muộn. Ba lần; giữ chữ trong luồng, cần ảnh. | Có
 24-094-09 | Trương Đỗ (張杜) | 1-n | 杜居官清貧…亦以清貧稱 | Trương-Đỗ làm quan…như ông vậy. |  |
 24-094-B1 | Trương Đỗ (張杜) | BOV |  | Thơ vinh Trương-Đỗ…chiếu hậu côn. » | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-094-10 | Trương Đỗ (張杜) | 1-1 | 三疏安知…詔後昆 | Tạm dịch:…giữ nếp xưa.» | Bài thơ. |

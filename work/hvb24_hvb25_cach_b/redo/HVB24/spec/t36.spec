@@ -8,7 +8,7 @@
 24-167-08 | Phạm Ngũ Lão (范五老) | 1-n | 七卒年年六十窬聞上輟朝五日 |  ¶ Năm thứ b…ào năm ngày. | Khác số: Hán 六十窬 (hơn sáu mươi), Việt "sáu mươi". | 
 24-167-09 | Phạm Ngũ Lão (范五老) | 1-1 | 五老行軍有紀律待將校如家…得必以充軍儲視財貨泊如也 |  ¶ Ông Phạm …cải nhẹ lắm. |  | 
 24-167-10 | Phạm Ngũ Lão (范五老) | 1-n | 性喜吟咏嘗有詩云横槊江山…功名債羞向作咱人間説武侯 |  Tánh ông ưa…õö-hầu. (19) - 「4 ở há ở & 4…Tu hướng nhơn gian thuyết Võ-hầu.@@Chữ Hán OCR hỏng và phiên âm.」 | Thơ trong truyện; chữ Hán 作咱 có rác OCR, cần ảnh. | Có
-24-167-11 | Phạm Ngũ Lão (范五老) | 1-1 | 功業顯著爲一辰名將云 |  ¶ Công nghi…t thời gian, | Trọn đoạn nhận định; dấu câu cuối OCR cần ảnh. | Có
+24-167-11 | Phạm Ngũ Lão (范五老) | 1-1 | 功業顯著爲一辰名將云 | ¶ Công nghi…t thời gian, | Trọn đoạn nhận định; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-167-B1 | Phạm Ngũ Lão (范五老) | BOV |  |  (49 Tức Khô…m xí Võ-hầu. | Chú thích (19), dòng dẫn, chữ Hán OCR hỏng, phiên âm. | 
 24-167-12 | Phạm Ngũ Lão (范五老) | 1-1 | 薄伐牢占展壯猷當辰名將罕…只在能同欲不負高吟企武侯 |  Jum dịch Mớ…sánh Võ-hầu. - 「m„@@Rác OCR chen trong bài thơ.」 | Bài thơ; bỏ rác OCR giữa hai câu thơ. | 
 24-168-01 | Thiều Thốn (韶寸) | n-n | 韶寸史記韶寸清化人陳裕尊…中樂之後以弟驕黠連坐落職 |  ¶ THIỀU-THỐ…c (20) luon. | Ghép tiêu đề; gộp vì Việt nối bằng dấu phẩy. Lỗi nghĩa: 弟驕黠 là em kiêu ngạo gian giảo, Việt hiểu như tên riêng "Riệu-Riệt". | 
@@ -30,7 +30,7 @@
 24-169-09 | Trần Ngô Lang (陳吾郎) | n-1 | 帝命囚於江口曰禮召吾郎八…曰我有金甕藏宮中汝當往取 |  Vua sai bỏ …trở về lấy». | Gộp do dấu phẩy nối sau bỏ tù Nhật Lễ. | 
 24-169-10 | Trần Ngô Lang (陳吾郎) | 1-1 | 吾郎跪聽 |  Ông Ngỏ-Lan…qui để nghe. |  | 
 24-169-11 | Trần Ngô Lang (陳吾郎) | 1-1 | 曰禮格殺之 |  Tên Nhựt-Lể…ng Ngò Lang. |  | 
-24-169-12 | Trần Ngô Lang (陳吾郎) | 1-1 | 事聞命殺日禮贈吾郎八内司馬謚忠敏 |  ¶ Vua nghe …«Trung-mẫn», | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-169-12 | Trần Ngô Lang (陳吾郎) | 1-1 | 事聞命殺日禮贈吾郎八内司馬謚忠敏 | ¶ Vua nghe …«Trung-mẫn», | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-169-B1 | Trần Ngô Lang (陳吾郎) | BOV |  |  ¶ Thơ Vịnh …ện bảo thân. | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. | 
 24-169-13 | Trần Ngô Lang (陳吾郎) | 1-1 | 忍視娼兒濁紫宸潛通消息復…終遭詒明大哲哉伊誰善保身 |  Tạm dịch Nỡ…ết bảo thản. | Bài thơ; luồng Hán có chữ 明 chen trước 大哲哉, cần ảnh. | Có
 24-169-14 | Trần Ngô Lang (陳吾郎) | 1-n | 臣従善公綿審奉閲謹嚴 |  Lời phê # X… phụng duyệt - 「Lời phê # X Phiên âm Cần, nghiêm.@@Dòng dẫn và phiên âm lời phê.」 - 「ÉKsmxs ⁄^ # 8% ^ M@@Chữ Hán OCR hỏng.」 | Lời phê Tùng Thiện công. | 
@@ -44,7 +44,7 @@
 24-170-08 | Đinh Liệt (丁列) | 1-1 | 旣至州㑹化州蠻道成爲道諭所攻来乞援 |  Khi đến châ…ng cửu viện. |  | 
 24-170-09 | Đinh Liệt (丁列) | n-1 | 列分兵助擊獲人口象匹以歸…有譖之者太后令縻之尋赦出 |  Ông Lê-Liệt…rồi tha cho. | Gộp vì dấu phẩy nối sau giúp đánh quân man. | 
 24-170-10 | Đinh Liệt (丁列) | 1-1 | 延寕間復爲太保 |  Trong năm D…ức thái-bảo. |  | 
-24-170-11 | Đinh Liệt (丁列) | 1-1 | 諒山王宜民弑递列與阮熾等…與黎凌伐琴蠻進位太師輔政 |  Lạng-Sơn-Vư…ư phụ-chảnh, | Trọn đoạn tiểu truyện; dấu phẩy cuối đoạn OCR cần ảnh. | Có
+24-170-11 | Đinh Liệt (丁列) | 1-1 | 諒山王宜民弑递列與阮熾等…與黎凌伐琴蠻進位太師輔政 | Lạng-Sơn-Vư…ư phụ-chảnh, | Trọn đoạn tiểu truyện; dấu phẩy cuối đoạn OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-170-12 | Đinh Liệt (丁列) | 1-1 | 鴻德元年聖尊親征占城命列…發破闍槃城扵其主茶全還京 |  ¶ Năm Höồng…oàn về kinh. |  | 
 24-170-13 | Đinh Liệt (丁列) | 1-n | 二年卒後追封穆王 |  ¶ Qua năm t…g Mục-Vương. |  | 
 24-170-B1 | Đinh Liệt (丁列) | BOV |  |  ¶ Thơ Vịnh …n Địch binh. | Dòng dẫn, chữ Hán OCR hỏng, chú thích (21)(22), dòng đầu trang và phiên âm. | 
@@ -60,8 +60,8 @@
 24-171-09 | Trịnh Khả (鄭可) | 1-1 | 明人見呵猝至出兵拒于寕橋可迎擊大破之俘獲以千計 |  Người nhà M…n quản giặc. |  | 
 24-171-10 | Trịnh Khả (鄭可) | 1-1 | 太一祖自清化進圍束都命可攻三江城挍之 |  ¶ Vua Lê Th…ug phá được. |  | 
 24-171-11 | Trịnh Khả (鄭可) | n-1 | 拜少尉明大舉出援可與明沐晟相拒于梨花開 |  Vua thăng 1…Lê-ba-tiuan. | Gộp vì Việt nối bằng dấu phẩy. | 
-24-171-12 | Trịnh Khả (鄭可) | 1-1 | 太祖密令坚壁勿與戰 |  ¶ Vua Lê-Th…-Thăng thua. - 「, chờ khí nào Liêu-Thăng thua@@Vế Việt thêm: mệnh lệnh Hán chỉ bảo giữ vững thành, không giao chiến.」 | Vế Việt thêm chờ Liễu Thăng thua trong cùng câu, cắt riêng. | 
-24-171-13 | Trịnh Khả (鄭可) | 1-1 | 俄而柳昇敗晟奔退可乘之大…其軍於冷水溝丹舍斬萬餘級 |  Mục-Thành l…ạn đầu giặc. |  | 
+24-171-12 | Trịnh Khả (鄭可) | n-1 | 太祖密令坚壁勿與戰俄而柳昇敗 | ¶ Vua Lê-Th…-Thăng thua. | Việt đưa việc Liễu Thăng thua vào lời dặn chờ; ghép cùng phạm vi Hán và giữ lỗi thời/ý nghĩa. |
+24-171-13 | Trịnh Khả (鄭可) | 1-1 | 晟奔退…斬萬餘級 | Mục-Thành l…ạn đầu giặc. |  |
 24-171-14 | Trịnh Khả (鄭可) | 1-n | 順天初論功加金紫榮禄大夫…袋銀符尋命兼知宣光招討使 |  ¶ Đầu năm T…Tuyên-quang. |  | 
 24-171-15 | Trịnh Khả (鄭可) | 1-1 | 辰哀牢昆孤新立其一臣軻賴不臣 |  Lúc bấy giờ…phần nghịch. |  | 
 24-171-16 | Trịnh Khả (鄭可) | 1-1 | 昆孤求援太祖命可出師誅軻賴定其國凱還陞八内少一保 |  Vua Côn-Cô …i Thiếu-bao. |  | 

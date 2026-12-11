@@ -18,11 +18,11 @@
 24-204-18 | Nguyễn Công Hãng (阮公沆) | 1-1 | 日晏乃出 |  Đến chiều ai nấy ra về. |  | 
 24-204-19 | Nguyễn Công Hãng (阮公沆) | 1-1 | 嘗與鄭樌音貫等勸棡衣黄派色服 |  ¶ Công Hãng…mặc áo vàng. | Chú âm 樌 chép liền trong Hán. | 
 24-204-20 | Nguyễn Công Hãng (阮公沆) | n-1 | 棡不敢従但服紫色而巳又爲…天天下朝覲不之昇龍而之巳 |  Cương không…u tại Cò Bi. | Gộp vì dấu phẩy sau chỉ mặc áo tía. | 
-24-204-21 | Nguyễn Công Hãng (阮公沆) | 1-n | 後棡暴死于如京社名事始寝 |  Sau Cương đ…ng thi hành, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Chú 社名 chép liền trong Hán. | Có
+24-204-21 | Nguyễn Công Hãng (阮公沆) | 1-n | 後棡暴死于如京社名事始寝 | Sau Cương đ…ng thi hành, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Chú 社名 chép liền trong Hán. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-204-22 | Nguyễn Công Hãng (阮公沆) | 1-1 | 昏德公永慶初進吏部尚書加太傅 |  ¶ (Tờ33a) N…ng Thái Phó. |  | 
 24-204-23 | Nguyễn Công Hãng (阮公沆) | 1-1 | 公沆秉政日乆權傾中外暴驕恣 |  Cổng Hãng c…g kiêu căng. |  | 
 24-204-24 | Nguyễn Công Hãng (阮公沆) | 1-1 | 晚爲鄭杜所不悦出爲宣光承政使 |  Về sau bị T…ừa Chính Sứ. |  | 
-24-204-25 | Nguyễn Công Hãng (阮公沆) | 1-1 | 尋賜死 |  Rồi bắt phải chết, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-204-25 | Nguyễn Công Hãng (阮公沆) | 1-1 | 尋賜死 | Rồi bắt phải chết, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-204-B1 | Nguyễn Công Hãng (阮公沆) | BOV |  |  ¶ ¿ Thơ uịn… dĩ nan hồi. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-204-26 | Nguyễn Công Hãng (阮公沆) | 1-1 | 紛紛新法罔民財遂閣深謀陪…古碑猶未竟宣光一去已難囬 |  ¶ Dịch nghĩ…hết giở trò. | Bài thơ. | 
 24-205-01 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 阮有整史記阮有整眞福東海人少有才敏 |  ¶ ~…n (Tờ 33 b). ~ ~ $ NGUYỄN=>NGUYỄN | Ghép tiêu đề; bỏ rác đầu vế. | 
@@ -53,7 +53,7 @@
 24-205-26 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 整曰矯小而功大專之可也惠以爲然 |  Chỉnh nói :…cho là phải. | Gộp vì dấu phẩy sau lời Chỉnh. | 
 24-205-27 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 乃命整将先鋒前船進惠孪大…䧟乂安清化山南直擣昇龍城 |  Mới sai Chỉ… Thăng Long. |  | 
 24-205-28 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 鄭楷走死 |  Trinh Khải … Thăng Long. - 「, Huệ vào Thăng Long@@Vế Việt thêm không có ở câu Hán tương ứng.」 | Vế Việt thêm Huệ vào Thăng Long (Hán đã nói thẳng đánh Thăng Long), cắt riêng. | 
-24-205-29 | Nguyễn Hữu Chỉnh (阮有整) | n-1 | 昇龍旣陥整說惠朝見黎顯尊…人多就整意疑之夜潛師而歸 |  Chỉnh khuyê…ỏ Chỉnh lại. - 「, bứu vật@@Đối tượng báu vật bản Việt thêm ngoài quân dân bộ.」 - 「, bỏ Chỉnh lại@@Vế Việt thêm sau rút quân; Hán không có.」 | Gộp do dấu phẩy sau ý phù Lê; cắt vế Việt thêm. | 
+24-205-29 | Nguyễn Hữu Chỉnh (阮有整) | n-1 | 昇龍旣陥整說惠朝見黎顯尊…人多就整意疑之夜潛師而歸 | Chỉnh khuyê…ỏ Chỉnh lại. - 「, bỏ Chỉnh lại@@Vế Việt thêm sau rút quân; Hán không có.」 | Gộp vì dấu phẩy; Việt thêm đối tượng báu vật trong cùng câu nộp sổ sách, giữ chi tiết và ghi note. Cắt riêng vế bỏ Chỉnh lại không có trong Hán. |
 24-205-30 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 整惶恐乃請于出帝乞歸乂安合兵八術 - 「合兵八術」 |  Chỉnh khi đ… về Nghệ An. | Việt lược vế hợp binh vào bảo vệ vua, cắt riêng Hán; chữ 術 nghi OCR sai, cần ảnh. | Có
 24-205-31 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 自卒手下十餘人掠商船尾惠而去至人安及之 |  DÓ quân bản…thì kịp Huệ. |  | 
 24-205-32 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 惠畱整假鎮乂安 |  Huệ lưu Chỉ…thủ Nghệ An. |  | 
@@ -79,15 +79,15 @@
 24-205-52 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 賊遂車裂之 |  Giặc cho xe…ía, sé xác). | Giữ lời giải thích ngắn trong ngoặc về hình phạt xe xé xác. | 
 24-205-B1 | Nguyễn Hữu Chỉnh (阮有整) | BOV |  |  -Thơ Vịnh N… sự kỳ quản. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-205-53 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 扶黎滅鄭竞紛紛暮北朝南避…支事今其君轅音患車裂人也 |  ¶ Dịch nghĩ…ng hai mang. | Bài thơ; luồng Hán câu cuối có chữ lẫn/hỏng, chú âm nghĩa 轅 chép liền, cần ảnh. | Có
-24-205-54 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 總評字挾風霜足爲千古烱戒…庶臣潘廷評奉閲臣綿寊奉閱 |  ¶ TÔNG-BÌNH…Phụng duyệt, | Tổng bình và dòng ký cuối quyển 8. | 
+24-205-54 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 總評字挾風霜足爲千古烱戒…庶臣潘廷評奉閲臣綿寊奉閱 | ¶ TÔNG-BÌNH…Phụng duyệt, | Tổng bình và dòng ký cuối quyển 8. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-205-X1 | Nguyễn Hữu Chỉnh (阮有整) | BO | 們製越史總詠集卷九佳事補詠上十六首 |  | Tiêu đề quyển 9, giai sự bổ vịnh thượng. | 
 24-205-B2 | Nguyễn Hữu Chỉnh (阮有整) | BOV |  |  ¶ VIỆT.SỬ T…6 BÀI TRÊN # | Trang tiêu đề, tên dịch giả, dòng đầu trang và tiêu đề quyển 9. | 
 24-206-01 | Lạc Long trăm con (貉龍百男) | 1-n | 貉龍百男初神農氏四世孫曰…缆君娶帝來女日嫗姬生百男 |  LẠC-LONG BÁ…ăm con giai. | Ghép tiêu đề Việt. | 
 24-206-02 | Lạc Long trăm con (貉龍百男) | 1-n | 是爲百粤之祖一日謂姬日我…你是僊類水火相尅合併寔難 |  Đó là tồ nư… ở với nhau. |  | 
 24-206-03 | Lạc Long trăm con (貉龍百男) | 1-1 | 乃與之相剐分五十子從毋歸…長爲雄王嗣君位建國號文郎 |  Thế là cùng…ớc Văn Lang. |  | 
-24-206-04 | Lạc Long trăm con (貉龍百男) | 1-1 | 雄生傳世十八歷年二千六百二十二年 |  Hùng Vương,… ¶ 2022 năm, | Khác số năm: Hán 2622, Việt 2022; giữ nguyên. Kết thúc đoạn dấu phẩy OCR cần ảnh. | Có
+24-206-04 | Lạc Long trăm con (貉龍百男) | 1-1 | 雄生傳世十八歷年二千六百二十二年 | Hùng Vương,… ¶ 2022 năm, | Khác số năm: Hán 2622, Việt 2022; giữ nguyên. Kết thúc đoạn dấu phẩy OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-206-B1 | Lạc Long trăm con (貉龍百男) | BOV |  |  ¶ TT txv. {… truyền san. | Dòng đầu trang, dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-206-05 | Lạc Long trăm con (貉龍百男) | 1-1 | 貉龍君本非凢娶嫗姬生百男…太姒百斯男千古如一誰傳删 |  Dịch nghĩa.… ai san bản, | Bài thơ dài giữ trọn. | 
+24-206-05 | Lạc Long trăm con (貉龍百男) | 1-1 | 貉龍君本非凢娶嫗姬生百男…太姒百斯男千古如一誰傳删 | Dịch nghĩa.… ai san bản, | Bài thơ dài giữ trọn. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-207-01 | Trẻ Phù Đổng (扶董兒) | 1-n | 扶董兒雄王六世武寕部扶董…男三崴餘飲食肥大不能言笑 |  ¶ 'PHÙ-ĐÔNG… không cười. | Ghép hai tiêu đề Việt. | 
 24-207-02 | Trẻ Phù Đổng (扶董兒) | 1-1 | 適國内有賊自稱殷王碓王令人求能却敵者 |  Khi đó, tro…i đánh giặc. |  | 
 24-207-03 | Trẻ Phù Đổng (扶董兒) | 1-1 | 其日小兒忽能言告其母邀使者來白願得一劍一馬無憂也 |  Đứa trẻ bỗn…phải lo nữa. |  | 
@@ -101,4 +101,4 @@
 24-207-11 | Trẻ Phù Đổng (扶董兒) | 1-1 | 後李太祖封爲冲天神王 |  Đời sau, vu… Thần Vương. |  | 
 24-207-12 | Trẻ Phù Đổng (扶董兒) | 1-n | 祠在扶董鄉今封董天王武寕山今在桂陽縣 |  Đền thờ tại…n Quế Dương. | Chú địa danh và hiện phong chép liền trong Hán, Việt có dịch. | 
 24-207-B1 | Trẻ Phù Đổng (扶董兒) | BOV |  |  ¶ Thơ Vịnh … khứ hà quy. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-207-13 | Trẻ Phù Đổng (扶董兒) | 1-1 | 武寕部扶董鄉三歲兒碩且彊…身退縱馬飛來従何來去何歸 - 「適於此㑹逢賊起」 |  ¶ -. Tạm dị… về, về đâu, | Bài thơ dài; Hán 有賊起 (giặc nổi), bài Việt không dịch vế này, cắt riêng Hán. | 
+24-207-13 | Trẻ Phù Đổng (扶董兒) | 1-1 | 武寕部扶董鄉三歲兒碩且彊…身退縱馬飛來従何來去何歸 - 「適於此㑹逢賊起」 | ¶ -. Tạm dị… về, về đâu, | Bài thơ dài; Hán 有賊起 (giặc nổi), bài Việt không dịch vế này, cắt riêng Hán. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

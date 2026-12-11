@@ -20,7 +20,7 @@
 24-163-20 | Lý Thường Kiệt (李常傑) | 1-1 | 覺遁八占誘占城八寇復伐占城破之 |  Tên Giác tr…pha nước ấy. |  | 
 24-163-21 | Lý Thường Kiệt (李常傑) | 1-n | 五年卒 |  Qua nấm thứ…ăm. Ông mất. |  | 
 24-163-22 | Lý Thường Kiệt (李常傑) | 1-1 | 贈越國公食邑萬户 |  Vua truy tặ…c ấp vạn hộ. |  | 
-24-163-23 | Lý Thường Kiệt (李常傑) | 1-n | 常傑多謀畧有將帥才两敗宋…聲贳振薄古令傳爲武功第一 |  ¶ Ỏng Lý-th…ông dệ nhứt, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-163-23 | Lý Thường Kiệt (李常傑) | 1-n | 常傑多謀畧有將帥才两敗宋…聲贳振薄古令傳爲武功第一 | ¶ Ỏng Lý-th…ông dệ nhứt, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-163-B1 | Lý Thường Kiệt (李常傑) | BOV |  |  |…hưởng nhung. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-163-24 | Lý Thường Kiệt (李常傑) | 1-1 | 堪用何須使自宮但論將畧有…宋境威聲振矧是么麽接壤戎 |  Tam dịch : …g được công. | Bài thơ; khác nghĩa câu cuối về giặc nhỏ tiếp giáp bờ cõi, giữ bản dịch. | 
 24-163-B2 | Lý Thường Kiệt (李常傑) | BOV |  |  (13) Cung :…là thiểu dải | Chú thích (13) của người dịch. | 
@@ -35,9 +35,9 @@
 24-164-09 | Dương Tự Minh (楊嗣明) | 1-1 | 至楊山寨愿执送廣西経畧帥司斬之 |  Lúc đến trạ…tây chém di. |  | 
 24-164-10 | Dương Tự Minh (楊嗣明) | 1-1 | 辰莫尊㓜冲杜英武私于黎太…上箇杜乙等謀收捕英武不克 |  ¶ Lúc bấy g… khỏng dược. |  | 
 24-164-11 | Dương Tự Minh (楊嗣明) | 1-1 | 英武密言于帝逮捕帶等治罪 |  Anh-Võ nói … về trị tội. |  | 
-24-164-12 | Dương Tự Minh (楊嗣明) | 1-1 | 嗣明流逺惡䖏嗣明歿後太原民祀爲神 |  Ông Tự-Minh…àm ông thần, | Gộp vì dấu phẩy; trọn đoạn tiểu truyện kết thúc dấu phẩy OCR. | Có
+24-164-12 | Dương Tự Minh (楊嗣明) | 1-1 | 嗣明流逺惡䖏嗣明歿後太原民祀爲神 | Ông Tự-Minh…àm ông thần, | Gộp vì dấu phẩy; trọn đoạn tiểu truyện kết thúc dấu phẩy OCR. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đã đối chiếu toàn bộ hai vế trên luồng chữ; sự kiện, lời nói hoặc toàn bài thơ cùng phạm vi; không phát hiện vế thêm/lược hay ghép sai. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-164-B1 | Dương Tự Minh (楊嗣明) | BOV |  |  ¶ Thơ Vịnh …ng lệ hương. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-164-13 | Dương Tự Minh (楊嗣明) | 1-1 | 不習豪奢駙馬郎内防外禦慰…穢德清宮禁投竄寕辭瘴癘鄉 |  Tum dịch : …ng lệ hương. ~ ï Chẳng=>Chẳng | Bài thơ; bỏ rác đầu vế. | 
+24-164-13 | Dương Tự Minh (楊嗣明) | 1-1 | 不習豪奢駙馬郎内防外禦慰…穢德清宮禁投竄寕辭瘴癘鄉 | Tum dịch : …ng lệ hương. | Bài thơ; bỏ rác đầu vế. Rà nguyên văn: bỏ phép sửa OCR cũ ï Chẳng=>Chẳng; giữ chữ trong luồng, cần ảnh. | Có
 24-165-01 | Võ Đới (武帶) | 1-n | 武帶史記武帶不詳居里 |  ¶ /m VÕ-ĐỚI…ở làng nào). ~ /m VÕ=>VÕ | Ghép tiêu đề Việt; bỏ rác OCR trước tiêu đề. | 
 24-165-02 | Võ Đới (武帶) | 1-1 | 李英尊世爲殿前都指揮使 |  Dưới triều …-chỉ-huy-sử. |  | 
 24-165-03 | Võ Đới (武帶) | 1-1 | 大定十一年帶與鿄箇等謀收捕英武 |  Năm thứ mườ… tên Anh-Võ. |  | 
@@ -50,7 +50,7 @@
 24-165-10 | Võ Đới (武帶) | 1-1 | 蠡莫之覺可其奏 |  Vua Anh-TLô…tâu là phải. | OCR Hán đầu câu hỏng, cần ảnh. | Có
 24-165-11 | Võ Đới (武帶) | 1-1 | 英武命捕帶等下獄治之遂遇害精切操縱自既 |  Tên Anh-Võ …đều ngộ hại. | Chữ nhỏ 精切操縱自既 chép liền; vị trí/ý nghĩa cần ảnh. | Có
 24-165-B1 | Võ Đới (武帶) | BOV |  |  Thơ Vịnh Vo…ạn thủy qui. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-165-12 | Võ Đới (武帶) | 1-1 | 憂嫪毒亂宮闈大蹇朋來壬指…焚身由自取不思養虎患誰歸 |  Tạm dịch : …ọa đến mình, | Bài thơ. | 
+24-165-12 | Võ Đới (武帶) | 1-1 | 憂嫪毒亂宮闈大蹇朋來壬指…焚身由自取不思養虎患誰歸 | Tạm dịch : …ọa đến mình, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-165-B2 | Võ Đới (武帶) | BOV |  |  \ (14) Tên … bị (ru-di.. | Chú thích (14) của người dịch. | 
 24-166-01 | Trần Khánh Dư (陳慶餘) | 1-n | 陳慶餘史記陳慶餘陳朝同姓初封仁惠王 |  ¶ TRAN-KHAN…n-Huệ-vương. | Ghép tiêu đề Việt. | 
 24-166-02 | Trần Khánh Dư (陳慶餘) | 1-n | 元人始八寇慶餘乘間襲擊元軍退 |  Người nhà N…ải lui binh. |  | 
@@ -72,6 +72,6 @@
 24-166-18 | Trần Khánh Dư (陳慶餘) | 1-1 | 興隆四年慶餘自排盎八朝 |  ¶ Năm thử t…g vào triều. |  | 
 24-166-19 | Trần Khánh Dư (陳慶餘) | 1-1 | 鎮人告慶餘貪鄙 |  Người ở trấ…-Dư tham bỉ. |  | 
 24-166-20 | Trần Khánh Dư (陳慶餘) | 1-1 | 行遣以事状聞慶餘因奏曰將…軍民鴨也以鴨養鷹又何怪焉 |  Quan Hành-k…âu? (tờ 10b) |  | 
-24-166-21 | Trần Khánh Dư (陳慶餘) | 1-1 | 尋還鎮歷明尊朝而卒 |  Vua cho về …ông thì mất, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-166-21 | Trần Khánh Dư (陳慶餘) | 1-1 | 尋還鎮歷明尊朝而卒 | Vua cho về …ông thì mất, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-166-B1 | Trần Khánh Dư (陳慶餘) | BOV |  |  ¶ (16) Linh…nh cô vị hà, | Chú thích (16)(17), dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-166-22 | Trần Khánh Dư (陳慶餘) | 1-1 | 賣炭功成賣笠多養鷹以鴨喻…鷄犬休調誚貪詐堪令古謂何 |  : Tạụm dịch… có được a ? | Bài thơ. | 

@@ -28,7 +28,7 @@
 24-153-01 | Nguyễn Trực (阮直) | 1-n | 阮直史記…青威貝溪人 | NGUYÊN-TRỰC…thuốc tính Thanh-oai. | Ghép tiêu đề Việt. |
 24-153-02 | Nguyễn Trực (阮直) | 1-n | 少敏悟十二歲善属文 | Lúc còn bé…làm được văn thơ rồi. | |
 24-153-03 | Nguyễn Trực (阮直) | n-n | 黎太尊天寳中…還陞翰林侍講 | Trong năm Đại-bửu…Hản-làm Thị giảng. | Gộp Việt nối bằng dấu phẩy với câu sau. |
-24-153-04 | Nguyễn Trực (阮直) | 1-n | 延寕二年以喪歸家四方學者従以千數 | Năm thứ hai niên-hiệu Diên-ninh…hàng ngàn. (tờ 17a), | Hai câu cùng một đơn vị sự kiện; kết thúc ở dấu chấm trước mốc tờ. |
+24-153-04 | Nguyễn Trực (阮直) | 1-n | 延寕二年以喪歸家四方學者従以千數 | Năm thứ hai niên-hiệu Diên-ninh…hàng ngàn. (tờ 17a), | Hai câu cùng một đơn vị sự kiện; kết thúc ở dấu chấm trước mốc tờ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-153-05 | Nguyễn Trực (阮直) | 1-n | 裘除適明使至…明人嘉歎 | Khi óng mãn tang rồi…khen ngợi rất nhiều. | |
 24-153-06 | Nguyễn Trực (阮直) | 1-1 | 嘗使北 | Ông Nguyễn-Trực thường hay đi sử sang Tàu. | |
 24-153-07 | Nguyễn Trực (阮直) | 1-1 | 仁尊令畫工…以示不忘 | Vua Nhân. Tông bảo họa-sĩ…hầu khỏi quẻn ông. | |
@@ -37,25 +37,25 @@
 24-153-10 | Nguyễn Trực (阮直) | 1-1 | 鴻德四年…尋卒 | Năm thứ tư nhiên-hiệu Hồng-đức…rồi ông mất. | |
 24-153-11 | Nguyễn Trực (阮直) | 1-n | 所著有樗抽居切音攄惡木也寮集學者號爲樗寮先生 | Ông có soạn ra tập Trư-Liệêu…Trư-Liêu tiên-sinh. | Chú âm nghĩa 樗 chép liền trong file. |
 24-153-12 | Nguyễn Trực (阮直) | 1-1 | 申仨忠稱…謙恭以保始終云 | Ông Thân-nhơn-Trung…có thủy có chung. | |
-24-153-13 | Nguyễn Trực (阮直) | 1-n | 按公餘㨿記…經查明史泣越史不見載 | Chú-thích : Xét công cản…sự chuyện ấy, | Chú thích Hán có bản dịch; kết thúc câu tại "ấy," là OCR dấu câu, gộp tới thơ ở cặp kế nếu dấu phẩy thật cần ảnh. | Có
+24-153-13 | Nguyễn Trực (阮直) | 1-n | 按公餘㨿記…經查明史泣越史不見載 | Chú-thích : Xét công cản…sự chuyện ấy, | Chú thích Hán có dịch tương ứng; cuối đoạn là dấu phẩy OCR trước tiêu đề thơ, cần xem ảnh ranh giới. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-153-B1 | Nguyễn Trực (阮直) | BOV |  | Thơ uịnh Nguuên- Trực…Lẻ Triều cự phách thục tranh hành, | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. |
-24-153-14 | Nguyễn Trực (阮直) | 1-1 | 童齡早已有文名…黎朝巨擘孰争衡 | Tụm dịch…Triều Lẻ lay giỏi đố ai tranh, | Bài thơ kết thúc dấu phẩy OCR; giữ trọn bài, cần xem ảnh dấu câu. | Có
+24-153-14 | Nguyễn Trực (阮直) | 1-1 | 童齡早已有文名…黎朝巨擘孰争衡 | Tụm dịch…Triều Lẻ lay giỏi đố ai tranh, | Bài thơ kết thúc dấu phẩy OCR; giữ trọn bài, cần xem ảnh dấu câu. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-154-01 | Võ Tụ (武聚) | n-n | 武聚史記…未嘗妄取于人 | -VỐÕ-TỤ…của người ta. | Ghép tiêu đề; gộp các vế nối dấu phẩy. |
 24-154-02 | Võ Tụ (武聚) | 1-n | 聖尊嘗暗使人餽絹試之聚不受 | Vua Lê thánh-Tông…Ông Tụ không nhận. | |
 24-154-03 | Võ Tụ (武聚) | 1-n | 聖尊嘉其有暮夜却金之操…旌異之 | Vua Thánh-Tòng…khác những người khác. | |
 24-154-04 | Võ Tụ (武聚) | 1-n | 官至侍郎…人皆賢之 | Ông Tụ làm quan…là người hiền. | |
 24-154-B1 | Võ Tụ (武聚) | BOV |  | Thơ uịnh Võ-Tụ…Liêm Uêt quan thưởng hợp sức khâm. | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. |
-24-154-05 | Võ Tụ (武聚) | 1-1 | 却絹遥同暮夜金…意節官常合飾襟 | Tạm dịch :…Liêm-tiết đeo dai chẳng lạ ư? ~ i Vàng=>Vàng | Bài thơ; bỏ rác OCR đầu vế. |
+24-154-05 | Võ Tụ (武聚) | 1-1 | 却絹遥同暮夜金…意節官常合飾襟 | Tạm dịch :…Liêm-tiết đeo dai chẳng lạ ư? | Bài thơ; bỏ rác OCR đầu vế. Rà nguyên văn: bỏ phép sửa OCR cũ i Vàng=>Vàng; giữ chữ trong luồng, cần ảnh. | Có
 24-154-B2 | Võ Tụ (武聚) | BOV |  | TT LuA…Ách ¶ | Dòng đầu trang. |
 24-155-01 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | n-n | 申仁忠杜潤史記…遷承旨 | ˆ THAN-NHƠN-TRUNG…sang chức Thừa-chỉ. | Ghép tiêu đề; gộp các vế nối dấu phẩy. |
 24-155-02 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 聖尊命與杜潤撰天南餘暇集 | Vua Lẻ Thánh-töng…«Thiển-nam dư-hạ». | |
-24-155-03 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 聖尊題其草云…裁作衮龍衣 | Vua Lẻ Thánh-tông đề tựa…mới bằng long-y, - 「XZ  At'…Tài tắc cỏn long-y.@@Chữ Hán OCR hỏng và phiên âm bài thơ.」 | Giữ trọn thơ dẫn trong truyện; dấu phẩy cuối bài OCR, cần xem ảnh. | Có
+24-155-03 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 聖尊題其草云…裁作衮龍衣 | Vua Lẻ Thánh-tông đề tựa…mới bằng long-y, - 「XZ  At'…Tài tắc cỏn long-y.@@Chữ Hán OCR hỏng và phiên âm bài thơ.」 | Giữ trọn thơ dẫn trong truyện; dấu phẩy cuối bài OCR, cần xem ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-155-04 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | n-n | 鴻德中聖尊…及評閱 | Trong năm Hỏông-Bức…kiểm duyệt nữa. | |
 24-155-05 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 以文學名…翰林侍内輔政 | Nhờ tài văn-học…Thị-nội Phụ-chánh. | |
 24-155-06 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 壽八十餘 | Ông hưởng thọ hơn tắm mươi tuồi. | |
 24-155-07 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 文詩典雅渾厚…格致自佳 | Văn-thơ của ông…lời văn cũng tươi đẹp. | |
 24-155-08 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 子仁信仁武亦舉進士第同顯逹 | Con của ỏng…được hiền đạt. | Lỗi nghĩa: 進士第 (Tiến sĩ), Việt "Cử-nhân". |
-24-155-09 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-n | 聖尊賜詩云…其寵遇世所罕云 | Vua Thánh-tông ban cho bài thơ…ít người có, - 「=:x ..x x ¶ Phiên ám Nhi thân phụ tử mộc ân vinh@@Chữ Hán OCR hỏng và phiên âm.」 | Giữ thơ trong truyện. Dấu câu cuối đoạn OCR, không chia ở dấu phẩy trong đoạn. | Có
+24-155-09 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-n | 聖尊賜詩云…其寵遇世所罕云 | Vua Thánh-tông ban cho bài thơ…ít người có, - 「=:x ..x x ¶ Phiên ám Nhi thân phụ tử mộc ân vinh@@Chữ Hán OCR hỏng và phiên âm.」 | Giữ thơ trong truyện. Dấu câu cuối đoạn OCR, không chia ở dấu phẩy trong đoạn. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-155-10 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 杜潤金英人…遷東閣大學士 | Ông Đỗ-Nhuận…Đồng-các Đại-hoc-sĩ. | |
 24-155-11 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 騷壇二十八人潤居第二 | rong hội Tao-dàn…hai. - 「T ty [Ác m@@Dòng đầu trang.」 | |
 24-155-12 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 聖尊御製詩多得奉評及賡 - 「及賡」 | Lúc vua Thánh-tông…bình.luận phần nhiều. | Bản dịch lược vế 及賡 (cùng họa thơ), cắt riêng Hán. |

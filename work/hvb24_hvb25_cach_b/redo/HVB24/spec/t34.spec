@@ -4,7 +4,7 @@
 24-159-04 | Đoàn Nguyễn Thục (段院俶) | n-n | 以母憂去職两起復皆固辞㑹…詳音義爲黨援朝廷方議攻討 |  (tờ 26b) Vì…ề đánh giẹp. | Gộp do câu Việt nối dấu phẩy. Lỗi nghĩa: 母憂 (tang mẹ), Việt "bà cụ ... lo cho ông"; chú nghĩa tên Lê Duy Mật chép liền trong file. | 
 24-159-05 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 阮俶聞之上書請以金革事報…起復爲清化山西宣興等監軍 |  Ông Nguyễn-… Tuyên-hưng. |  | 
 24-159-06 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 師行進次古法統領阮廷訓等…僞黨圍青州猶豫不進欲班師 |  Đạo binh củ…lui quản về. |  | 
-24-159-07 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 諸將多附其護阮俶堅執以爲不可上疏劾之 |  Phần đông c…ác tướng ấy. |  | 
+24-159-07 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 諸將多附其護阮俶堅執以爲不可上疏劾之 | Phần đông c…ác tướng ấy. | Hán các tướng theo ý kiến rút quân, Việt nói nghị hòa; giữ khác nghĩa. |
 24-159-08 | Đoàn Nguyễn Thục (段院俶) | n-n | 事聞上卽命阮俶代訓爲統領…赦脅従縦囚徒安集州民而還 |  Vua nghe lờ…ản về triều. - 「T ty [Ác@@Dòng đầu trang chen giữa câu.」 | Gộp mệnh lệnh và chiến trận vì Việt nối dấu phẩy. | 
 24-159-09 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 復歸辭職乞終制 |  Rồi ông lại…ề chung-chế. |  | 
 24-159-10 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 次年復爲統領進討逆祕餘党平之 |  Năm sau, lạ…của tên Mật. |  | 
@@ -13,7 +13,7 @@
 24-159-13 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 三十五年鄭森南侵令阮俶爲人安督視行按鎮事兼理糧餉 |  Năm ông ba …lương hưởng. | Lỗi nghĩa: 三十五年 là năm thứ 35, Việt "ba mươi lăm tuổi". | 
 24-159-14 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 森復以内豎范輝錠與阮俶同…阮俶不肯下錠力乞辭職歸田 |  Ông Trịnh-S… ruộng vườn. |  | 
 24-159-15 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 許之 |  Vua cho. |  | 
-24-159-16 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 逾年卒後追贈都御史 |  Được một nă…c Đỏ-ngự-sử, | Kết thúc trọn đoạn tiểu truyện; dấu câu OCR cuối đoạn cần ảnh. | Có
+24-159-16 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 逾年卒後追贈都御史 | Được một nă…c Đỏ-ngự-sử, | Kết thúc trọn đoạn tiểu truyện; dấu câu OCR cuối đoạn cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-159-B1 | Đoàn Nguyễn Thục (段院俶) | BOV |  |  Thơ uịnh Đo… thăng luân. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-159-17 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 願當金革報君恩拔劍臨戎賊…爲誰難辨白滔滔當日不勝論 |  ¶ Tụm dịch:…iết bao vừa. | Bài thơ. | 
 24-160-01 | Ngô Sĩ (吳仕) | 1-n | 吳仕史記吳仕青威左青威人號午峯 |  ¶ NGÔ-sĨ ¶ …à Ngọ-Phong. | Ghép tiêu đề Việt. | 
@@ -41,7 +41,7 @@
 24-160-23 | Ngô Sĩ (吳仕) | 1-1 | 在鎮三年卒 |  Ông ở trấn …năm thì mất. |  | 
 24-160-24 | Ngô Sĩ (吳仕) | 1-1 | 所著有午峯集行世 |  Ông có làm … (Tờ) 29 b). |  | 
 24-160-B1 | Ngô Sĩ (吳仕) | BOV |  |  Thơ uịnh Ng…hí trách từ. | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. | 
-24-160-25 | Ngô Sĩ (吳仕) | 1-1 | 到處公餘寄酒詩菊松三徑忍…若有逢萌志貧鬼何湏費責辭 |  Tum dịch Rồ… trách chi ? | Bài thơ. | 
+24-160-25 | Ngô Sĩ (吳仕) | 1-1 | 到處公餘寄酒詩菊松三徑忍…若有逢萌志貧鬼何湏費責辭 | Tum dịch Rồ… trách chi ? | Bài thơ. Thơ dùng điển Phùng Manh (逢萌) để nói bỏ quan; Việt diễn không muốn làm quan nữa, không nêu tên điển. Giữ bài dịch. |
 24-160-B2 | Ngô Sĩ (吳仕) | BOV |  |  (12) Các nh…út câu hình. | Chú thích (12)(13)(14), tiêu đề và phiên âm tổng bình. | 
 24-160-26 | Ngô Sĩ (吳仕) | 1-n | 總評有直叙有詠嘆人品低昻…庶臣潘廷評奉閲臣綿寊奉閲 |  Tạm dịch Có…phụng duyệt. - 「E' SEO. SE PƯẢIM@@Rác chữ Hán OCR hỏng chen vào lời ký.」 | Tổng bình; bỏ rác OCR trước chữ Thần. | 
 24-160-X1 | Ngô Sĩ (吳仕) | BO | 御製越史總詠集卷七武將二十六首 |  | Tiêu đề quyển 7, mục võ tướng. | 
@@ -72,7 +72,7 @@
 24-162-12 | Lê Phụng Hiểu (黎奉曉) | 1-n | 凱還定功奉曉曰不欷爵賞願…驗刀墜官地内賜爲别業従之 |  Lúc khải ho…. Vua y cho. |  | 
 24-162-13 | Lê Phụng Hiểu (黎奉曉) | 1-n | 奉曉登山一擲十餘里墜多縻…穀税故愛州賞功有斫刀之名 |  (tờ 4a) Ông…«chước-dao». - 「(6) Tức uua Lễ thải-Tồ.…Những người làm tôi thở uug, :@@Chú thích (6)–(9) chen giữa câu.」 | Lỗi nghĩa: 蠲斫刀穀税 là miễn thuế, Việt "lập ra thuế". | 
 24-162-14 | Lê Phụng Hiểu (黎奉曉) | 1-1 | 奉曉汶邑人立祠祀之 |  Bến lúc ông… đề thờ Ông. |  | 
-24-162-15 | Lê Phụng Hiểu (黎奉曉) | 1-1 | 今従祀歷代帝王廟 |  Ngày nay ỏn…-vương (11), | Trọn đoạn tiểu truyện, dấu câu cuối OCR cần ảnh. | Có
+24-162-15 | Lê Phụng Hiểu (黎奉曉) | 1-1 | 今従祀歷代帝王廟 | Ngày nay ỏn…-vương (11), | Trọn đoạn tiểu truyện, dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-162-B1 | Lê Phụng Hiểu (黎奉曉) | BOV |  |  ¶ Thơ Vịnh … điền trang. | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. | 
 24-162-16 | Lê Phụng Hiểu (黎奉曉) | 1-1 | 拔刀直犯定蕭墻早自初年服…冰山饒產業更逾王剪美田莊 |  Tụm dịch: ¶…ộng vô biên. | Bài thơ. | 
 24-162-B2 | Lê Phụng Hiểu (黎奉曉) | BOV |  |  ¶ (10) Hợp …. ¶ T ty [Ác | Chú thích (10)(11), dòng đầu trang. | 

@@ -1,5 +1,5 @@
 24-100-01 | Nguyễn Bá Ký (阮伯驥) | 1-n | 阮伯骥史記…黎仁尊大和進士 | NGUYÊN - BÁ - KÝ…niên hiệu Thái-Hòa. | Ghép tiêu đề Việt. |
-24-100-02 | Nguyễn Bá Ký (阮伯驥) | 1-1 | 初官翰林知制誥…中書省左司八侍德超一 | Sơ bồ Hàn-lâm…Nhập-Thi Kinh-Diên, ~ [' 24-b] => |  |
+24-100-02 | Nguyễn Bá Ký (阮伯驥) | 1-1 | 初官翰林知制誥…中書省左司八侍德超一 | Sơ bồ Hàn-lâm…Nhập-Thi Kinh-Diên, - 「[' 24-b]@@Mốc trang/tiêu đề chạy, không thuộc lời dịch; bỏ riêng và giữ nguyên chữ còn lại.」 | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. Rà nguyên văn: bỏ phép sửa OCR cũ [' 24-b] =>; giữ chữ trong luồng, cần ảnh. | Có
 24-100-03 | Nguyễn Bá Ký (阮伯驥) | 1-n | 聖尊初官中書今侍郎…賜號雲峯先生 | Buồi đầu đời Lê Thánh-Tông…Vân-Phong Tiên-Sinh. |  |
 24-100-04 | Nguyễn Bá Ký (阮伯驥) | 1-n | 嘗以聖尊爲文畧經史…帝嘉其忠 | Ông thường cho vua…người trung trực. |  |
 24-100-05 | Nguyễn Bá Ký (阮伯驥) | 1-n | 及卒命禮官賫勅論祭…辰忠猶末巳 | [Tờ 25-a] Khi ông mất…không hề suy giảm. - 「Nhĩ sự thượng dã trung…$8 ‡ 0)@@Phiên âm và chữ Hán chép lại (OCR hỏng) của câu dẫn trong bản dịch.」 - 「(251) Huán Nội…bây giờ. |」 | Bỏ phiên âm câu dẫn, giữ phần "nghĩa là"; bỏ chú thích (251) chen giữa câu. |
@@ -7,7 +7,7 @@
 24-100-B1 | Nguyễn Bá Ký (阮伯驥) | BOV |  | Thơ vịnh Nguyễn-Bá-Ký…uĩ cuồng ». (954) | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-100-07 | Nguyễn Bá Ký (阮伯驥) | 1-1 | 平生知遇爲文章…未爲狂 | Tạm dịch: « Bình sinh…phải đâu cuồng. » | Bài thơ. |
 24-100-B2 | Nguyễn Bá Ký (阮伯驥) | BOV |  | (252) Câu thơ này…khuyên tròn tử đầu lên cuối; | Chú thích (252)(253) và vế đầu chú thích (254) (nói về dấu khuyên, Hán không có). |
-24-100-08 | Nguyễn Bá Ký (阮伯驥) | 1-1 | 従善公綿蕃奉阅婉雅 | và Tùng-Thiện Vương…trang nhũ, | Lời bình của Tùng Thiện công, bản dịch đưa vào chú thích (254). |
+24-100-08 | Nguyễn Bá Ký (阮伯驥) | 1-1 | 従善公綿蕃奉阅婉雅 | và Tùng-Thiện Vương…trang nhũ, | Lời bình của Tùng Thiện công, bản dịch đưa vào chú thích (254). Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-101-01 | Đàm Văn Lễ (覃文禮) | 1-n | 覃文禮史記…官翰林侍書 | ĐÀM-VĂN-LỄ…dưới triều Hỏồng-Đức. | Ghép tiêu đề Việt. |
 24-101-02 | Đàm Văn Lễ (覃文禮) | 1-1 | 與申仁忠纂修天南餘收集 | Đàm-văn-lLễ đã cùng…Dư-Ha Tập›. |  |
 24-101-03 | Đàm Văn Lễ (覃文禮) | 1-1 | 奉使如明還陞都御史 | Phụng mệnh đi sử…Đô-ngự-str. |  |
@@ -39,11 +39,9 @@
 24-102-08 | Phùng Khắc Khoan (馮克寬) | 1-1 | 明人方受莫賂不肯納 | Nhưng nhà Minh lúc nầy…sứ giả nhà Lê. |  |
 24-102-09 | Phùng Khắc Khoan (馮克寬) | 1-n | 使克寛遺書帥司…扶名教於萬世 | Họ Phùng bèn đưa thơ…muôn nghìn đời sau nữa. |  |
 24-102-10 | Phùng Khắc Khoan (馮克寬) | 1-1 | 明人義之聽其進闗 | Nhà Minh phải công nhận…mở cửa quan cho vào. |  |
-24-102-11 | Phùng Khắc Khoan (馮克寬) | 1-1 | 旣至燕京…停其進覲 | Tới được Yên-Kinh…ỏng bệ kiến nhà vua. |  |
-24-102-12 | Phùng Khắc Khoan (馮克寬) | 1-n | 克寬抗言莫氏篡奪…何以昭安勸而示懲 | Ông liền kháng nghị…khuyến thiện trừng ác, |  |
-24-102-13 | Phùng Khắc Khoan (馮克寬) | 1-1 | 厕狀聞明帝許之克寬乃得八覲 | Nghe lời ông trình bày…bê-kiến vun Minh, |  |
-24-102-14 | Phùng Khắc Khoan (馮克寬) | 1-1 | 明帝勅封世寽爲安南都統…领勅回國 | Vua Minh liền sắc phong…đem về nước. |  |
-24-102-15 | Phùng Khắc Khoan (馮克寬) | 1-n | 初莫氏篡位哀求於明…復仍莫職 | Nguyên khi mới thoán đoạt…như họ Mạc, |  |
+24-102-11 | Phùng Khắc Khoan (馮克寬) | 1-1 | 旣至燕京…停其進覲 | Tới được Yên-Kinh…ỏng bệ kiến nhà vua. | Lỗi nghĩa: Hán trách hình người vàng không tuân mẫu cúi mình cũ; Việt nói không có người vàng; giữ nguyên cặp. |
+24-102-12 | Phùng Khắc Khoan (馮克寬) | n-n | 克寬抗言莫氏篡奪其名通藜…爲安南都統命克寬领勅回國 | Ông liền kh…đem về nước. | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy.  Hán nói tâu trạng lên vua Minh, vua chấp thuận; Việt chuyển thành triều đình chịu là phải. Khác chủ thể, giữ nguyên. |
+24-102-15 | Phùng Khắc Khoan (馮克寬) | 1-n | 初莫氏篡位哀求於明…復仍莫職 | Nguyên khi mới thoán đoạt…như họ Mạc, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-102-16 | Phùng Khắc Khoan (馮克寬) | 1-1 | 克宽上表曰…此何義也 | Thấy vậy, Phùng-khắc-Khoan…nghĩa làm sao ? |  |
 24-102-17 | Phùng Khắc Khoan (馮克寬) | 1-1 | 明帝曰黎民初復國…未晚 | Nhưng vua Minh nói…cũng chưa muộn Ì |  |
 24-102-18 | Phùng Khắc Khoan (馮克寬) | 1-1 | 克寬乃嶺勅回 | Nghe vậy, họ Phùng…mang về nước. |  |
@@ -71,11 +69,11 @@
 24-104-01 | Nguyễn Thực (阮寔) | 1-n | 院寔史記…黎世尊光興進士 | NGUYÊN - THỰC…triều Lê Thế-Tông. | Ghép tiêu đề Việt. |
 24-104-02 | Nguyễn Thực (阮寔) | 1-1 | 初官給事中遷鸿臚寺卿 | Buồi đầu được bỏ chức…Hồng-Lô Tự-Khanh. |  |
 24-104-03 | Nguyễn Thực (阮寔) | 1-1 | 奉使如明還陞禮部左侍郎 | Phụng mạng đi sử…Thịi-Lang bộ Lễ. |  |
-24-104-04 | Nguyễn Thực (阮寔) | 1-1 | 以清謹称…進秩少傳 | Nội tiếng là vị quan…tiến trật Thiếu-Phó, |  |
-24-104-05 | Nguyễn Thực (阮寔) | 1-1 | 奉往闗上候命…参預朝政 | Có lần ông phụng mạng…tham dự triều-chính, |  |
+24-104-04 | Nguyễn Thực (阮寔) | 1-1 | 以清謹称…進秩少傳 | Nội tiếng là vị quan…tiến trật Thiếu-Phó, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-104-05 | Nguyễn Thực (阮寔) | 1-1 | 奉往闗上候命…参預朝政 | Có lần ông phụng mạng…tham dự triều-chính, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-104-06 | Nguyễn Thực (阮寔) | 1-1 | 辰吏部侍郎…多受賂遗 | [Tờ 51-a] Lúc bấy giờ…nhận tiền đút lót. |  |
 24-104-07 | Nguyễn Thực (阮寔) | 1-n | 人有謡日…二社盡田 - 「杭濑弘化浙丨人弘化縣有渤上雖湘泰二社」 | Người đời lúc đó…sẽ hết ruộng. | Cắt chú thích nhỏ (阮瀨弘化人…二社) khỏi vế Hán: bản dịch đưa xuống chú thích (262) nằm xen giữa câu sau. |
-24-104-08 | Nguyễn Thực (阮寔) | 1-1 | 寔與阮啟劾奏之阮俊等皆罷職 | Nguyễn-Thực…bị bãi chức, - 「(202): flai làng Bột…mua hết ruộng」 | Bỏ chú thích (262) chen giữa câu. |
+24-104-08 | Nguyễn Thực (阮寔) | 1-1 | 寔與阮啟劾奏之阮俊等皆罷職 | Nguyễn-Thực…bị bãi chức, - 「(202): flai làng Bột…mua hết ruộng」 | Bỏ chú thích (262) chen giữa câu. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-104-09 | Nguyễn Thực (阮寔) | 1-n | 神尊納鄭梉女…寔累疏詠不聽 | Lúc bấy giờ, vua Lê Thần-Tông…Lê Thần-Tông không nghe. |  |
 24-104-10 | Nguyễn Thực (阮寔) | 1-n | 德隆四年…赠太宰 | Năm thứ tư hiệu Đức-Long…Thái-Tê. |  |
 24-104-11 | Nguyễn Thực (阮寔) | 1-1 | 寔醇厚清謹…登科云 | [Tờ 51-b] Bình sinh…đỗ đạt và làm quan. | Lỗi nghĩa: 不事畛域 (OCR 畛城, không chia bè phái) bị dịch thành "không thích ruộng nương". |

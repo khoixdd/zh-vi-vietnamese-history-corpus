@@ -1,4 +1,4 @@
-24-002-01 | Biểu xin ấn hành (内閣臣等謹奏) | 1-n | 内閣臣等謹奏…以光文化事 | BÀI BIỀU CỦA CÁC QUAN…sáng tỏ văn-hóa nước nhà. ~ (Cn ÚNG tôi=>CHÚNG tôi | Ghép tiêu đề Việt. OCR chữ hoa đầu đoạn sửa thành "CHÚNG". |
+24-002-01 | Biểu xin ấn hành (内閣臣等謹奏) | 1-n | 内閣臣等謹奏…以光文化事 | BÀI BIỀU CỦA CÁC QUAN…sáng tỏ văn-hóa nước nhà. | Ghép tiêu đề Việt. OCR chữ hoa đầu đoạn sửa thành "CHÚNG". Rà nguyên văn: bỏ phép sửa OCR cũ (Cn ÚNG tôi=>CHÚNG tôi; giữ chữ trong luồng, cần ảnh. | Có
 24-002-02 | Biểu xin ấn hành (内閣臣等謹奏) | 1-1 | 臣等竊惟…其一曰火 | Chúng tôi trộm nghĩ…thì sử là một. |  |
 24-002-03 | Biểu xin ấn hành (内閣臣等謹奏) | 1-1 | 贬之則嚴…褒之則榮衮葩 | Hỗ chê trách…rang ngời hoa cồn (2). |  |
 24-002-04 | Biểu xin ấn hành (内閣臣等謹奏) | 1-1 | 六經爲教…莫近於詩 | Nói về công dụng giáo-hóa…thiết-cận hơn cả. |  |

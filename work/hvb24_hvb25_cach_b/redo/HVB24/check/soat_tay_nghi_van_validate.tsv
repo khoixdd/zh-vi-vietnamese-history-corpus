@@ -1,0 +1,5 @@
+dong_truoc_sua	id	xu_ly
+478	24-040-09	Validator nhận nhầm Mục-Lăng là tiêu đề: đây là lời chú Hán 穆陵 và câu dịch tương ứng. Hán nói tên lăng, Việt nói tên vua: lệch nghĩa giữ nguyên. Hán 明章 có chữ hỏng, cần ảnh.
+574	24-053-03	Đã kiểm cặp nghi vấn độ dài: thành ngữ 動遵成憲 được bản Việt diễn giải thành nhiều vế cùng nghĩa theo khuôn phép cũ; giữ nguyên cả phần nghĩa là. Cụm thánh hiển OCR/nghĩa chưa chắc, cần ảnh.
+796	24-082-18	Hán chỉ có lời bình 健筆; Việt thêm nhận định về nhân vật, câu thơ và mười phần sinh sắc; cắt những vế này, giữ lời bút pháp mạnh và người phụng duyệt. Rà cùng kiểu đã sửa cả 24-030-11.
+1602	24-139-04	Đã kiểm cặp nghi vấn độ dài: phần chú âm/giải thích Bát kỳ chép liền trong Hán, theo quy tắc mặc định giữ, không lược chú âm. Tên/chữ chú Hán có lỗi OCR, cần ảnh.

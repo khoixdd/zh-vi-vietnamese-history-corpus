@@ -34,8 +34,8 @@
 24-208-B1 | Nỏ thần An Dương (安陽神弩) | BOV |  |  ¶ Thơ Vịnh …n do nữ nhỉ. | Dòng dẫn, chữ Hán OCR hỏng, phiên âm. | 
 24-208-34 | Nỏ thần An Dương (安陽神弩) | 1-1 | 螺城纔築纔復崩江使何來誇…娘違媚珠悲始終尋釁由女兒 |  Tạm dịch. N…a do nữ nhí. | Bài thơ dài giữ trọn. | 
 24-208-X1 | Nỏ thần An Dương (安陽神弩) | BO | 前評蔑以加矣 |  | Lời bình nhỏ không có dịch tương ứng. | 
-24-208-35 | Nỏ thần An Dương (安陽神弩) | 1-1 | 音節頓挫氣調凄属鐵崖西堂…當不敢自大従善公綿審奉閲 |  ¶ Thăn : (T… tự đại bữa, | Lời bình Tùng Thiện công. | 
-24-208-36 | Nỏ thần An Dương (安陽神弩) | 1-n | 第三句一接手揮目送聲韻玲…廷評臣阮有立臣陳文係奉閱 |  ¶ : le. N4 …ề khúc điệu, - 「: le. N4 QUYỀN 9 SA,@@Dòng đầu trang.」 | Lời bình Phạm Phú Thứ, Phan Đình Bình, Nguyễn Hữu Lập, Trần Văn Hệ; bỏ đầu trang. | 
+24-208-35 | Nỏ thần An Dương (安陽神弩) | 1-1 | 音節頓挫氣調凄属鐵崖西堂…當不敢自大従善公綿審奉閲 | ¶ Thăn : (T… tự đại bữa, | Lời bình Tùng Thiện công. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-208-36 | Nỏ thần An Dương (安陽神弩) | 1-n | 第三句一接手揮目送聲韻玲…廷評臣阮有立臣陳文係奉閱 | ¶ : le. N4 …ề khúc điệu, - 「: le. N4 QUYỀN 9 SA,@@Dòng đầu trang.」 | Lời bình Phạm Phú Thứ, Phan Đình Bình, Nguyễn Hữu Lập, Trần Văn Hệ; bỏ đầu trang. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-209-01 | Sĩ Vương Tiên (士王僊) | 1-n | 士王僊士王諦燮蒼梧廣信人…國汶陽人王莽世避地于我越 |  ¶ SĨ VƯƠNG …ước Việt ta. | Ghép tiêu đề Việt. | 
 24-209-02 | Sĩ Vương Tiên (士王僊) | 1-1 | 六世至王 |  Đời thử sáu…ến Sĩ Vương. |  | 
 24-209-03 | Sĩ Vương Tiên (士王僊) | 1-1 | 父賜漢桓帝世爲日南太守 |  Cha là Tứ, …ận Nhật Nam. |  | 
@@ -44,12 +44,12 @@
 24-209-06 | Sĩ Vương Tiên (士王僊) | 1-1 | 王器體寛厚謙虚下士國人愛之皆呼曰王 |  Vương tính … vua, vương. |  | 
 24-209-07 | Sĩ Vương Tiên (士王僊) | 1-1 | 漢名士避難者多往依之 |  Các danh sĩ…tới xin nhờ. |  | 
 24-209-08 | Sĩ Vương Tiên (士王僊) | 1-1 | 袁徽遺荀彧書曰交州士府君…傳中諸疑皆有師説意思詳密 |  Viên Huy vi…ều nghi vấn. | Hán vế 数以咨問...意思詳密 (tham vấn, có lời thầy, ý nghĩa tường mật) bị Việt rút gọn thành loại trừ nghi vấn, giữ cặp ghi note. | 
-24-209-09 | Sĩ Vương Tiên (士王僊) | 1-1 | 又尚書古今大義詳備偏在萬…無上震服百蜜尉佗不能逾也 - 「又尚書古今大義詳備」 |  Đảng bực họ…ng hơn được. | Bản dịch không dịch riêng vế 又尚書古今大義詳備, cắt riêng Hán. | 
+24-209-09 | Sĩ Vương Tiên (士王僊) | 1-1 | 又尚書古今大義詳備偏在萬…無上震服百蜜尉佗不能逾也 | Đảng bực họ…ng hơn được. | Hán nói thông đại nghĩa Thượng Thư cổ kim; Việt diễn gọn sách thông kim cổ, giữ nguyên phạm vi Hán. |
 24-209-10 | Sĩ Vương Tiên (士王僊) | 1-1 | 在州四十年壽九十歲 |  Ở Châu 40 n…thọ 90 tuôi. |  | 
 24-209-11 | Sĩ Vương Tiên (士王僊) | 1-1 | 史臣吳士運曰我國通詩書習禮樂爲文献之邦自士主始 |  ¶ Sử thần N…Lừ Sĩ Vương. |  | 
 24-209-12 | Sĩ Vương Tiên (士王僊) | n-1 | 世傳王旣塟之後至晋末六百…術陽王漢武帝滅之其地内属 |  Tục truyền,…huộc về Tàu. - 「, ở ngôi 50 năm@@Vế Việt thêm, Hán lời xét không có thời gian An Dương tại vị.」 | Gộp do Việt nối dấu phẩy sau câu Sĩ Vương tiên; Việt thêm An Dương 50 năm trong lời xét, cắt riêng. | 
 24-209-13 | Sĩ Vương Tiên (士王僊) | 1-1 | 歷漢至唐北朝所置守牧如錫…壬延賈孟堅杜慧度皆有政績 |  Trải qua tr…ề chính trị. |  | 
-24-209-14 | Sĩ Vương Tiên (士王僊) | 1-1 | 惟士爕在州最乆大有德於民…墓在嘉平縣士王合従祀文廟 |  Duy có Sĩ N…ại Văn Miếu, | Giữ trọn câu dài nối dấu phẩy; kết thúc đoạn OCR, cần ảnh. | Có
+24-209-14 | Sĩ Vương Tiên (士王僊) | 1-1 | 惟士爕在州最乆大有德於民…墓在嘉平縣士王合従祀文廟 | Duy có Sĩ N…ại Văn Miếu, | Giữ trọn câu dài nối dấu phẩy; kết thúc đoạn OCR, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-209-B1 | Sĩ Vương Tiên (士王僊) | BOV |  |  ¶ Thơ Vịnh … Vương tiên. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-209-15 | Sĩ Vương Tiên (士王僊) | 1-1 | 鼎國紛争事年君侯獨安邊禮…且絃不但死如生巳是士王僊 |  Dịch nghĩa.…iên thật là. | Bài thơ dài. | 
 24-209-16 | Sĩ Vương Tiên (士王僊) | 1-1 | 筆意䧺渾而僊之一字語極超…廷評臣阮有立臣陳文係奉閱 |  Thần Phạm P…c siêu Lhoát | Lời bình Phạm Phú Thứ và đồng duyệt. | 
@@ -77,7 +77,7 @@
 24-211-01 | Trận Bạch Đằng (白藤戰) | 1-n | 白藤戰吳主諱權唐林人楊廷藝牙將也 |  ¶ \ Ế BẠCH …g Diện Nghệ. ~ \ Ế BẠCH=>BẠCH | Ghép tiêu đề Việt; bỏ rác đầu vế. | 
 24-211-02 | Trận Bạch Đằng (白藤戰) | n-n | 初廷藝逐漢節度交州畱守李…其後牙將矯公羡又殺而代之 |  Trước kia D…à thay Nghệ. | Gộp do Việt nối dấu phẩy sau việc Dương Đình Nghệ quản châu. | 
 24-211-03 | Trận Bạch Đằng (白藤戰) | 1-1 | 吳權乃自愛州举兵討公羡 |  Ngô Quyền k…uản ra đánh. |  | 
-24-211-04 | Trận Bạch Đằng (白藤戰) | 1-n | 公羡求救於漢漢主勢欲因其…漢至自一將屯海門爲之聲援 |  Kiêu Công T…) thanh thế. |  | 
+24-211-04 | Trận Bạch Đằng (白藤戰) | 1-n | 公羡求救於漢漢主勢欲因其…漢至自一將屯海門爲之聲援 | Kiêu Công T…) thanh thế. | Hán 靜海軍, Việt Lĩnh Hải Quận: lệch tên chức; giữ nguyên và ghi note. |
 24-211-05 | Trận Bạch Đằng (白藤戰) | 1-1 | 弘操將舟師自白膝江八欲攻…又聞公羡死無内應氣已先奪 |  Hoãng Thao …ụt nhuệ khí. |  | 
 24-211-06 | Trận Bạch Đằng (白藤戰) | 1-1 | 吾衆以逸待疲破之必矣 |  Ta dĩ dạt đ…ủ giặc được. |  | 
 24-211-07 | Trận Bạch Đằng (白藤戰) | 1-1 | 然彼利於艦不先爲之備则勝負之形未可知也 |  Tuy nhiên, … trước dược. |  | 
@@ -91,5 +91,5 @@
 24-211-15 | Trận Bạch Đằng (白藤戰) | 1-1 | 在位六年 |  Ơ ngôi sáu năm. |  | 
 24-211-16 | Trận Bạch Đằng (白藤戰) | 1-1 | 白藤江在今海陽 |  Bạch Đăng G…ở Hải Dương. |  | 
 24-211-B1 | Trận Bạch Đằng (白藤戰) | BOV |  |  Thơ Vịnh Bạ… vi vi thâm. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-211-17 | Trận Bạch Đằng (白藤戰) | 1-1 | 四藤江靣波流急白藤江心樁…妙運由一心白藤江水未爲深 |  ¶ Tạm dịch—… có sâu đâu, | Bài thơ dài; chữ Hán đầu bài 四藤 nghi OCR sai, cần ảnh. | Có
+24-211-17 | Trận Bạch Đằng (白藤戰) | 1-1 | 四藤江靣波流急白藤江心樁…妙運由一心白藤江水未爲深 | ¶ Tạm dịch—… có sâu đâu, | Bài thơ dài; chữ Hán đầu bài 四藤 nghi OCR sai, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-211-18 | Trận Bạch Đằng (白藤戰) | 1-1 | 簡妙従善公綿審奉閲 |  Thần: Tùng … tuyệt diệu. | Lời bình Tùng Thiện công. | 

@@ -1,0 +1,4582 @@
+[
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_001.txt",
+    "bytes": 19,
+    "sha256": "70e191f79e1ef9523b25ee49d267920646896d68d206ba810da2567c62433291"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_002.txt",
+    "bytes": 1502,
+    "sha256": "a783cfe53dfe12ffcac1a9bd9347bb3736b3af149ef8f0d1a98666247e547581"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_003.txt",
+    "bytes": 1574,
+    "sha256": "37ab375f61f3f1dae22c30d00de802109b25cee767a9207ad182a7a1eeb328ff"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_004.txt",
+    "bytes": 733,
+    "sha256": "0817dfd1a1dcb53dc8ea18bded481c612c38ca2a5984a54be63903bbab8dca38"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_005.txt",
+    "bytes": 1193,
+    "sha256": "9aa8fbe1a1e1f03a8b910937621a377baa09b1eb6b24c963d88b6817b29d4666"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_006.txt",
+    "bytes": 640,
+    "sha256": "ce5f11774b8e82126a4b9734ba33b486db8c6c7fe5d109ebb6d34acb9958227f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_007.txt",
+    "bytes": 1249,
+    "sha256": "78fe32b52729d52e6c7eb35013ea5e38ce58b3b6fa25206270f0d68586ce2450"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_008.txt",
+    "bytes": 1230,
+    "sha256": "59051bf8e5d933d9cb5d81d3df475a91b25deba1a05094a57419eac5dce4f1a3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_009.txt",
+    "bytes": 796,
+    "sha256": "4042228ff6aeeb0b69d05d2f992b0bba409d1bcc594fb151050c3c1cfd18b0ad"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_010.txt",
+    "bytes": 841,
+    "sha256": "b666522163c420d558c5e7debf89c95bf8b290e966dbc413ee6550a3cd7f6907"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_011.txt",
+    "bytes": 558,
+    "sha256": "6b5ed92ccce2baa4d160b3bde1c96870107cee5d25fe9365e9f4afcbef02e585"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_012.txt",
+    "bytes": 636,
+    "sha256": "e4c2d148baa1c1efca27d4750cc3118b90943bc71bca36dabb23c82b9e2b7ca1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_013.txt",
+    "bytes": 693,
+    "sha256": "6d2d7bbdab8763b783f8c177f6da4ae01805acf41052b50b58c7b99808ff97cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_014.txt",
+    "bytes": 1489,
+    "sha256": "444574d83bd1fc5da282b684853a03f53a2b852b199fde85d610c13f2be98f13"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_015.txt",
+    "bytes": 1490,
+    "sha256": "31d36fd81ab7d243a1ce4b16d1c8c9f1fddef44f22660096d382417257658d03"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_016.txt",
+    "bytes": 1444,
+    "sha256": "80e7aaf5b288d5c4cd63f930bb683ba0b2cc3feebf0d7e5479d497140faa7c19"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_017.txt",
+    "bytes": 1385,
+    "sha256": "4498a1c2762c651ac611590662db607bd50bb30f4a8589a00ddf4f5f0b2ea894"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_018.txt",
+    "bytes": 1458,
+    "sha256": "c3dae062057bcc07e78855784178d27e9dd596120847d3094689d56d398f3dff"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_019.txt",
+    "bytes": 1393,
+    "sha256": "a557a0efd3534a7aecfcd9aedd4a9d029420178808f9e83bcc491cf09ba3a283"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_020.txt",
+    "bytes": 1424,
+    "sha256": "57b9f3811ec0cedbfd929f6a29178d733db194d1c2d79aa9fc04cebcd663edc1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_021.txt",
+    "bytes": 1452,
+    "sha256": "297d8f7014253fe82f9af7c1239131c46ee22c604fc5090fd9cf9cfb5c747fa0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_022.txt",
+    "bytes": 1251,
+    "sha256": "80a56fd870969c0cd79cffc4e2a94f13b1d37b58903ab46e67c03c32b32b01cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_023.txt",
+    "bytes": 1488,
+    "sha256": "b6dd08c4d1b96d7e0920ebaf941afd398ecce4ea4bbf326b95b68f5733f1ff68"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_024.txt",
+    "bytes": 1391,
+    "sha256": "4107acc011f17e39d18d9ead24fa3e3e923f9d23216ffb41d2972d0d7f7dde6a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_025.txt",
+    "bytes": 1826,
+    "sha256": "ff5f1cf13688de4199008fdf2cc1f6d18ebb434b5b996fbb6060a32aefef72bd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_026.txt",
+    "bytes": 1493,
+    "sha256": "a6c7c6914582132639cc94f49a1cbadb6faec637ff9c3ba5cd6fca17c8432421"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_027.txt",
+    "bytes": 1292,
+    "sha256": "9ce2d192b0f9c41c4865d34e973152a4f7b8e59bc93cc3cbfd3344ef61e36e44"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_028.txt",
+    "bytes": 919,
+    "sha256": "1c24e665e664554ab5f20052be83134ba6d0781c06b0435c26278045e7918203"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_029.txt",
+    "bytes": 1218,
+    "sha256": "13f644f8f3b89add97dec73d79984388231a7b34fd6aba9423b2b8dde5dbadfd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_030.txt",
+    "bytes": 1193,
+    "sha256": "b43b27f913536484db4b395bcfa395ccf5087ac109c54530ec0dd4224df1fba1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_031.txt",
+    "bytes": 1296,
+    "sha256": "5d990c690ddb3aad9287d36229dd1590cbb109a4bcecccc030764d18ebc8943f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_032.txt",
+    "bytes": 1273,
+    "sha256": "978eb7c9db45d35362b5c27c7e78180babad1b8c6a0988c3a64281466126941b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_033.txt",
+    "bytes": 1241,
+    "sha256": "ec2cf9e56d0d7f57d022a40e6a44d1811b1f19c7b84d3e4bc38738120cc4b116"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_034.txt",
+    "bytes": 1249,
+    "sha256": "5df321b159c3c63bae1b25a27d61016fba4ed6edf29a3d928af535b0eccc795a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_035.txt",
+    "bytes": 1195,
+    "sha256": "e9e1802e62cb39df7985c576709e58392cacfad277ffec404efd6cd4647e1591"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_036.txt",
+    "bytes": 1062,
+    "sha256": "c53ef03255374f8fc161f6cf46ceba391d3d1d3ae4d90ecee2b3c89251aaac8a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_037.txt",
+    "bytes": 1385,
+    "sha256": "a50bfb8dcb599baa1c937e8e1a0616b86dc8b115907849d67bf32ce0531e34ff"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_038.txt",
+    "bytes": 1295,
+    "sha256": "8020cbb3fd58caf4dae7855f5fd44dec0bed14d0d66197afac5d6741f7a49a72"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_039.txt",
+    "bytes": 1055,
+    "sha256": "f3bf5f5bc7618d77d156b1175b40c7a1a3cd260552b218814900e64dda561559"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_040.txt",
+    "bytes": 1180,
+    "sha256": "d9fc9bca321b4832166311f42545b1027ca1d4513b495a24791fbaf80226e5da"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_041.txt",
+    "bytes": 1442,
+    "sha256": "840f576c43c04140875977cda36db36b3b87ab1b3de7025f8458fe6e865f9126"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_042.txt",
+    "bytes": 1376,
+    "sha256": "e7605a51ab23e2fc65fd9d295303435bb9205941dee54837a06b79539e7400ad"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_043.txt",
+    "bytes": 245,
+    "sha256": "65a8baad05ca2c2398e9f58a9796e49f8f57b6d75f46616ab7cec01ac709d5b2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_044.txt",
+    "bytes": 1362,
+    "sha256": "d2f30557cba4aff22d0c0dd5af5836b585bf3ce9027fc1db8bdc552b2571a391"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_045.txt",
+    "bytes": 1618,
+    "sha256": "d1b463fb3f6d3242b69fcba26d435b915a53cb667aafa79fda1ab09aaa29a9ae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_046.txt",
+    "bytes": 1516,
+    "sha256": "662d11af35b1e6e6725e1f56f4bae8b0fb4bb0a741b81a348b30fcbfa6b155d6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_047.txt",
+    "bytes": 683,
+    "sha256": "a41a968149035b42791ca07870dce28a2e119e3d39599c3c545616f31812962b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_048.txt",
+    "bytes": 1340,
+    "sha256": "ec55001481632d87c4d0169f9727c53cdc1a5abcf1f16011c5fb24010591335c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_049.txt",
+    "bytes": 1610,
+    "sha256": "718f96f2e4348ce61833cef37b08f585cd18266b20cc917e76194247ef69251f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_050.txt",
+    "bytes": 1428,
+    "sha256": "73f163be2ed5cdb442509deec83b53058176374c09536227d2d39647d6e4507c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_051.txt",
+    "bytes": 1330,
+    "sha256": "5cc753b8e14320d626af8015320aeb5cf8939de5543fd1285f87ab195ee2ba6b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_052.txt",
+    "bytes": 1329,
+    "sha256": "a281c39c6b6da2781b1dfa6db07140dc02393f7b3e9217b3ac423e5712948962"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_053.txt",
+    "bytes": 1466,
+    "sha256": "1da19e449591e9b2d18dca031b0578bc1b157a79107adb9bedf39d0d43548e14"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_054.txt",
+    "bytes": 1030,
+    "sha256": "0173b665edac345d30eb08e4d1d9fc675a8ebc22c0fb05186b33838e700d7f69"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_055.txt",
+    "bytes": 1396,
+    "sha256": "189fcb742afa79dc1aa36fdbadf158d56a74437e33916531beebc1f93794692b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_056.txt",
+    "bytes": 1464,
+    "sha256": "8937296b3d4c080fbcf764b1da1db8528cf4094cac0c09013654fa1f27b34bd2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_057.txt",
+    "bytes": 1298,
+    "sha256": "37e7c8f74ba1082382613f9f85365d62819cd8c35db81485ab4b1f9a7653a724"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_058.txt",
+    "bytes": 1448,
+    "sha256": "36b882faf728b4cbfe041fd098b3078573603d252fe16deec2933c924ff4bcd7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_059.txt",
+    "bytes": 1540,
+    "sha256": "60bb60a5a5448c8626694593238a7bfb255539a3f359df851113153623b407fc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_060.txt",
+    "bytes": 1473,
+    "sha256": "31924016f05255a3f8fe11c838df7b3bc833b69b11abda004d8f733a43e34b30"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_061.txt",
+    "bytes": 1563,
+    "sha256": "fb9aae2b8bea7923f5d8d44407445fc0166f9f94e9bf851a5d886eb060a78876"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_062.txt",
+    "bytes": 1568,
+    "sha256": "86bc5c5eac778d75b37adacf6b3f3bdebcfe8f86605e6c7a4f98db36b83defa8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_063.txt",
+    "bytes": 1868,
+    "sha256": "3320c9f6ba4ca33ac8c4ce2da0b9b0e91af9aab4e010252803b7979605b3e84e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_064.txt",
+    "bytes": 1465,
+    "sha256": "64f1979de157109cbbb685b34c3ee573d476403ce050eaa6d03faa5b8bd63967"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_065.txt",
+    "bytes": 1314,
+    "sha256": "c85a11afd27adc4f3432a261096888de38f3c4977654f9f7afc4492c928d5673"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_066.txt",
+    "bytes": 1517,
+    "sha256": "c5bf3a08585f8a982203f16ac5b1b71c1a6e40a6f5d0e5a915a152b923d16426"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_067.txt",
+    "bytes": 1462,
+    "sha256": "1811073b882e74d224379dfa033fe5de494bd9a3db8d3a88028918ec25b14682"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_068.txt",
+    "bytes": 1604,
+    "sha256": "00e4c41679dc9927c11b761d8ae3e04ed841e2f609fc8229faa769bc03c35df8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_069.txt",
+    "bytes": 1241,
+    "sha256": "4901c1f19c49a622461914f939a1d9e85516542c101db12e514c8fdd32c22739"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_070.txt",
+    "bytes": 1571,
+    "sha256": "216e7af37678350bdd37b7f727527b804ddf772f53db8a4086a5ac4bb49d2da5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_071.txt",
+    "bytes": 1430,
+    "sha256": "15fbfb0f6b74c32c771a851c2d5a9ce0fbb7d8e639ac670b66a6b455f9e8a620"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_072.txt",
+    "bytes": 1352,
+    "sha256": "289fcf0538b0338de0327fc920b0b09d16145dcf21538629c1f6d23462a57f21"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_073.txt",
+    "bytes": 1332,
+    "sha256": "81bcc8c2187b073b58e2341ad63e1bb49e4d81f04a47460e32481a3315b6a4ac"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_074.txt",
+    "bytes": 1400,
+    "sha256": "f61b4bfd0e9952ca85254422a727cd8a848e99d3c8b36bfebb0ee9ea2fe05dd4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_075.txt",
+    "bytes": 1343,
+    "sha256": "958ffeb0cc5be525665de22b76c6e640167c6e73d30c92c4458da13fb51aa9dd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_076.txt",
+    "bytes": 1456,
+    "sha256": "6f8693ab2367dc789b24972083e3c08c8de5723474b7fc13ed0cbc49e8e5ef80"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_077.txt",
+    "bytes": 1326,
+    "sha256": "6d4ddb896011382b5cb5a9c33c22e8390149a7c7a1994db65304fbfc00caa84f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_078.txt",
+    "bytes": 1442,
+    "sha256": "25890d4d4835113c3dfe82904429e0f59189a873110faa0a6723bacb011bb0e4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_079.txt",
+    "bytes": 1334,
+    "sha256": "be2e78853a24b6102c8bb64dda0d833344ba6c3f0149977ae67c17595189b633"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_080.txt",
+    "bytes": 1212,
+    "sha256": "88d4c1b087ae9771906649c514bda69ad57ac13b23446d5469443a6887b808e8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_081.txt",
+    "bytes": 1332,
+    "sha256": "75d6b3308e0e2a144ef57d6a227e0a4bfafc4c84845906581be3fb4eccd9e82c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_082.txt",
+    "bytes": 1446,
+    "sha256": "179450f2a711e5ad4079761b26892785bd5f2cbbadb0acec04abe25ff4aad094"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_083.txt",
+    "bytes": 1337,
+    "sha256": "a14c8342a318e9057f3c3916213597620f21f0cce8e63a53a4b87332ca2df7bc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_084.txt",
+    "bytes": 1501,
+    "sha256": "692b5df2b7dd4de9aa346694f20cbbc1bde4f3027685cc4089fd4656e790c6f4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_085.txt",
+    "bytes": 1478,
+    "sha256": "5ece5acda734add06b8405e745321c5c324e00ff8652689f654fd9fc7f297210"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_086.txt",
+    "bytes": 1452,
+    "sha256": "5401bcf4c8761fe4607486182a14e61b45928f6e51aae37d480dfd7008bf2069"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_087.txt",
+    "bytes": 1417,
+    "sha256": "69a84fea4e466c00a0652a977fa462d896279ace0878c996e98cdd3fc4c7f3a3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_088.txt",
+    "bytes": 1374,
+    "sha256": "56518f80b010b50c21c218e5934d330601636a0f0239f84b343967d9b95e1fff"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_089.txt",
+    "bytes": 379,
+    "sha256": "28a5ea4c0d1885d342daf0fa109599d4db953a2b9ddaadabdd9e5ad21bc50c53"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_090.txt",
+    "bytes": 1363,
+    "sha256": "8a847a24efb295c3fc131a83dea623ccf02c16c0e55bf5c31f3259736360d689"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_091.txt",
+    "bytes": 1182,
+    "sha256": "58b18af303b480bc20e921492495afe27bdf6d44c9d9013392b5c62966cef6a5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_092.txt",
+    "bytes": 1425,
+    "sha256": "dc094a3682678cd8897d65c1ea2b2789e8342ec1f788f7ef75504c97e51a709b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_093.txt",
+    "bytes": 1440,
+    "sha256": "29bae5b7024127074a9e5c625d0ff2402c673e59833943c0099a1f1a127cf7cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_094.txt",
+    "bytes": 1441,
+    "sha256": "aa67b08619d6f9ffdbe024cee2a05fdeb25a1460bee85d309226d5e507df960e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_095.txt",
+    "bytes": 1383,
+    "sha256": "46ec39d113f5e2d9e2b0324a34559fb138b3c9d77029052263e1f3abeea93da4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_096.txt",
+    "bytes": 1446,
+    "sha256": "d1e5a869628807af24c0b50cf5ff0698e3a3853ffa72a1f029ca799a1e3daaa3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_097.txt",
+    "bytes": 1433,
+    "sha256": "d1674081fc961fb8c69603fc0189d46c7316fae102c5f66d234e580693d3c458"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_098.txt",
+    "bytes": 1352,
+    "sha256": "6cca2291c0572661990b99e00f347fef87ff30f39198c981c90858e517bc32c4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_099.txt",
+    "bytes": 1640,
+    "sha256": "15a3bb3820cf1ed8a5e33ef8e1cb1559b08f7745219d33c5aff8e7daaacef02a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_100.txt",
+    "bytes": 1425,
+    "sha256": "6b2c45e60649df4fbd33b11ed5478c8606efcfdcb0443717c20fe01f6a892ac1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_101.txt",
+    "bytes": 1415,
+    "sha256": "24c76c40fc2801f0e52b6a1090ff96b49a0c29ef8eccf60f378576ed1a4138b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_102.txt",
+    "bytes": 813,
+    "sha256": "cb3e1c5f1ce32b8301732d266f21077705d3b9cd87a46f6b81b69ce25b268f33"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_103.txt",
+    "bytes": 1284,
+    "sha256": "606ebd69e5818b1924669dfd8afce26fe0d78d5f1b88aa14e44ec641a9423acd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_104.txt",
+    "bytes": 1422,
+    "sha256": "0e68f632aeee09ad8016c851b8528ea1ae8d8689c33112c84f7c2f4fedc704aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_105.txt",
+    "bytes": 1350,
+    "sha256": "b94fefc59dfe07b103c3573d6b67c6d1bd1e1ce479ead5f1d541cff78da2bf7e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_106.txt",
+    "bytes": 1368,
+    "sha256": "2c68727cc2aa12cdc93fbb15168595bbca3e8635d254604ca86a774b6fbceea5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_107.txt",
+    "bytes": 1434,
+    "sha256": "dab1b5b6873d331b7158c01ddcd25b5a1fddf42af26cdc3dcc2a68e2d5639c34"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_108.txt",
+    "bytes": 1269,
+    "sha256": "ce6edfbeaa40925c65a5c980e8e8d9bd69635021452fe7aecc20abb2b28fc9c8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_109.txt",
+    "bytes": 1427,
+    "sha256": "a0a38b021ab0f7db0839d6f61ad795f73c7789fab7705f51ad0ce111a84f1074"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_110.txt",
+    "bytes": 1475,
+    "sha256": "2fdfcf575c825ed6573c7f7d4eafd544153caf2309ecdbe67ebf084ee8375458"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_111.txt",
+    "bytes": 1478,
+    "sha256": "7cc31ddfddd6334a90a1315cca4afa8ad4121c663095bd8f9fcc1052a83353ea"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_112.txt",
+    "bytes": 1419,
+    "sha256": "116481ee4c812417770c412ee54f6ccaf7442c16447ffbd84878c82189944f79"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_113.txt",
+    "bytes": 1370,
+    "sha256": "91740b6df9336d689c1dbbe958af70cb439b59b8260d8b15e5460b953324c2f8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_114.txt",
+    "bytes": 1406,
+    "sha256": "a1b3f69b5ef47f60ca802c7b63cc2b4af375457ea5f1e6571538e058f616afdc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_115.txt",
+    "bytes": 1464,
+    "sha256": "71adff46551d661b47b6168a738d11aea414eef5d78ef8ed6be234c0eb4bb82d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_116.txt",
+    "bytes": 1448,
+    "sha256": "13c10c47cc6b434dd5940fe4d15bbdf0849a28b24de7fe268c3a701a83d6431a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_117.txt",
+    "bytes": 1370,
+    "sha256": "3acb846444491e1faabe91567c55f7588e4d69b1eec156ba052e9319240fcf7d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_118.txt",
+    "bytes": 1351,
+    "sha256": "2aa6286b8a9fb21195b3536139baf061e61b796312e98359fba107b1feb972e8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_119.txt",
+    "bytes": 1421,
+    "sha256": "b0ae3706c1c14d82a30074a067b2552ffd204e9950abbb013e95ad619c6f3d7b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_120.txt",
+    "bytes": 1398,
+    "sha256": "3541999efa686cc3119a0222754642f691f260b1895c4ac77dda79e1bd2e02a1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_121.txt",
+    "bytes": 1468,
+    "sha256": "c10f12a2e3a3f4da39f679e4d016d9ba0c5ee69631e91a8c5ac09af6394b7f83"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_122.txt",
+    "bytes": 316,
+    "sha256": "f31864bd1e2066ed98161354e420c70634cf2a1fe46f476ceddeb3ffe9b856f1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_123.txt",
+    "bytes": 1378,
+    "sha256": "bef154f9580f79abf41e3dabc784a2669832382b045d2caf1cf869d116edcaf2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_124.txt",
+    "bytes": 1200,
+    "sha256": "e275055297c75a3d9a2158a353bc37c2d750e7c8d219b1c0a42d9a90d0ec43d8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_125.txt",
+    "bytes": 1013,
+    "sha256": "7f290c2db5871cfe1e70ede0f619ee4025932e5b8a22b19d792ef0c9b0ae0b77"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_126.txt",
+    "bytes": 1581,
+    "sha256": "cb9cff5df5467b183c103e6b2a51fd751cbbc2af09f48ca8bbf3fee76686a0fb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_127.txt",
+    "bytes": 1341,
+    "sha256": "653cb3d7c0d56499788b94c27d9caaa84bcb86754f84f0c0d931ee7e16f0f972"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_128.txt",
+    "bytes": 1531,
+    "sha256": "a772cea555c67163f32bfe747dafe5c1f136ef4a7ae5278b9f54ad430b36ffa6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_129.txt",
+    "bytes": 989,
+    "sha256": "53e130e1f42dcd9facd583c6a315ea4c0dd361893c15059b9ebe96662e8f3f77"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_130.txt",
+    "bytes": 1379,
+    "sha256": "16c21adca25f8f4a3b1e1a35e5bd64217ba781778b89b06d3b5f889d6822e3a4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_131.txt",
+    "bytes": 1409,
+    "sha256": "e347674d7116b51fe2fcd91d8587bfcbcf0ab22282dd30a310e872d45abe4be8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_132.txt",
+    "bytes": 1424,
+    "sha256": "a2d0e1fe3ee414c7f835f4825e7ad8bf269ffa44d1996a8e48abf8a1c37ff78d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_133.txt",
+    "bytes": 1512,
+    "sha256": "e30b20466f0675199537a41bea1fe8218a4d61b72336e45191fb1d9db5bc10c6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_134.txt",
+    "bytes": 1427,
+    "sha256": "dceb84c999ca0dc0321152b0712145b8f944674cbd2714c1ab8aef3fe3d2a544"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_135.txt",
+    "bytes": 1468,
+    "sha256": "0058cec21ddfe4558b4a6e48112b63da32d420627155b252e6a16847f34a2d59"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_136.txt",
+    "bytes": 1529,
+    "sha256": "4b70986bb638034986344e692b005cf874cdf5e65d1c1b16aa0cee35dd459561"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_137.txt",
+    "bytes": 1511,
+    "sha256": "b35a2cde577e3e7f8e940bc23e3d6e5a4184528c52017a2df39c1d160ebbe4e4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_138.txt",
+    "bytes": 1068,
+    "sha256": "12611239ab4522489c0b8f0ab78fa80f66c05659b367fd4ebe5dd206bfbc11e7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_139.txt",
+    "bytes": 1960,
+    "sha256": "8b524384c3f681d990ee49a4fad4a6555b8cccf2412d739c0f134dff1dab9db5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_140.txt",
+    "bytes": 2140,
+    "sha256": "0f8b73386557b50154ddd70621aad8d558827fd9fb2a15d2622076d4cd0edec3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_141.txt",
+    "bytes": 2326,
+    "sha256": "fb7df29428c6075095ccc719a887fd6faa2bc1f9f56982bce4bdc6f03bd9e0f0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_142.txt",
+    "bytes": 1948,
+    "sha256": "087319cacf4635470030a2b42c0c6f0f0a23a9ac09afe0e07b51339b88a7ae14"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_143.txt",
+    "bytes": 2049,
+    "sha256": "e750948c138d2a007bcb9621b37412ec315febb2f55ac76c43fbe678578f8368"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_144.txt",
+    "bytes": 2435,
+    "sha256": "794ed1546737a045a6f091ed1db27156342fde07f100ca37ace0e6135efb05cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_145.txt",
+    "bytes": 2503,
+    "sha256": "38928d612ae5e3ea82835a564154c895ee3e3e76cc8f17e1fb428136ee1dc23e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_146.txt",
+    "bytes": 1517,
+    "sha256": "d1ab35ae638238004d9c02610d70ecf2e93c23c53e3b82a08763eca252d77ddc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_147.txt",
+    "bytes": 1841,
+    "sha256": "e48d552719164c8e31dedd6991a45e7fc79c72f4f856275d8e8907a48b5a9237"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_148.txt",
+    "bytes": 2190,
+    "sha256": "30db6f040d55dfccbe8cb7d567fcf8d7e32c4675ba33015a2b463bbdfc89de15"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_149.txt",
+    "bytes": 1445,
+    "sha256": "a1ae77be09905d77d2ccf69589f02985e42e48e1ad8676283769601714b56d2f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_150.txt",
+    "bytes": 2165,
+    "sha256": "23754a9775347e4defbc4c5e9974420ad591e7572c12754539d77335ceb3555a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_151.txt",
+    "bytes": 2492,
+    "sha256": "8c406f945ccdc8128079a25add604a83bfc01427b8582b4f10af7ff6af5e7749"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_152.txt",
+    "bytes": 2446,
+    "sha256": "3a01013cb06bfff1963deed70dd97824d8921c6a6985304b6502771accd7ab37"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_153.txt",
+    "bytes": 2127,
+    "sha256": "9fd372e34ebd022fe077a08d16b786ca9e56f7d250c8807c9ef92e364fd8a663"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_154.txt",
+    "bytes": 2091,
+    "sha256": "d065ac844f8dec408164d5ec2da613cd5ceed8b59a3d84afc061cefe1554df21"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_155.txt",
+    "bytes": 1959,
+    "sha256": "08504d9312dcfa31422bd86ea9a0e965b83acbc682cd59c4acfd253aebd0f038"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_156.txt",
+    "bytes": 2388,
+    "sha256": "e6dd3ad2fdb07b809e09d4cd0fe1a2707453578f7492797c99fda3b40a867f32"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_157.txt",
+    "bytes": 2409,
+    "sha256": "4b77fe2fdbd029e3da19df15aef74fa4ed566359d901a2b16e899f6b8ef6bf3b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_158.txt",
+    "bytes": 2472,
+    "sha256": "a8034658785ac515edd576eb06bb44fc14880e3d2b000a5cf42c33f874a5ab69"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/han/page_159.txt",
+    "bytes": 1204,
+    "sha256": "10d6584b88bf799f4222baf5a7f9d287002d07c8ec6d98fe0b103965d17da39a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_001.txt",
+    "bytes": 121,
+    "sha256": "ce420db0ff0c24bde1831795603feef7bd3c411e2c12a28145e280daeadee186"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_002.txt",
+    "bytes": 16,
+    "sha256": "90a7cae04b6f94aa8cb9163d6a3527d69119c8b63fa105c44dd5d1a6517c9e40"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_003.txt",
+    "bytes": 433,
+    "sha256": "4b83aed4c428cb9b7f8e5c1fe3b35dfe80b89a69339428f4621850742bab7bb0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_004.txt",
+    "bytes": 17,
+    "sha256": "6a6158ed8c8078b51949a02d263ffad90a53341ccb6e83f313512720569f6a5b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_005.txt",
+    "bytes": 1030,
+    "sha256": "ebdb0bfe8c1e168098aa16fb142a1c81ae520312f0e5e26e6922a7b88361ee9e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_006.txt",
+    "bytes": 2022,
+    "sha256": "711870f5eca00d71ebc87bdf91da197681b1328e5b70746ace8411e5581da0cb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_007.txt",
+    "bytes": 1666,
+    "sha256": "54a977bf7e790804eeee25d0f024533e284ad4298f398e2e8ee094e6fd06460f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_008.txt",
+    "bytes": 1241,
+    "sha256": "f555b1b3ca4e79246400abbe22617b834d94890a6f1682bcc287276a65538ce0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_009.txt",
+    "bytes": 1233,
+    "sha256": "79a7a04e36abd639546d92708c843d67674843c2a846e8b8765e0716765198b6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_010.txt",
+    "bytes": 2290,
+    "sha256": "0ae8ee941f69282cf95b07422affcaa7d1c19caff17213b2c01c1ce8c1151f1b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_011.txt",
+    "bytes": 2098,
+    "sha256": "53051f4cdedad20cc7c382e77d3e07b43f4f9ffd2a7c8df2b2f97d5bbccf732e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_012.txt",
+    "bytes": 1749,
+    "sha256": "1a549cdf47550734b738003a7c35ecf5b30f25de038b1dcc6c3da7b910a6ca00"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_013.txt",
+    "bytes": 2156,
+    "sha256": "5142b50d1b1c1c416be851cc256b092c5d21c93ec1b814972e0c96d5997c01ec"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_014.txt",
+    "bytes": 1205,
+    "sha256": "a2bd0c1a79b8347a6d50496311818f2652ddefc5487fb9ef6d5a450e4764350e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_015.txt",
+    "bytes": 1350,
+    "sha256": "358289bb6324278800f2d3617398a2bbf326664e9bcf78db66873b0f8871af73"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_016.txt",
+    "bytes": 2211,
+    "sha256": "d910eae7162ddf9d7b061fa64b5e2a34e27566ef16ea407c0f5963c1c78a4f93"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_017.txt",
+    "bytes": 2190,
+    "sha256": "fe8dd587a91aaca43277a5d48790b5dbe7d1cc4e2ec33ac44e100bd21033669c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_018.txt",
+    "bytes": 2162,
+    "sha256": "9e0aeed901e410d44ad25a1fdf936e69539562099b73cf7782eeb4238a63c59e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_019.txt",
+    "bytes": 2215,
+    "sha256": "89ce2bcc270d9225d86c6afacd36d5e69a89e8fa9c0e30038abbb09790ead464"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_020.txt",
+    "bytes": 1433,
+    "sha256": "e254fe738f1cd7dbbf7f5ab5e28fd62953b578b9391dbb566cd7677498d8c861"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_021.txt",
+    "bytes": 1316,
+    "sha256": "59c1491e9c4f1c9da5972341156deb7f302c0bf96fb206b4ee31a31b9524aa73"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_022.txt",
+    "bytes": 2214,
+    "sha256": "8145979d504a47ccddc118bf07af71e2b4e867e56d8c47a96157f1377539764a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_023.txt",
+    "bytes": 1720,
+    "sha256": "7f8165c79f1bb20d9715eeb5ce1eac08bbba1ab1a4e70f581edb83c5b68ff293"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_024.txt",
+    "bytes": 1227,
+    "sha256": "79c7ade6454031eee681f7f68f01ca1dc7aef7abfb93447b5495b996abb93dce"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_025.txt",
+    "bytes": 1257,
+    "sha256": "16a5043b3ff0e4d97cd573e52f1d481ea86e06a2e9faa844c9fd47e6a2878a9e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_026.txt",
+    "bytes": 1384,
+    "sha256": "21eadd86109e0bb19b66b9334c45fa37a48746a1e3d4c5b13641d0910452e8d2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_027.txt",
+    "bytes": 375,
+    "sha256": "c88ee760530c1b9e1727df0fc1f45a2a8ceda7ed2e0f1182fc5d1bf3293b5ddb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_028.txt",
+    "bytes": 594,
+    "sha256": "50576d5366c861915294a6e700897b378f84ed7314b9afb83ffb928f8566e887"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_029.txt",
+    "bytes": 1032,
+    "sha256": "ab44c48381ea088b5d7ca99f250a64e74da4c91d9ed744193821c69d150fcaec"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_030.txt",
+    "bytes": 1135,
+    "sha256": "2b224ff6e8016b6832bd54d942352311a5e296bfdc628c912e6961d75499f2c6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_031.txt",
+    "bytes": 1115,
+    "sha256": "ba896e8e96597d967e1884afa4bcbabfe5807b91605fe31b1f9b644d9ef10f24"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_032.txt",
+    "bytes": 976,
+    "sha256": "43a3b86afd13bf02243b9c96d102bc5a9ae6840815a380ceb5d3eae3a06b598c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_033.txt",
+    "bytes": 595,
+    "sha256": "81c03e33dd75a9f42a5fd96e34486f43ba38591473be6d35f135a44ecd3c1f1b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_034.txt",
+    "bytes": 16,
+    "sha256": "96249d22a562be74c947853a2abf03c3700a26e300def1edc8233bf15e92e60b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_035.txt",
+    "bytes": 94,
+    "sha256": "654ce7cc5225885e37133c17e72d815b29e45f0532b72ab8c1d4c7985e57d026"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_036.txt",
+    "bytes": 18,
+    "sha256": "4e9f7b2721970617796f46d574ee56b10f9bd9a8356562164cb1c2537f5c9473"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_037.txt",
+    "bytes": 1006,
+    "sha256": "db9c5b9b3b8f8516efc6b285dab2bb4f78815194827c24b823fbaf93159b9680"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_038.txt",
+    "bytes": 1315,
+    "sha256": "cc928044b395541f2a5c23875f6125d25772e306394ac3583a9652faf7e12935"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_039.txt",
+    "bytes": 802,
+    "sha256": "63f46e25766c90d019bb9e3674761f3bd89b1d8184ddd8c52a120c0756dd4dd2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_040.txt",
+    "bytes": 1065,
+    "sha256": "94044a114aeb79bd4f13c8211b6e6f6928c8bacddcb50e79ddae849a22db97d1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_041.txt",
+    "bytes": 1731,
+    "sha256": "8323c03f83821acf9aa034bcca2ce9e76d60ffed3820fe06d6327351737b779d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_042.txt",
+    "bytes": 1335,
+    "sha256": "72d191645a54026dcd61f5d21cd95c4cc4a269166429c58918831111bc5f3678"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_043.txt",
+    "bytes": 379,
+    "sha256": "abede23ea0950f6640421ae03f9cbf7068c0cd458e785570f6c7c0dc4f5666bc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_044.txt",
+    "bytes": 1310,
+    "sha256": "5b49a19867bdbd17f25647122066a07fabd4ee2b6a73e78a8321b8c4edce035a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_045.txt",
+    "bytes": 383,
+    "sha256": "8e68d25470be0aec9f08f831f71849c04a357f5fa3ae2072885954d45326cbf5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_046.txt",
+    "bytes": 1195,
+    "sha256": "f8ec340599af6940c817c2956fc5d1cbdabfc66dc43881b8687f1ebfdfae3b8f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_047.txt",
+    "bytes": 1933,
+    "sha256": "ca043741af58f6c9c0caf76991752b42b8842f0b3758a5246ac2719d846d632b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_048.txt",
+    "bytes": 1563,
+    "sha256": "e33cca8b9db694ee34a1e2c368ad5bd707f69b759b3088f2761ca3429fe6fbeb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_049.txt",
+    "bytes": 1327,
+    "sha256": "c57b8e2f933b52a7917f7bd6984ba64f3755369650829430b4a4731a58d5e360"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_050.txt",
+    "bytes": 1440,
+    "sha256": "40c4873b175839bb348654a26cd3a9231dfb0c0600b9a534ca56a623c81cb7be"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_051.txt",
+    "bytes": 1534,
+    "sha256": "2ca1c0a80b7aa6e2313274a32a5df11b70557d960d479c3f841bccacb3c9e244"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_052.txt",
+    "bytes": 1263,
+    "sha256": "f0a120cabb807670093056004f254280ddb7d84fe9babf189b9d0057d18495cb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_053.txt",
+    "bytes": 2001,
+    "sha256": "3718bcad91db4df4cec2ef89f340de8e0e9a73073c894d09828b260f6738a351"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_054.txt",
+    "bytes": 1288,
+    "sha256": "869522e034b08e72904de1c391b6c2ca69f1b51ab1f24bbf10e82187424a4471"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_055.txt",
+    "bytes": 1151,
+    "sha256": "8e6f17c57f5c0e5aa0df042c61fe98a362ea3285eac45f20ea7b88747769136e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_056.txt",
+    "bytes": 1767,
+    "sha256": "fa5b66dcf86bb31d040692ee1f4467f5a64ed5a0e73574cfe3a67043b75de065"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_057.txt",
+    "bytes": 423,
+    "sha256": "29c4ac147a505096a25d32d9b881005979d919af38161c0b2c2c62c193e8a0b8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_058.txt",
+    "bytes": 1179,
+    "sha256": "a558e8bbbfdbee981eb317ebb189fb6b253a7c6adecb90690caa13661b05cbdd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_059.txt",
+    "bytes": 1790,
+    "sha256": "ea7a6586754542aee2d2871b27b95dde404cfed356d73e481436b51aedb6e6aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_060.txt",
+    "bytes": 1170,
+    "sha256": "d111e95cf645eff0a442019240d5ef39265299eff1e0b28913c4ee0e48287a0e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_061.txt",
+    "bytes": 910,
+    "sha256": "37e6716f4890cbbc83a759a86932276533d03c43d7f2109792d94b191c637749"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_062.txt",
+    "bytes": 1250,
+    "sha256": "a6a9f7077496db607fa4ccd54a7cfb138bde40493a4afbf2e2cec38bcd780da4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_063.txt",
+    "bytes": 1088,
+    "sha256": "0c882314b96b72eed1365b4576bb1ab47e224186d30f1852d786a3bacc457507"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_064.txt",
+    "bytes": 1550,
+    "sha256": "253299555c6481fb6e7a9b548ebf4bc3fc48b6410ebde514228d12409298e344"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_065.txt",
+    "bytes": 1600,
+    "sha256": "99c4f1df6144556a8a0326e955a5da96ac4458b6623df7e758a35132c2fae227"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_066.txt",
+    "bytes": 1692,
+    "sha256": "7905eadc235f91434f3f2251355e984bd1fef0e5db3b562b661855de27f63207"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_067.txt",
+    "bytes": 1772,
+    "sha256": "a4b8607bef8564b8aea3db1f8b90a6a19e7899ab1469cfbdd096a51a06a2a676"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_068.txt",
+    "bytes": 891,
+    "sha256": "539d554656e8026e7eaae15f28820f85dcae19beef950cfc101a747dd40f4b7e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_069.txt",
+    "bytes": 982,
+    "sha256": "4ee6d68f69a19239e015e2e3b1b8b44775d4835c69a704aa2982e4f9e6a7531d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_070.txt",
+    "bytes": 1363,
+    "sha256": "c029a5379f241bdff6a0fb1315d0d571b908e15a8b638fd34bc620f58aa7a9ba"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_071.txt",
+    "bytes": 538,
+    "sha256": "2b21a5090d7da9838b68b80ae7d2a2347cdc689ce369a19bc4befd2fe4c8c0d5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_072.txt",
+    "bytes": 1371,
+    "sha256": "4ee08a81f4398a8db0facd10241df06e4309a68776c491b4bcfc549a6a31c1a9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_073.txt",
+    "bytes": 522,
+    "sha256": "8d28bf0d72b2b83ab5c471b16e8bb3b0d0f0f5a2dadc53932c84ffd526b30afa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_074.txt",
+    "bytes": 1173,
+    "sha256": "3c0e7914c3b6e8f32ecccbfe99387cdbdf068546b0b836fe4eea54db5bd080ac"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_075.txt",
+    "bytes": 1679,
+    "sha256": "250b8577c5bc7fddaf726c2a304741e8d0ffe5fa91fa7c9457309e65aa4e58a4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_076.txt",
+    "bytes": 989,
+    "sha256": "1def9514084aa4880675d2bf7982a54408eb63b2c3f567f1e3eeb32e6d4fe171"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_077.txt",
+    "bytes": 770,
+    "sha256": "9c82227745a9d4b184830a2992cf450a3742d61d00bde85a6a518941dcc603da"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_078.txt",
+    "bytes": 1255,
+    "sha256": "d6ff84196294749c390bad9095c270ae7b38d77a82159bd14570a1067f6a933e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_079.txt",
+    "bytes": 1827,
+    "sha256": "2b86cf8010369024846e9d107cc6ee6146f29be82c32bbada79c8a2f1fa91915"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_080.txt",
+    "bytes": 1335,
+    "sha256": "d8a179ee464528db7cbd0ac70845ee68d25c4cc8f42bba4b9b8a6c26176d0ef9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_081.txt",
+    "bytes": 1208,
+    "sha256": "2fba842e23065812c7bf6d6bf6d3b8892b5833ed54ea0a6f793b1a4e54275721"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_082.txt",
+    "bytes": 1395,
+    "sha256": "136c2435d73cbd32b4e965e2ac5e84061245062a69cfb402f87fc6832949cbe0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_083.txt",
+    "bytes": 1051,
+    "sha256": "2c6c4e9dc212a5065327fd3dcceed058dd449ab2e61f23f1c86d2e18e0e97cdd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_084.txt",
+    "bytes": 491,
+    "sha256": "b5cd621133c2f5ca6c749e288735aeb2b0e036f62855f12220ab7000ed7bd026"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_085.txt",
+    "bytes": 1294,
+    "sha256": "aaba05d4e07e4598a52c8d139ef547cdce4a0161c452145196036fe8051877cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_086.txt",
+    "bytes": 1462,
+    "sha256": "61549fc6e475d8a96f9588055527a47cab2645eaf6bb0873d36bc3ff06ac7586"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_087.txt",
+    "bytes": 786,
+    "sha256": "40eb3220dcb45d8bcf784811ab2cf77974a87fc972d0e979e3060fff19e01116"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_088.txt",
+    "bytes": 1216,
+    "sha256": "fafa9d0458f71c4aefb6b63eb6ba632b384f7a31cd2455e778be9db5152a680e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_089.txt",
+    "bytes": 1922,
+    "sha256": "433a59dc393a9487c96a912a88d4ead513e8636940dbdb022fd01f9895f14e64"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_090.txt",
+    "bytes": 1042,
+    "sha256": "1d2cf203ee34d38353f813a534fc37167891b3d865d0de85522b90e4982d40da"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_091.txt",
+    "bytes": 1296,
+    "sha256": "730afe98778ad372db9cb7c42393e6202511df76a06c9d04079b6de815a5a5c0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_092.txt",
+    "bytes": 1704,
+    "sha256": "329db8d567317253ecc6a457c50bf3d313c636dc90a2e31d48411e031fb9757f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_093.txt",
+    "bytes": 623,
+    "sha256": "4dfa29b4d840f08c3036c1802d25306f4903280dc05a995596f89a25cc39a0c8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_094.txt",
+    "bytes": 1298,
+    "sha256": "192b93a62451eeeb5a652fed18cb6b7b12e19b478115711a2388a99af6197a63"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_095.txt",
+    "bytes": 1745,
+    "sha256": "e28053fc1d5cab3a2bc4d8efed56496da2613df2ae7a2d7221b943165a5c0b2c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_096.txt",
+    "bytes": 1791,
+    "sha256": "229119dbb40fe50d8901a036124490df7b96e2f6b8918d3ac5d0a9b99c157e84"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_097.txt",
+    "bytes": 802,
+    "sha256": "0fadb70fa90c00832cabb426d4d3e6b731586405d57202e1de56c3d7e5c107d2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_098.txt",
+    "bytes": 1307,
+    "sha256": "81280d13ed169bfd6ff606948528cbfa48ac2f3df72bd6b99473018dfbb05399"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_099.txt",
+    "bytes": 1283,
+    "sha256": "78c9f7598b9dc7797236843d366b6d8651cfb19a84f96ee87a3ed309b3412382"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_100.txt",
+    "bytes": 1675,
+    "sha256": "3f1ffdac884221264dd54e6dac8b8ffb558f553d19b516cccb4e28c07816c515"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_101.txt",
+    "bytes": 1033,
+    "sha256": "2ae781ebd3a504ed2ab3230405eb423e0ef2c4430d7763233997fc78d6b608e4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_102.txt",
+    "bytes": 1782,
+    "sha256": "4a45c17d2f79bfbf21308208f74a04646fef4ab2ec2a4957ee79b99ac87a9f3b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_103.txt",
+    "bytes": 1326,
+    "sha256": "2d3ff136f47e585ce7f98e870175f60e3c76e6a0005861ddd22820fc54445943"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_104.txt",
+    "bytes": 465,
+    "sha256": "dc52cbb5d4eb95fae4113d4137b8bb31794f6899d1a43632226b3fbec069399c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_105.txt",
+    "bytes": 1095,
+    "sha256": "94b17f69c5658f3acf8d0d6022620a4fa5821af66355f3e6bd8736f9efe2d96b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_106.txt",
+    "bytes": 1413,
+    "sha256": "e577f2e6b725d8a7f35a99512690f0a4ff27b0a518e5030b64ba44d490771894"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_107.txt",
+    "bytes": 649,
+    "sha256": "4993d4f5b96c888f5e21643a522145ffb20c68cad48f9ff5442443192df10a47"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_108.txt",
+    "bytes": 968,
+    "sha256": "63afbfae33030f318e349f52e6dc82cbff0f623f7205d254f5557e19f64c528e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_109.txt",
+    "bytes": 1167,
+    "sha256": "fb5cef71f8098868bc093577d0d52d7ad3089f9493100882208ed64277233c69"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_110.txt",
+    "bytes": 903,
+    "sha256": "af435cb88f6e6c39dde5553c86d498821b1d89aab8898c164e85b87e6716c542"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_111.txt",
+    "bytes": 1280,
+    "sha256": "8be367ff27e4ad1310b6ab21074b5b98eecc0a33704dfad22ee66caae12aa16c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_112.txt",
+    "bytes": 1607,
+    "sha256": "9addcf002773394133d5046b8786c0f145b7c498f0fad7615912e4836ff25bfd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_113.txt",
+    "bytes": 1250,
+    "sha256": "a87e9e1333176d73b5f0088efa3f7622be17b73b07287f35728fadd860b8c5f7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_114.txt",
+    "bytes": 1576,
+    "sha256": "22b3f269c2f8bb0a5b3ef4826ab06fde2d3ac6b2cdd90c2594344ca88ebdf94e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_115.txt",
+    "bytes": 104,
+    "sha256": "c2abc8549137c01a7e9fa736f22439f6601ac870486056c22abba50770975d63"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_116.txt",
+    "bytes": 16,
+    "sha256": "d7e82db9fc6ad770cfad9ce27854cab5087e9982817513cc0ac95788c0400dd9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_117.txt",
+    "bytes": 1117,
+    "sha256": "a44bbde7795fb3a9d0fdafdc3f2f598fff0f0137f5ee257463c1895e117a4726"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_118.txt",
+    "bytes": 1452,
+    "sha256": "68503f7e37b1bd353833e425a9e2e526b47970f9aed0440cc9542847b92dceca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_119.txt",
+    "bytes": 527,
+    "sha256": "060a424ed4fb522e878bd311d2f837130f430d968648984369e2594e57a6c2f2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_120.txt",
+    "bytes": 1251,
+    "sha256": "edc7cc5f519a8343abbb3a697e5db96b1109215e68ae599747b0f551050cd740"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_121.txt",
+    "bytes": 1338,
+    "sha256": "5e070483ec238a02717ed92a69171d81c8bccdf0e3a63d37605218b6e6cd73c1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_122.txt",
+    "bytes": 1795,
+    "sha256": "9113da51dc5408c57ef0a89c2c644fad83d4ef4ebc7bb7363fdd27ae0a9a2402"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_123.txt",
+    "bytes": 1371,
+    "sha256": "1c3f90ee78bc22d0ee672467ac444a0033c1d42e1fbb6381276e2be8f3ed386e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_124.txt",
+    "bytes": 1416,
+    "sha256": "e5ebbbadeb94a51bcb252b260fc3ee6832a454a41f1accb147891739623b7b67"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_125.txt",
+    "bytes": 1721,
+    "sha256": "7b95ad590ac4a8d8bed94260bac882fbdc94ea8f5e95f1546831946a5026b645"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_126.txt",
+    "bytes": 1189,
+    "sha256": "204dce81794751cf5183a8d552027163066be918dc117d747ffa17fc273ac712"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_127.txt",
+    "bytes": 1602,
+    "sha256": "e245ba6f2222fdff1dc67c8aa89b090a00946664f52f11d8c189b850050795e4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_128.txt",
+    "bytes": 1208,
+    "sha256": "5c80609911aac6abd5af38ed7ccc0e70b3349f7f0015beb431dfa52e09005b99"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_129.txt",
+    "bytes": 777,
+    "sha256": "4c6b9eba8d38b9ef8a5f366613815f795fadafd86703ef3b77894cc7a5cb89f9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_130.txt",
+    "bytes": 1266,
+    "sha256": "603d0b658193b77d4b0a17a9f2b9ca0eb9659f82818251ebaa3f825af19ba57b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_131.txt",
+    "bytes": 1925,
+    "sha256": "734ba332604f63c40118f7191aefda03f78dcd3b7dc874ba37e46501c7e96eaa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_132.txt",
+    "bytes": 1013,
+    "sha256": "fa3bc969ce942086cc381e0428b10805bbbbf4135a437124faaa271c830dca3d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_133.txt",
+    "bytes": 1134,
+    "sha256": "e8ca7e4549df7e8a8012cb6693224e34f32f89d24f7f008b88002bbadfed0ef0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_134.txt",
+    "bytes": 941,
+    "sha256": "dbe4b02960ef22b026bd759fbb5c73ae3165d5c4e9e563b59933ef0c2a704bf9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_135.txt",
+    "bytes": 926,
+    "sha256": "010be36e36c66c7aa77d00d58f05abf8389c94d644e9bdcc921565eb112c978d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_136.txt",
+    "bytes": 983,
+    "sha256": "38d492f2878d2847389e9b4dc5ace17c5fe810f4e87b59ce6ef96dee03f27966"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_137.txt",
+    "bytes": 1512,
+    "sha256": "d40e2b76ac027fa6d2a99c52b235fdb7030b28743f9a17c84f6ed504c70d4cda"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_138.txt",
+    "bytes": 596,
+    "sha256": "3b18c76d22e8986b83658e578ac317dc235482ae8f265809f545e539c48e832f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_139.txt",
+    "bytes": 1195,
+    "sha256": "1169909ccd803417245a9f80d661dcfaf6b58327fbc6f55455dab1eb3e275b76"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_140.txt",
+    "bytes": 1163,
+    "sha256": "51b91a23a7ebfe19ccd80bde1c45d67ee5aaa0997117d7193e68e46eeeb998e0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_141.txt",
+    "bytes": 1110,
+    "sha256": "e8e69f8d3b3a1358dd44f4b70998e30d0bdfc50669a829c41b6e535fd2777ab5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_142.txt",
+    "bytes": 1256,
+    "sha256": "3f045c3864e1a80369da478b97cdd0b8db9166fbf9a8f5467d7757212c36b430"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_143.txt",
+    "bytes": 785,
+    "sha256": "6233700f66a483dc122d8617ed362fa4e3d12ae0cae38ec229413154fcf927b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_144.txt",
+    "bytes": 1187,
+    "sha256": "78f5fbfb83b3792d2cc8de7a60dfcff81ddb3c842a3cd6d2999df455f243e419"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_145.txt",
+    "bytes": 1172,
+    "sha256": "cffbeaef4929af1e971d641136697098088a52f2e2f6899b823b24b56f4179cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_146.txt",
+    "bytes": 418,
+    "sha256": "8c64e1b4cb33627f42e9b2b631c2a2835884330fccdab3c2bfe8e2283600ee44"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_147.txt",
+    "bytes": 1287,
+    "sha256": "07f36a37ae8297a7b9e8bd8795a5bb199cfacc532b15ffa6709edce4534a4874"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_148.txt",
+    "bytes": 1177,
+    "sha256": "91924551fba203ca1f96a2ca7d201877e4d6354869792d4139d852418eed255b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_149.txt",
+    "bytes": 1011,
+    "sha256": "4a2d859a13e88eb95f26b0361c7aa5bb1baf66752048d04a6054808fbc91e5e5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_150.txt",
+    "bytes": 472,
+    "sha256": "4b0b0c87cd2a811374080cc6733d049e4c6d1cecbfb1338e8b967b04d69a978f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_151.txt",
+    "bytes": 1215,
+    "sha256": "d52a96de6bd153e2e65f14fd4f4791280c30b19e118f417be8e6afe442a2928b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_152.txt",
+    "bytes": 1441,
+    "sha256": "35114689a3c9ea802a42e0dc2e3cb338a7c2b223ac772565340adcc755887c5b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_153.txt",
+    "bytes": 760,
+    "sha256": "1720b479222ac8e0a7bd01d0f400b17f54964a08aadc0a9f1b7e90a25455d2ce"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_154.txt",
+    "bytes": 1328,
+    "sha256": "05c79842828ad65d4e432e807065e3fe5e44c40c5c5bd056d1a385dddd530d67"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_155.txt",
+    "bytes": 1112,
+    "sha256": "324b0ba81b52995a1403cd9d974e805e3c038940ca6affaeb86810c658018e4d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_156.txt",
+    "bytes": 1115,
+    "sha256": "3d588a77b1bb5823d2d549d9dcd1ab60b55f9eb453c53e97fdd657997a76fc20"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_157.txt",
+    "bytes": 1510,
+    "sha256": "0b25c4932ae5b44734f5ffecf78fab70478a6370a0a2076d7b463a048b15ba7a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_158.txt",
+    "bytes": 1261,
+    "sha256": "badf62045f061403d9e4b64b12eafa45507032beeb7dfcdb472608d3778866c0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_159.txt",
+    "bytes": 2149,
+    "sha256": "71ba39ee0c4df8f0de1a782ac012a7d1d678ce90f23cd185329929dd6fa456ae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_160.txt",
+    "bytes": 1358,
+    "sha256": "06716aa10e0427ac728d73c653982f3db9d6364dfe5255ef88d37d91faa70d61"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_161.txt",
+    "bytes": 582,
+    "sha256": "aff30d69aee5c27d99c1da3dbb28a5724f6d1db267cedf4603aa7cf6e00e6c01"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_162.txt",
+    "bytes": 1300,
+    "sha256": "8de1274af1b86d02fa58e386f39a582935b3a6d74c047e89a545cd4124b24a55"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_163.txt",
+    "bytes": 1272,
+    "sha256": "f3ca2767a464eb6ed82b1d2cdaf08268ce39b0676b535020668b335e09fd206a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_164.txt",
+    "bytes": 1231,
+    "sha256": "dbc5332bc6fd5619e1d47256a1c33c7262eda1a785ad8be9160672788d1283b8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_165.txt",
+    "bytes": 1599,
+    "sha256": "36c849f4598104a831be9e09591995c7dc23819c9720bb899d6af69700677fb6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_166.txt",
+    "bytes": 864,
+    "sha256": "87624d7c4eb8784dd9dfd6e35943fb122c0b7f46a6b0884992c6e0180d37e1ad"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_167.txt",
+    "bytes": 1277,
+    "sha256": "472a7f004f920bcc6203490a164b5baca0c2fbdc3157394abfe8c659d0e20e7b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_168.txt",
+    "bytes": 1383,
+    "sha256": "05d63d73c6d8d90821518f06b7082c296835c3b4dcd5eb001fb78c683446eaa8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_169.txt",
+    "bytes": 379,
+    "sha256": "4652e0d5875bedb59db2368135df586ffea89bd42fbafe73713eb537b28cf587"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_170.txt",
+    "bytes": 1296,
+    "sha256": "966784aec3854c195972e111b1b8d7db2e3c6a903ba8821b51fcb23c7aa2b439"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_171.txt",
+    "bytes": 1336,
+    "sha256": "17a7e1586cc073e5efd79aaadd0ebeb8db477df407adf37b448ebc6a97d011b2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_172.txt",
+    "bytes": 666,
+    "sha256": "564b7aae31facdc4ed5e6c951e9689090d1026b159ce6b5fb0c5e1bd3f4c345f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_173.txt",
+    "bytes": 1108,
+    "sha256": "9471579e3f15ab84c3aeaef3f15871bcc312c79f04b884b8ab421278b01aec66"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_174.txt",
+    "bytes": 1236,
+    "sha256": "5f347134bf700b54e54d71622f27ce9dfbf74b087e7edbc84ef4094d4f64264e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_175.txt",
+    "bytes": 1291,
+    "sha256": "4df71a64bd14f196bffb8d69561c18f2884689b07b6984c7a9c37cc231eba885"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_176.txt",
+    "bytes": 1153,
+    "sha256": "d949a3ad12ca5ba14cbdc64a824d3a7b18a151a6c706df356cebfb53fe2321d6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_177.txt",
+    "bytes": 536,
+    "sha256": "c28ddf4a6455aa73139b1e4125098572cc03cc05270ac244bf304af2571d9bcf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_178.txt",
+    "bytes": 1082,
+    "sha256": "a11ca71e710a21edc1cebd014fbd15dd42a4b1ec09360d8221310cfeee1b12f3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_179.txt",
+    "bytes": 1318,
+    "sha256": "eec91e3f797b6d33350ac5c6fa0af4530aa26b23c9eb0e40624e3c43a5dba535"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_180.txt",
+    "bytes": 766,
+    "sha256": "41cfd4fd7b01b7bda844854897d15c3da6090931605740f286acda5ccb7abf17"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_181.txt",
+    "bytes": 1307,
+    "sha256": "fcfb7d8f37c60ccacbda900b2321485fe44f893bfa9160d9406b0b566940aeb4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_182.txt",
+    "bytes": 1742,
+    "sha256": "f754cf02c55f5402acd2cc8c4d57d239531d0b324302c5b51fcfd7f141852f62"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_183.txt",
+    "bytes": 941,
+    "sha256": "906c0caf7aab0618736f34138de429a92f22d381f8389174654ce53a8f0d36bf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_184.txt",
+    "bytes": 610,
+    "sha256": "da1a9f4f2c92fd610ce4906f51f98f449fee5b7a2a4427d555d10f17e665d00b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_185.txt",
+    "bytes": 1229,
+    "sha256": "db2bc7c1f339110e495a63561a5ed022739e0c76105ab804991a0a30f6e32e80"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_186.txt",
+    "bytes": 1417,
+    "sha256": "ad7f983c8fdd4f5c9cb64d0600f046ae3eaae496922a978289b2d5890b12f8e2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_187.txt",
+    "bytes": 1285,
+    "sha256": "95c49e279658df3c8f946c8e91f2906de6f5bdfc2906a6b1fe783c62df3f7813"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_188.txt",
+    "bytes": 1462,
+    "sha256": "a48a00c8aeda578bbf659e328237b0eb36ac25a292fef94c87dd910f90eba4d3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_189.txt",
+    "bytes": 643,
+    "sha256": "a27932f14bcec3435e076a61b970fa7021ac9ffd90bf915e833199ec21b57f2c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_190.txt",
+    "bytes": 1232,
+    "sha256": "a5b9b5fe761384e9da848491f1da7b8fb65b11cccdfa6327d07214898fb0239d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_191.txt",
+    "bytes": 1540,
+    "sha256": "3925989a66161a2bb5dcd307c9f10d101159e208aaf89cf4a4d8999014e82632"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_192.txt",
+    "bytes": 1463,
+    "sha256": "916488006121f460c32f0119cd9c7ba575f9e8a0a9c47391c987f6f24304bbea"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_193.txt",
+    "bytes": 1324,
+    "sha256": "6488cf8aa8396b8e50155658f124875fba8473159e5f243f880a543c88c782a2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_194.txt",
+    "bytes": 1307,
+    "sha256": "3f3deddab0b494dd505fcdbe901adb2925c373595c6c8d98a2b3c3ac944d52fa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_195.txt",
+    "bytes": 732,
+    "sha256": "277ffd810785b40e620c3c001275eb8694d46e0deb157095a780c30ac720706b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_196.txt",
+    "bytes": 1329,
+    "sha256": "aec38c8c1c3a2c18f5bdc25beb75d884943493160525022dbb3759ebaebe50b7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_197.txt",
+    "bytes": 722,
+    "sha256": "836ac15de26ffa03f91d60a9973aaa583e935d435a09196429b6ba29781ab4cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_198.txt",
+    "bytes": 1310,
+    "sha256": "580a8dcc8f638cc7f392ea4ee6aefae8385213516f3e5d5ad845dc8dd0918d64"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_199.txt",
+    "bytes": 912,
+    "sha256": "a91f6c8435a641c40e7b400f1ec5d0a3b803df541b8db4723c73d69b5a7559b5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_200.txt",
+    "bytes": 18,
+    "sha256": "6f77985b3ad9f0ab34eb2de2292d37f77948f5de012b3516f9b4ae289206f0d8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_201.txt",
+    "bytes": 96,
+    "sha256": "66f9d3bec40cb5bd9bac9e056fdfcbe7dc20886369f99861e3be5292dc039336"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_202.txt",
+    "bytes": 17,
+    "sha256": "6a6158ed8c8078b51949a02d263ffad90a53341ccb6e83f313512720569f6a5b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_203.txt",
+    "bytes": 1041,
+    "sha256": "8f49b3164033eb41f09ff0a8b05641aebaebc29a050d111db954227211a6fc01"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_204.txt",
+    "bytes": 1883,
+    "sha256": "b85863aedc06d67861834648cefd15abbbd0c3c7777c8a3e53104e536d630e3c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_205.txt",
+    "bytes": 885,
+    "sha256": "b29a9b16c9a875b4ba9c1d6b13326b96126fbe44dc8f829f923bee43a5c42af5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_206.txt",
+    "bytes": 1413,
+    "sha256": "6f2cd6da346e6d11ec6135ec8d13757ffdd7a6067553c4a27efe3861ca9077b8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_207.txt",
+    "bytes": 2055,
+    "sha256": "eeb9a8bf1b1c16da5cd33942b8d4364bdabe6eee8c8ad0a2c6afa212e1473e0c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_208.txt",
+    "bytes": 455,
+    "sha256": "29abf603770c506e1baf13b855b0aa4c31f0267fe78af722e4e5b64026425be6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_209.txt",
+    "bytes": 1360,
+    "sha256": "5f4403022722328fcb9c88e9a2742dd577cc77fe13a33aa0aebcaba9a389639b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_210.txt",
+    "bytes": 771,
+    "sha256": "d61e4d8b7eeca5de92108c455823f65284fbe8346601d7764268738f5f852702"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_211.txt",
+    "bytes": 1514,
+    "sha256": "b19236c3ab1f69da3c550db8a5de4ef658a8f565b8dd389fae45840933d9670b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_212.txt",
+    "bytes": 1202,
+    "sha256": "d5edadb02bdb27d836d8c89dc5f3e70b9ce19a981eae28a1d82d10f763efe674"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_213.txt",
+    "bytes": 1474,
+    "sha256": "7573891c32780beba21aea53d0aa22a542ee4a3ffbf94ee91b5c594da38e9fe2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_214.txt",
+    "bytes": 1465,
+    "sha256": "25f05b25dfac6657ed9fe0305a4a4b39dd2b2858d7c671a301651447429a200b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_215.txt",
+    "bytes": 477,
+    "sha256": "e73de087f92bca34dfe7fb9282a6453870bbf3bba7999083d70b13033179e707"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_216.txt",
+    "bytes": 1255,
+    "sha256": "df43592d69512766177649677ed22e40797123337f61d86a2ee44cce4a4539e5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_217.txt",
+    "bytes": 659,
+    "sha256": "66a56a91ba590a929d6f0785ccdd11c0a055aa2953243b5cec1dd778c2359495"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_218.txt",
+    "bytes": 1459,
+    "sha256": "d3530adb66bd86a34130df25ba3d891eadb31d61c81ed45d6b6ae88c53522a42"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_219.txt",
+    "bytes": 519,
+    "sha256": "058dd7421b133ed9ef7e33e09746ae65b583dbc85f00ed66a2f28289476ce936"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_220.txt",
+    "bytes": 1166,
+    "sha256": "89d64f5347da85f8b2086b9ca2307e6d5a2c8dc7c55889af70ccc354ed0905fc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_221.txt",
+    "bytes": 1376,
+    "sha256": "e5cc8475bc80786945ae12242b428a6eb4a76c0a1c83f7a0e2801bda49b01ec9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_222.txt",
+    "bytes": 941,
+    "sha256": "b25eb74e0472fe91f8b281e2fd67fe2881595f388eca0b08d453c6cd7e610c9a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_223.txt",
+    "bytes": 1555,
+    "sha256": "18458718f8bb328ccfe24048b37d14fb2d1a44d67c118fffb0b721ee2fafc79a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_224.txt",
+    "bytes": 2408,
+    "sha256": "d901654f989da546640c55b1c0e91b0cf5395fd5b48a87b4a36787ea618f6b23"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_225.txt",
+    "bytes": 2325,
+    "sha256": "572d1702eb2d683d8438c4ed90d4e4b51476343890e4772610de8ab5d26ead4d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_226.txt",
+    "bytes": 1173,
+    "sha256": "f6a3b1f0ff5aac90a0109a3fdef0cd35e816bc01d877136298fec2ad79b4535c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_227.txt",
+    "bytes": 1723,
+    "sha256": "d7deb9366644b8f309dd45d27ae52c7e9df22007539075c0b66b6879032e2b8b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_228.txt",
+    "bytes": 1468,
+    "sha256": "40f58426a9ae3169aab631125d54cdd761de1b4cc2a6a292be3f1de023f5a91e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_229.txt",
+    "bytes": 194,
+    "sha256": "7fb6846cb8ca87319e16b15a48791c002ce7a9085644710f58ebce61433642f4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_230.txt",
+    "bytes": 1368,
+    "sha256": "6b654c3b321577b1e9809136af03098ef442f4e5a6e9001db928f6a435fa40c7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_231.txt",
+    "bytes": 833,
+    "sha256": "a2db2630f48d1a3ee766cc1f668b309284ab716fa58be1de5b42b509c42e2991"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_232.txt",
+    "bytes": 1475,
+    "sha256": "95697113bd37c9651d5cc41913b27bfb3b547fb66209da0321cfe4968048fffd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_233.txt",
+    "bytes": 1596,
+    "sha256": "ce920c17ab119c47536b4cef2f2309fc198391cd713698dc2bd782b72e63bc03"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_234.txt",
+    "bytes": 389,
+    "sha256": "ecfb2fd89c0c80c64760aa4cd7aab5581b881102e5d6cfc91480c821b9323207"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_235.txt",
+    "bytes": 1084,
+    "sha256": "f489dff65fa60277fbe6578488142eccf3fed42f85d379172a9b865ee1d6a8d1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_236.txt",
+    "bytes": 1524,
+    "sha256": "db472b4a07e449ab4822a0f3aa5655bd52f55b417d230422e043d7cb597c0507"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_237.txt",
+    "bytes": 1094,
+    "sha256": "362c7e3d9467d3e5853e1fe349a6ba9be6888953edd9adf7e3e33a983a8fde70"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_238.txt",
+    "bytes": 940,
+    "sha256": "5cb09835e15f19b434faffe0b1de8e929cd9a70851b3af3e38e9736be51445df"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_239.txt",
+    "bytes": 1972,
+    "sha256": "d95d9439a7d05fe3af65fc1ab693bd99fac8f7461ce09f20643ff3081a242253"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_240.txt",
+    "bytes": 738,
+    "sha256": "ac599a26040885e75aa18c6fe36ee75a786493f008ed1035f607f4b77f1c905d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_241.txt",
+    "bytes": 1524,
+    "sha256": "1a7349cfb8b359d24d3c003508ea691d45d479c6174eed7e90762e295f61f15c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_242.txt",
+    "bytes": 2170,
+    "sha256": "ce60a1c9192a5962593f9e8b0dbd73172248d9e244a74cc14cf0108d56add7f4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_243.txt",
+    "bytes": 2024,
+    "sha256": "e3714e09f2ab16c07d67b92c15084f1c58c3b214bd57c62dbc363521f9896ecf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_244.txt",
+    "bytes": 2204,
+    "sha256": "a1ba82c9278f947efb4eb21dc36fd4953b275f3fe3d238ed482561a02562e338"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_245.txt",
+    "bytes": 1159,
+    "sha256": "da1ff8ef98dfbd926b409bbad0f46523ed3b1279a09145a8325325e02ff8b633"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_246.txt",
+    "bytes": 16,
+    "sha256": "90a7cae04b6f94aa8cb9163d6a3527d69119c8b63fa105c44dd5d1a6517c9e40"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_247.txt",
+    "bytes": 92,
+    "sha256": "37eaf182575107c79ad471165759763071739ff137f81784dee09835f2cdadae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_248.txt",
+    "bytes": 16,
+    "sha256": "96249d22a562be74c947853a2abf03c3700a26e300def1edc8233bf15e92e60b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_249.txt",
+    "bytes": 1331,
+    "sha256": "a5bd39a449b40b116cd70f31508b0ed750d5dff6be0594ef4b2f2144a5d20acf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_250.txt",
+    "bytes": 2291,
+    "sha256": "229d27b402b120b28fc8a0fd8bffd8aef0fba487a85838a6b88f6c6a0be2e084"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_251.txt",
+    "bytes": 633,
+    "sha256": "2588301e8d427e2ceacd348bc711cd3e60bc41f52f34e965318092e6d5fa24c2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_252.txt",
+    "bytes": 1599,
+    "sha256": "355cfae298059fcad90fc57519941b054ecbb2686de08d8fd1df950f93a92e32"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_253.txt",
+    "bytes": 1065,
+    "sha256": "8420f55b14a404e1e0c48d19b17f350f3d0262b8daa057ff930819e9a9884bd4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_254.txt",
+    "bytes": 937,
+    "sha256": "a2a97ef143d1aab757038fa8908604a7cd4a607564398f3f504cc920ed08483b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_255.txt",
+    "bytes": 292,
+    "sha256": "83bd69acaea4afa8ca3f467d63eebe78216bb297370ee0fb03918156835c9db1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_256.txt",
+    "bytes": 1625,
+    "sha256": "01b584a462a4d55d22fd94825e9399ca6bbd3018289f1eee73f5b86b1b78c5ca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_257.txt",
+    "bytes": 2245,
+    "sha256": "ba16cfaae4cda4b1fb2c30aedf30163bce24918dd1fce1c90ddff5ef9d76236c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_258.txt",
+    "bytes": 922,
+    "sha256": "1e8e49d69e979f14fcb0ed1b0faa5e16081cdb4068bd80a14308e60645c0e668"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_259.txt",
+    "bytes": 960,
+    "sha256": "9b86f90ae518a86291787e6bbc09d9e50b8167bb6922c76bfb6ec9d3fa7080f2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_260.txt",
+    "bytes": 330,
+    "sha256": "096e5477bd2159dd1b4bcd3299132c9dcb1991aa47b8f6cd9a74cfb3923816ed"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_261.txt",
+    "bytes": 1565,
+    "sha256": "c9e83017017054d98e69b6a952d297900f3e423b0f0de7a5d4f5abdb8c6a46a3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_262.txt",
+    "bytes": 1325,
+    "sha256": "c3f5e7c19f0e774d5ab88a6e4c4fa70b7dc8f5665e3d50d0285e00ee92fc05d1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_263.txt",
+    "bytes": 1769,
+    "sha256": "24563d1bd026ef31cb5acd7f9d52856c538966d69673cce7c4566ead55092184"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_264.txt",
+    "bytes": 575,
+    "sha256": "c153e78cc6a3b89c6c3bb12e98ce2b10df5e0820302007b6071098fbd837183b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_265.txt",
+    "bytes": 1526,
+    "sha256": "eaf94858ff626045928e30e4e5106fe2ddeb66c0c9a756f9e02d356876e74b40"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_266.txt",
+    "bytes": 1414,
+    "sha256": "a49c1dcf5d2e9bb67adf304fdc6a3f9e78d4dc6cdd898abeca6cb83de67b9b76"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_267.txt",
+    "bytes": 1924,
+    "sha256": "0bea543d9d7287bc09567bf83547372608e1ced665b09e9884240a9754ab7149"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_268.txt",
+    "bytes": 1276,
+    "sha256": "723674450ff236f708c0560baaa8b17f0ce73c550157e40c451e96e9417a8f56"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_269.txt",
+    "bytes": 1685,
+    "sha256": "8bd92199157e1b5be0984860abd74a69901520bc05ea1d7175fd30a1c4c1e0c6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_270.txt",
+    "bytes": 893,
+    "sha256": "eac7ed575444cbf92edcf367ee62cd3f5e25e5ddacc1dd3eea69e97e2e89717d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_271.txt",
+    "bytes": 1417,
+    "sha256": "3ffd63d01ec58119835239a9c7a6b0f22b6dd82b31cf5b5eb855902514da461f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_272.txt",
+    "bytes": 2093,
+    "sha256": "d17892ab5caa27d9f27b510a78a37cd88c3fc0932dcbe52b20367b42c9f67b56"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_273.txt",
+    "bytes": 1985,
+    "sha256": "768d7aa94d6462bf32014852b25f3608b1ab47bc645181f90ac32be4d9b90e5e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_274.txt",
+    "bytes": 2144,
+    "sha256": "58663a1ca03f61266c81297368aab3f73205ba348ff71563b58aa6b9b4c594ca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_275.txt",
+    "bytes": 511,
+    "sha256": "20ba1b100996d5e9ee191a8e65f07f17dc05c10db553bdf27c7b76c7b9b8b1af"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_276.txt",
+    "bytes": 1434,
+    "sha256": "658ac896777d2db8135ad6c02162bd93dbe166ee5e88c0372d43236000050ac0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_277.txt",
+    "bytes": 2243,
+    "sha256": "b0518f115417e6591e911994c97e9e965dba627b1f73659c8bede5c2b06fb5a2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_278.txt",
+    "bytes": 2451,
+    "sha256": "b24839e05699296443c1a82698bfc2864a3c3cd2531c5ff4a5e54fb0672952cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_279.txt",
+    "bytes": 1842,
+    "sha256": "dbe4f2fdf8c9eee85064ac5a70eaeb5ac5bed9c74282c58918fb1be62353deb3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_280.txt",
+    "bytes": 507,
+    "sha256": "385958cd4a24c5e1b072037ab9965838746d6bfd8e0acf709f27c2f2b2a39f3d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_281.txt",
+    "bytes": 1514,
+    "sha256": "c87a8f47e56fa5ce57b1d990827e09b2cb80377460a21c089bbf0af24bdba6f5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_282.txt",
+    "bytes": 2315,
+    "sha256": "1b6550ea899920a003562a2564584865fc3f7d352a4559aa957bc2484e5475cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_283.txt",
+    "bytes": 2349,
+    "sha256": "cfd85fefacc50f3cb4f6d541a669c519557e8623af8710dadefa13bdad422de6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_284.txt",
+    "bytes": 2024,
+    "sha256": "185c9e32e3774b758d5eaf84d1f3a097a52f59a0c28a407222fa6d65bd4ec784"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_285.txt",
+    "bytes": 987,
+    "sha256": "704e8fa3fd9dd61c7b53a4e0caa61c347361cf5ebe00f805b90ff87ea39feaf8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_286.txt",
+    "bytes": 2004,
+    "sha256": "330f76bd46ec5bd58e037d2ca89cba86cfd74a9c1ef4592f24cbf9b38fa808de"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_287.txt",
+    "bytes": 992,
+    "sha256": "cbe380611ce61f0f1d879d7f2e45b17167e7a66cda9897e72cbc4333c86779c4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_288.txt",
+    "bytes": 1639,
+    "sha256": "e201c4e8f49192e20d6d93c7b54b02d97a6b957c40c1c19179c17cffd4946798"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_289.txt",
+    "bytes": 2138,
+    "sha256": "09fe93a25b2bace1fd2344691d27dc7f613845d948445f4b08e24fb331a9d592"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_290.txt",
+    "bytes": 1849,
+    "sha256": "45ad76036b0c005612b11637ac78982c0c9a3a98c73b879c94e60c47cdc05444"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_291.txt",
+    "bytes": 873,
+    "sha256": "9b75491ac8470d7dd364d294e650946feaa87a95e9f377e910c72898e8bdd477"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_292.txt",
+    "bytes": 1360,
+    "sha256": "a742c36bab1cbc290b872adbe9d0ebe17d2b79b80cb6b4952c8ac7c41025a36f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_293.txt",
+    "bytes": 2240,
+    "sha256": "60a1d78d3252b4ae8f2e7fe26732eb0f20f91dd8079af979c3eaeadac63ea2fa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_294.txt",
+    "bytes": 621,
+    "sha256": "6ec2d70eeca62c4291da4d6e0c20e031885b208a917957e047ab532b5fbc2e2f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_295.txt",
+    "bytes": 1394,
+    "sha256": "f5b52207261f2f87178e43bac7ca54a3dda9224044c985818c74e4755e8b79f8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_296.txt",
+    "bytes": 1464,
+    "sha256": "dcf68b30827fa44077716dc72f7e38fa2e2c76ce47252ff4dee8c890062cd44a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_297.txt",
+    "bytes": 1572,
+    "sha256": "a86839e4bf8898fdd34e7bf7827aefac13760e08bca19bac4422ceb907251ea2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_298.txt",
+    "bytes": 1975,
+    "sha256": "49bd676bff05c8571cf4fc4058855a48461dc5d31568ede240b218515e50c678"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_299.txt",
+    "bytes": 428,
+    "sha256": "86048a6f1ddbd30954df83de336b75e5949a6f0226ca5cead80a48fc3a3740a8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_300.txt",
+    "bytes": 1515,
+    "sha256": "0f5696263568a564d61e86e24fc0fc50dcb9bd89113bd2b9bc9d1e9fc3d75edd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_301.txt",
+    "bytes": 2439,
+    "sha256": "3b396548769b962d90c837d2ef8d09dd8af5f7577e54e0894165b4e92cba819c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_302.txt",
+    "bytes": 1442,
+    "sha256": "21225a4b58238167816ecf412a977e5adde47ae112297fca3649f81a3771b675"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_303.txt",
+    "bytes": 1350,
+    "sha256": "a1e1f95851a570a2d858555a0e31bcc0c71d0025b1c255e073c50181e4f157f0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_304.txt",
+    "bytes": 1377,
+    "sha256": "6b50527640484025eac76503ba04201e4101408216cf2393e5a40b2d36959ae5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_305.txt",
+    "bytes": 866,
+    "sha256": "827dc8d218187ddc35f9838964c980f6d07c1524e506be445317dbd3f723e39b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_306.txt",
+    "bytes": 1784,
+    "sha256": "dbe738eba747a18828e88f2e3496fc027c4fa07e2864ecf2a7b48a3a88c368f4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_307.txt",
+    "bytes": 1588,
+    "sha256": "c3482688e2a807afe28e321488e5d401e3fc06abe5e753632ca6bbd4368a341b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_308.txt",
+    "bytes": 1429,
+    "sha256": "2403f1135ab76ab04b3509570a38d7c579eba27da9fe9eb3596d6e06695ef346"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_309.txt",
+    "bytes": 2355,
+    "sha256": "8afd439f8a28b549f4ebad91b474101ac0f1b9014847121f5d1b811f810885d9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_310.txt",
+    "bytes": 456,
+    "sha256": "24a0dcb88a400af1d61024dfa837f935c951bf06709a7443d1550e7fc7e7aba8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_311.txt",
+    "bytes": 1554,
+    "sha256": "c3e41947b58d11e65af7cace372e36331c112d98a99fa83a2d3f1c7500baafd5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_312.txt",
+    "bytes": 2425,
+    "sha256": "70b2e93248ca3cc13b6fc73c6fbf34137ab1e220f3b67de9eea1510d720ab182"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_313.txt",
+    "bytes": 793,
+    "sha256": "9ec8d6046db41e472e643a736d548980b097344f4a8881f471793909daa9a5da"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_314.txt",
+    "bytes": 1500,
+    "sha256": "443386f40320162654a3779952bf1194ce7329aaed0e467831678ab1d171d56f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_315.txt",
+    "bytes": 1530,
+    "sha256": "0cb611724edf845dafc0a71f54673f04177122dad28c5dacf34a24462fac911d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_316.txt",
+    "bytes": 1589,
+    "sha256": "5ab0551f2260be39d2884e958c39ea19720e0e98fff109ee5bb3bb2ccfee2ef9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_317.txt",
+    "bytes": 1457,
+    "sha256": "8879b678bbfd1ad2bb660a6186e879d7c3cbb1cc4c1ea1754ac86122e551456b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_318.txt",
+    "bytes": 1447,
+    "sha256": "37474f405e0ab8cb5aaf1f32661463ba46102539668fbf396bc09ec846f399d6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_319.txt",
+    "bytes": 1663,
+    "sha256": "8a7e3f00eee51d4a994ef0f20d0642b76033117dfcc1ff2a2c2d9ba2ca666408"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_320.txt",
+    "bytes": 1573,
+    "sha256": "e3ab9763cd47c3f0b11699dc67ff97aafff7b2dc518c50421d721e2cc3265576"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_321.txt",
+    "bytes": 835,
+    "sha256": "83f227ccda8df933c77c3762bf6d4da2219462683985edb2b202c44e5f5b8c34"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_322.txt",
+    "bytes": 1456,
+    "sha256": "ba05289798e2f5e5f6a26398f4221ebe2994561bc4a172f0a230384b98a1ea0f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_thuong/page_323.txt",
+    "bytes": 779,
+    "sha256": "48acb43cf4a52ba5b083befeb0b5aad3d936591da13b13a63ec8675262b0484b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_001.txt",
+    "bytes": 126,
+    "sha256": "1b3cdadbc84a75b4e89d34cd473f09341227000dacfa403d23825af034ffdcd1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_002.txt",
+    "bytes": 17,
+    "sha256": "a80e9aebaa15dee1e84f1f0c8dc6bb31716abea0c3c5c171b07305b6d99a16b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_003.txt",
+    "bytes": 408,
+    "sha256": "d4cd8078b5d3ba28d85c3522f1377f4bf6dffc843a720e27ab640c37d35c47d9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_004.txt",
+    "bytes": 17,
+    "sha256": "a80e9aebaa15dee1e84f1f0c8dc6bb31716abea0c3c5c171b07305b6d99a16b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_005.txt",
+    "bytes": 1238,
+    "sha256": "867f8faec6569153f83dd3141cd8a94ed4f26ee0092fcef42e433b5a70b41eef"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_006.txt",
+    "bytes": 17,
+    "sha256": "151cd6fee5a7ae24581b8f681bd17edd48dded1ba27353f4ea37c7d8c39cce03"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_007.txt",
+    "bytes": 1233,
+    "sha256": "52b2b700f7c8b85190d89e5dcc5d899aaeaafed497a64cca477f72f7065c9eb8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_008.txt",
+    "bytes": 17,
+    "sha256": "ffe698d0da3f603a4bf96c2cd2f82188034a4ecc36df415b92da196264bbe12a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_009.txt",
+    "bytes": 91,
+    "sha256": "db81c68933eb57936d157be55e3b63f9c5529df7b76e1fd1131597b58249898a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_010.txt",
+    "bytes": 17,
+    "sha256": "a80e9aebaa15dee1e84f1f0c8dc6bb31716abea0c3c5c171b07305b6d99a16b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_011.txt",
+    "bytes": 1007,
+    "sha256": "18eb0b5072513922a430f381e5ac846957b26650ba43780600dc7665381f4a08"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_012.txt",
+    "bytes": 1210,
+    "sha256": "9f6f04ff69fb82d218768d42dc9906fce064fb263c45cc6e9697c93883f04258"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_013.txt",
+    "bytes": 1371,
+    "sha256": "7a61b9d365c892ae6a9e8c6bd5888e9c7b162ba982225072942b6fc5ef54ef07"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_014.txt",
+    "bytes": 891,
+    "sha256": "fc82a1d3d912cd5285ac62c8f1ab82efce279464f3cc6983a367d6c61af42e37"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_015.txt",
+    "bytes": 1054,
+    "sha256": "fb1d045828df739116a2fe13688502d192e15ae5e28d9a05be24cd86dd3a6348"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_016.txt",
+    "bytes": 724,
+    "sha256": "250bdb0224151b8958ba9d92903878bed85ca9ff4f2e0c72d19728eb9dc64c8a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_017.txt",
+    "bytes": 1743,
+    "sha256": "2210a876f8d2348cd505a1b8044b1c068568c098cd6cafe294fcc59864325471"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_018.txt",
+    "bytes": 2032,
+    "sha256": "b09ed67bd1a1c74f04d19af4d6e01808d2a1962d246977cfc884f5d7d8342711"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_019.txt",
+    "bytes": 1320,
+    "sha256": "fe5fe5a70133302e8692511f3d32e09e81e3edee4ad6e437e09f30e1f6edd48d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_020.txt",
+    "bytes": 961,
+    "sha256": "f722468beee61d2f163716ebc15a30f3576f1683b1d7c85eb774555ff330e043"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_021.txt",
+    "bytes": 1464,
+    "sha256": "23aa49e22a4bf40fb52848eb4b09daa076b074952b68495785434cfdbd6ad930"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_022.txt",
+    "bytes": 1141,
+    "sha256": "f94c9596cdaa29f17916c5d2747cc9e7b23ac2ee28d89092692da64a0295d6aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_023.txt",
+    "bytes": 1047,
+    "sha256": "8c1f2e73cf3ea1c3d9abc8849e9e8e13414007f67ee53e622508fc831be23d38"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_024.txt",
+    "bytes": 786,
+    "sha256": "9167d8aa25b4aa6851b3f1ed132a16a5ebb66aa8d79b99250f551571de0aad6c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_025.txt",
+    "bytes": 1173,
+    "sha256": "13b42232aea5a79c29346d1b17562b108fb0757fc03403f107ce48a384f98a06"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_026.txt",
+    "bytes": 1782,
+    "sha256": "e9c24a2304dd5a0c89b09ce49036028d123f87245c8176267ac3976ce5c45f3e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_027.txt",
+    "bytes": 1318,
+    "sha256": "5d0fae280c5515353f0bf833d205b3d77da7dd6fd6e571b67a79a7119a9e7cb2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_028.txt",
+    "bytes": 1391,
+    "sha256": "9a74d64662d3f7235d5c646e272ef12ff2da4a71df35422414707b878e14843a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_029.txt",
+    "bytes": 1315,
+    "sha256": "48eacf298f696803767fcf0e09bb625de6a45678a8816ea5a110dcce482ad8ae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_030.txt",
+    "bytes": 1472,
+    "sha256": "b395f98dad694316656cde9ffbf973b3e00e93f40ef3bc2d2d2c9cdb5f7940ee"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_031.txt",
+    "bytes": 1561,
+    "sha256": "4b83f1770c3e9a984b5cf17bcfc06067a94acf59bc216f283669964340d757cd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_032.txt",
+    "bytes": 1235,
+    "sha256": "446e7211543409b57ff499b445fed38dac181fc99e3179deeaf996dd58c6e26f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_033.txt",
+    "bytes": 1629,
+    "sha256": "a064b93231b94af0424c60c2d2cb2184385a1648db1202ef1f399f062faefa9f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_034.txt",
+    "bytes": 1816,
+    "sha256": "53e48a5e37b3b733350895e2cf6121e63d9f62d9a9cff681b5e24a91bc47074c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_035.txt",
+    "bytes": 1344,
+    "sha256": "0f3b91b31ed066bcf3bf14572769f222e94dd22db4645de59a54b3319edd7d49"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_036.txt",
+    "bytes": 1398,
+    "sha256": "688ff8ce8dfa79285d1fdbde4d7e87aecd6eab2e7cb18026edbb3393a8cb2ab3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_037.txt",
+    "bytes": 1027,
+    "sha256": "d855c932562f8b0a08d1414af7183b735f1d5f5abd8385a6f1463da2a1d5de02"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_038.txt",
+    "bytes": 1798,
+    "sha256": "3b7222c48b30d1e2eb943cd5ccf146175175cb1c99062e1e965c96b0b2994db8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_039.txt",
+    "bytes": 1266,
+    "sha256": "df2ee1d8e0ff2ac563037c41d9297695f5019fc6918b689d731d2f523a8bbe5e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_040.txt",
+    "bytes": 1923,
+    "sha256": "5e5e41d5ca69c180bbcc0fef9160732d09f0f126430e49060dd2c26abadb9d54"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_041.txt",
+    "bytes": 1132,
+    "sha256": "53b47d814457bd3f3ae0b27471aa8a3eb5f7a73316c714f166dd0bf83f44742c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_042.txt",
+    "bytes": 1226,
+    "sha256": "856341cc437aa6c04e399a4dbe5c305918b336d169d05e1c7a713e9fe6cb0950"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_043.txt",
+    "bytes": 868,
+    "sha256": "4c0350873bd28352c8cff136a5fe9ff19a32b30782793810662dd0fb626572d6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_044.txt",
+    "bytes": 1402,
+    "sha256": "b3435e8ecfda6525aacf5533fe3a395dddbb4e629f7ecd56e71ad0570b78d7f0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_045.txt",
+    "bytes": 1353,
+    "sha256": "458538416551c31a813bdec1bcf68676eb11e0511c0e74924587c430a0e1f187"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_046.txt",
+    "bytes": 730,
+    "sha256": "274902247654e5acdd32caeb02ca3aecea18bc56c1bcf6419dbe4d3d33502f51"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_047.txt",
+    "bytes": 1691,
+    "sha256": "f47037afbbd2d781c1377e17f1f61405b8ea37bd5644ba5f07911ee6381e9d28"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_048.txt",
+    "bytes": 1543,
+    "sha256": "9c9b53020f6c6adab21c2a29c07fc6f5eb78e92dece6c4cc2782d97c64fc09c9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_049.txt",
+    "bytes": 1160,
+    "sha256": "4526d7e814fef7369e884119a0471bfa9244f6fe2dc270e524b6541451a5fa33"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_050.txt",
+    "bytes": 2008,
+    "sha256": "6171e355cd91663f5664f1528cd34e11420b41d70c996d647a15dac8706f9160"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_051.txt",
+    "bytes": 1496,
+    "sha256": "34faa4fc2033868f87c1543f901e53558af78cf299827ea0588dee799c99f024"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_052.txt",
+    "bytes": 422,
+    "sha256": "d8bbb00a4bed93a1dd2362b2d16919308f474e777b0fb5efc43b8042637aabfa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_053.txt",
+    "bytes": 1580,
+    "sha256": "4d2721030d03589de93c5202a289736f02235dfe5f01c9f2a285b01d21cc413c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_054.txt",
+    "bytes": 1024,
+    "sha256": "812f6b206579ac04f4521a49281615c9d472d0077a0a1fcb2d57ea21c48bf583"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_055.txt",
+    "bytes": 1104,
+    "sha256": "0dfc6fac59a08aaf1602fb4940c70048cfd275fee1d1721818939c98ff2c70ce"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_056.txt",
+    "bytes": 321,
+    "sha256": "84fcb1d71eaf11a1fe254c63078cc9fd18dd45e394a3813e35dacfe27b8dc45a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_057.txt",
+    "bytes": 1036,
+    "sha256": "e040eafcd600e69dca234d511828b511cef15ff48f964064496805d2948f8a72"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_058.txt",
+    "bytes": 524,
+    "sha256": "51a1e9f7894eeac3fcf495b0f3394bb99ea0670e48cb80cbb22856328e515fd8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_059.txt",
+    "bytes": 1187,
+    "sha256": "dec68cdb1fe99b1c114cbbd657a16826eb33b776c0ea1415243971103b61801d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_060.txt",
+    "bytes": 525,
+    "sha256": "c2d1e74aee28a51040f916be3b92ac22576c54fbbfea6944cf2777cab76345a7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_061.txt",
+    "bytes": 1554,
+    "sha256": "0980a338ff33462e201b4724562779eb9e65b71759462e4ac03421e826ae51e7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_062.txt",
+    "bytes": 1254,
+    "sha256": "680c727db4db04792808777827ca298a74fcf2f8a5ba217b474d3b634536454f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_063.txt",
+    "bytes": 341,
+    "sha256": "ea6a0aa11d05eb2cc4d47b3019a71e87f8ad4914bfc1570cd1bbe58803f13575"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_064.txt",
+    "bytes": 927,
+    "sha256": "48ea7cb779dde64b4f00c132c6c2b148fc12955cada941a0e7c9710dae403417"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_065.txt",
+    "bytes": 1413,
+    "sha256": "3609a1b02ade802a5edbce8d85282d9f6adbd0cdec93903b62f5aa43240fa15e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_066.txt",
+    "bytes": 1480,
+    "sha256": "bb0346da83d7a274cee3c6801ea69883d9d67498846a10b3856459547e73ff37"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_067.txt",
+    "bytes": 1786,
+    "sha256": "cc1f4dca7e6329af240161193d7aae5e306e23dc7cc3d9acfd5ac68ecc9818e3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_068.txt",
+    "bytes": 1252,
+    "sha256": "39e81a8aacc99a8fa45f7369756e3d630763ad7171aef3986231817a1fb82522"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_069.txt",
+    "bytes": 1448,
+    "sha256": "c04abfbb25362827ceeba6827b7c503b1d71d1e33128c23d02702179d21b558e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_070.txt",
+    "bytes": 704,
+    "sha256": "c1b66ff69999bf585857965b08a580f35062ad4d933ad90fdc4eaed1caf452aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_071.txt",
+    "bytes": 1476,
+    "sha256": "6e139fa33608ae1839a678b9320299bed90cd6150877ac348e7593b33b28b9ae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_072.txt",
+    "bytes": 2277,
+    "sha256": "7d810775411e633205517e6c51874fba34146f5a2e9ba5650d6e97d05f1bd3a8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_073.txt",
+    "bytes": 1049,
+    "sha256": "7582c03f68e1714aef9e7b3b6c66ba226e25f843eae3e1d9666f754eabed782f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_074.txt",
+    "bytes": 1282,
+    "sha256": "c33b9ca748f631f4c484fc301867ef96d95f39e54887e074f50a24c6a31fe213"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_075.txt",
+    "bytes": 1548,
+    "sha256": "f195b70d1b60fd5ca49d5d88204cf193e288acbad23c3050d5475ddc9edf37a8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_076.txt",
+    "bytes": 804,
+    "sha256": "24ee8ed1308ea99eca410e47a21af23c647c7eed22921d65ae01f277fef7717e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_077.txt",
+    "bytes": 1308,
+    "sha256": "b104b84981078927169998d68b39484943482cf875614bdd760fa709541a2203"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_078.txt",
+    "bytes": 1549,
+    "sha256": "a00edc6f59d3e38585223d74828f99f890507ae6cf41b4f4f54d8477f1fd1ccf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_079.txt",
+    "bytes": 1764,
+    "sha256": "58693ad9af948039119c6720c31113a978e79170fd48ca2dde2c569db50b683d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_080.txt",
+    "bytes": 1562,
+    "sha256": "5f2da5bcee7b2a75d3dde325435ff51b08bddb0380e6083c6cf2e4de89a59faf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_081.txt",
+    "bytes": 1226,
+    "sha256": "00b7d88a7948e78f1445dd8688303e45f577074c265263155648e3ab73cb3a79"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_082.txt",
+    "bytes": 435,
+    "sha256": "070802a775ea2ec942c523dd24ec86d347c1c355b5ec29021baa62ef277018ff"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_083.txt",
+    "bytes": 1319,
+    "sha256": "41d7bc146799b6dd0603424f6ecd20c908ffd3de99e8854b69c6c0d6bd7e41d3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_084.txt",
+    "bytes": 1997,
+    "sha256": "a74faded1817eb8167ebe8d5ca20408b561d6e8bf82e66bd943017d2c902c180"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_085.txt",
+    "bytes": 2215,
+    "sha256": "9d78ea2849c734ed3599df90cb32fb0b02d290df2b0623829cdb6d33119e2d83"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_086.txt",
+    "bytes": 1205,
+    "sha256": "cdb5c63a90a84185a706caadb8a3feecb243f26562ca1d557a82ca3b0de8a44a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_087.txt",
+    "bytes": 983,
+    "sha256": "c492ab432408d5e8c105360d9d2101a7ac69efd6dde5d2e5677fd19baba0041d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_088.txt",
+    "bytes": 1895,
+    "sha256": "ce83a6ecfdc2a3efe7230bc336a8b67b7f6a0bd20963f946b308d38a134fc43f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_089.txt",
+    "bytes": 1293,
+    "sha256": "1bae1b1244eebe69ed6f2e7b0ad3dd43a2beb14362e0e65ce3163f4e38207d18"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_090.txt",
+    "bytes": 476,
+    "sha256": "0102f8cea94e1928869728269644f9af97926c59835fbc70e1d5c20f63f7c50f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_091.txt",
+    "bytes": 1271,
+    "sha256": "2fec115a4915c8cd45b9979e1575796e7ec7277324fb59f0064b944aa3a145d3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_092.txt",
+    "bytes": 794,
+    "sha256": "0b4a445cf0a74375695b50bece0cf23c8081d2d42cabdc23bc71455ad23aa048"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_093.txt",
+    "bytes": 1096,
+    "sha256": "f9a9a223c777ea9488ef8ff05f8aaed109d5c45579b69032f3bea7c834bbd7af"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_094.txt",
+    "bytes": 570,
+    "sha256": "9075266a35fce564e17f044f5bfe05f53b70deb51cbb87123a26619760240348"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_095.txt",
+    "bytes": 1115,
+    "sha256": "30783a8ec1e6f213d134eab14b904391e0b7740f4b302e59bd7753d2edb79e05"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_096.txt",
+    "bytes": 1285,
+    "sha256": "89917dfa854ad3f00ddbe04ceff254ee4ac1c7abd556b6330ca20f160dfecb87"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_097.txt",
+    "bytes": 443,
+    "sha256": "11cf8fe6db3f367d0f11c3f9d809f54906907b33d791b818b360e9a412edeffd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_098.txt",
+    "bytes": 1234,
+    "sha256": "730a5baad9c3dcd71745faa1c4d73a6582a5397b6392e15f65a4a16b27ab4a44"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_099.txt",
+    "bytes": 1203,
+    "sha256": "5165775bf016d9a9ad4c8692ec73cd662f91bd1746ed4f400038306c775325aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_100.txt",
+    "bytes": 940,
+    "sha256": "5a8aa67010321c80e9274e88b2e99cf69e6044ca62f6c7495b05bb60e5a8d329"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_101.txt",
+    "bytes": 1055,
+    "sha256": "8aaee58d552ebc4826bf99779f8aa381c0e379c9dd4023aa0933f0adbb09716a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_102.txt",
+    "bytes": 1112,
+    "sha256": "2f2a3aa3d6acab3e863b226ab8c31b63437fa3f5f8e65d6dae3c11a602437d6d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_103.txt",
+    "bytes": 1590,
+    "sha256": "20c6155604c9eceb6d9c24066cd375d97cf35bfa9fbecae40d98c2cadeaf09c1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_104.txt",
+    "bytes": 1710,
+    "sha256": "22945808f1d376b92492106537e477d75b9bd92b19d2fd983a268ed4453506c4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_105.txt",
+    "bytes": 564,
+    "sha256": "13c4c6172673b03dfa36d552e95861b990102ab62e1094665f96f5760e190a10"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_106.txt",
+    "bytes": 17,
+    "sha256": "ffe698d0da3f603a4bf96c2cd2f82188034a4ecc36df415b92da196264bbe12a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_107.txt",
+    "bytes": 152,
+    "sha256": "2ee2d7876427b1759ca8de4729279df41e854206e4538de39ccec29557de5421"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_108.txt",
+    "bytes": 1342,
+    "sha256": "b1770f4e7f4d21adfcb70ff38f012abafc7469c8f8dc94c227a32ab32ae2fecb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_109.txt",
+    "bytes": 1354,
+    "sha256": "341606de98021de789b3e457c5aea5935d624fb5623a22575981bf76486f5d5d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_110.txt",
+    "bytes": 1634,
+    "sha256": "cff40ffadaf961deaccf0171a82712029e1900e3917437daa2b597debd32dbeb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_111.txt",
+    "bytes": 858,
+    "sha256": "055a25841af115dee6b91eefdcca11f17fcd1a46cba4a319444a56891bf4c1df"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_112.txt",
+    "bytes": 1201,
+    "sha256": "88dd66ba575604f0703a6a30337fc05402e27f84adcf8a00a6997c275f77aeaf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_113.txt",
+    "bytes": 451,
+    "sha256": "8d30aec338a0d25b9c70f078582152de9bf8ea3b98b4b9c4975398d8d1283b13"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_114.txt",
+    "bytes": 1133,
+    "sha256": "45c094428b2fe16885c3135dd515cf64a82bbc8bb1bafbd0354a974e42ce1573"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_115.txt",
+    "bytes": 228,
+    "sha256": "a7f38a98e481b8de3c08abbe6b4217a1f837861c87a298e9323345b1cb6a046e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_116.txt",
+    "bytes": 1715,
+    "sha256": "38f34638ffb4b2bf076ebecfbaf719bc822d29b1a7f858d0532cd9ab8e1f0d90"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_117.txt",
+    "bytes": 730,
+    "sha256": "dc5a0ee132b37b03c2af468dedb7bb422a1c08453350e1048f514c1f425002db"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_118.txt",
+    "bytes": 1566,
+    "sha256": "a08ef9fff108352ebe8539b49caf96525b4d3a8e9775975836ec14262bb31bf4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_119.txt",
+    "bytes": 2023,
+    "sha256": "3742e8940baa68efec1eaa9947b3a8b250ec72b40a4ab1e279c0169bfd3d3668"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_120.txt",
+    "bytes": 1370,
+    "sha256": "f3356a4429695cf8b0c63371a41f3fb5b51ec42ece1496cc077cce92eadb60b2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_121.txt",
+    "bytes": 414,
+    "sha256": "0f3a13cb7d93f35fcee14dbbc2f4df379876f7a42312bb0f54ea6199e1c805fc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_122.txt",
+    "bytes": 1509,
+    "sha256": "276aecd9487c2dd8e1533f39ad136dbf18d174fe9a7d4ec9d9c16a9b8085952f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_123.txt",
+    "bytes": 1769,
+    "sha256": "bdbc8628666a12136168696fad8b53e74c9ccfd44b554372f0ea32f660462ada"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_124.txt",
+    "bytes": 1791,
+    "sha256": "1c0947509a596fc19848aff31d4a0c305341753d99248b5c5bb26000f8a3c172"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_125.txt",
+    "bytes": 481,
+    "sha256": "53a31c63ca05de11405c1e97ce6836eda67561e7ef092fde5d2efcf6abb0ffe1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_126.txt",
+    "bytes": 1829,
+    "sha256": "d63f46245647df0cb27cf3f855707874a5df63221e908306447b774d1e214ce1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_127.txt",
+    "bytes": 997,
+    "sha256": "d496c3c4d7b3b42a99c1f0db294cd86e82384eee147efbe2109bf3d2a7541072"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_128.txt",
+    "bytes": 231,
+    "sha256": "d1034a98c5d64a51ceefa7c3520bb43c130526f3a5e2c41fe978e8ab7239caf2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_129.txt",
+    "bytes": 1538,
+    "sha256": "26490c7d072bc447d7b0499e7ea5204f81cc8976ad2797d6e8bd593b6481bf80"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_130.txt",
+    "bytes": 1146,
+    "sha256": "b5730968bc93b7b7a26bbf58057517cf19e0fdb60bb3ca3592c19365b1c27d84"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_131.txt",
+    "bytes": 1666,
+    "sha256": "d12dba92c742a6d93126aec4ffbaaf7406a98b259624213bf78a7661d766677a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_132.txt",
+    "bytes": 2678,
+    "sha256": "15bfb33a21e88a1f51dda0f6eb2261d82797979581f00a5aa1c9e049985f27ed"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_133.txt",
+    "bytes": 632,
+    "sha256": "d5d3b53508ea48e6e3555d282bc9d308fe8f3caa4a88852c3349d4e81a089017"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_134.txt",
+    "bytes": 1745,
+    "sha256": "6ca4f2c260d55da5883a177ce22e7d990db556c5cd42ff904ce719fccb1c889b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_135.txt",
+    "bytes": 1477,
+    "sha256": "e197d7d30f85c12848f389423f347e8d0bf9b8c4b54c47ffc2b2fb69dfd8de29"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_136.txt",
+    "bytes": 442,
+    "sha256": "9c5d85cf2b7aa296e54a5d5ba5806d1139f7645a73a0e4de8d41afd714ac7e0c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_137.txt",
+    "bytes": 1393,
+    "sha256": "1e4ec29b336f51adfe28135eceb0c0643c8752a8662a41d291990e760b38afe8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_138.txt",
+    "bytes": 681,
+    "sha256": "db02ec45c3d6b2e52b516d242210afec554cd8780811cf763b0d71d1d491574c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_139.txt",
+    "bytes": 1759,
+    "sha256": "68f5aff8f9f459ebace81f174e8cb475b51983c22b07aa01254ef0ff2aa3fae7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_140.txt",
+    "bytes": 1096,
+    "sha256": "2900df94cb97f5134f23962af82d662451cd9afa9c71979d151fe06c0a6d53fe"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_141.txt",
+    "bytes": 395,
+    "sha256": "14217f9c698c5521a889c40085f638a3b9fc2c4400d764382d6165c594ca8412"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_142.txt",
+    "bytes": 1790,
+    "sha256": "481c191b47974d4a2d23736e4f7f0569e8c30da3cdd9c91999367a8f5bc25769"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_143.txt",
+    "bytes": 2373,
+    "sha256": "1d96285898ee932166665dabc1731db5c45dbd77fe32780762d5c9a8bb5bd5d5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_144.txt",
+    "bytes": 1552,
+    "sha256": "342d40336f183e81b34a96b63d9a444aa81f4c5134de44b7fbebb9a204c16766"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_145.txt",
+    "bytes": 1638,
+    "sha256": "bb7dea1411a7e2ecbe63baf72c7e0d5877103616934f68d4798cee1aa35fbaf9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_146.txt",
+    "bytes": 2302,
+    "sha256": "d73e8740a4c89131b71809df9c8fcb9358fbae26776f52438924c9d2e7a06269"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_147.txt",
+    "bytes": 504,
+    "sha256": "70829009660ca482210f4dd9884fc5567aecd9e34f7498550776eabbe2819361"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_148.txt",
+    "bytes": 1730,
+    "sha256": "2ef163afdecdc1a3066b470f9aabf14a77bc1c536bc8fb61c7dd61016fab5d6e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_149.txt",
+    "bytes": 697,
+    "sha256": "32444d1cc7a70d352736cf4ccb8e0d8a677f7f2c788815a965dfc0c5f691387e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_150.txt",
+    "bytes": 1712,
+    "sha256": "58598dbacbada89ca83f5ef539a69abef007266528eb402b7a959a2d2f01aa3d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_151.txt",
+    "bytes": 1791,
+    "sha256": "263c65efa469a76ac1bb57d68eebcf973583dfa999520bd35a1a376a658818d2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_152.txt",
+    "bytes": 237,
+    "sha256": "5405ed1b92dcb8938554b25bbf4ae5784a9628445faf074189148156dbea1483"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_153.txt",
+    "bytes": 1593,
+    "sha256": "646d2e4b14cc4a325285d45e49ce9e89dfa5a59aa55e6aa9295480d1313b5478"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_154.txt",
+    "bytes": 1646,
+    "sha256": "33af3ad75f45a61a1f275e806617bae46a49a41c5fb4d3c1b12d14684f753705"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_155.txt",
+    "bytes": 454,
+    "sha256": "050191e64e29b770295b088df6ca8a2978439023973d942cd0d7ce6b79ee4c7d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_156.txt",
+    "bytes": 17,
+    "sha256": "a80e9aebaa15dee1e84f1f0c8dc6bb31716abea0c3c5c171b07305b6d99a16b3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_157.txt",
+    "bytes": 120,
+    "sha256": "47f26d5940830e42ae0d530c72ccd52bd1652f76489a1003469ad2a2c85cbd99"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_158.txt",
+    "bytes": 1627,
+    "sha256": "cdde1603e3bd728351c7a4ab3605dded3e644622847b8a06a37262579bade728"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_159.txt",
+    "bytes": 561,
+    "sha256": "fb572569a857c5c2ab90561f2c7f1a219702918646e2c7feb2004067c0510e93"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_160.txt",
+    "bytes": 1658,
+    "sha256": "965dc30c5832768887597c13c5c547b5daf16bd910c39bdf2a17050f2b0c3b0a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_161.txt",
+    "bytes": 2246,
+    "sha256": "d7b7bea8db6fee4609f69468c7df38f87fcef80fb365278433bbd2b3f3a42ac3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_162.txt",
+    "bytes": 1090,
+    "sha256": "02e90862792ea130fb43556e2be8a535d2e95e51003f84adca2b5369d107fbca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_163.txt",
+    "bytes": 1568,
+    "sha256": "8bacdf7875599dff86ce07159f74cd16d1f8f5da1ed635d8525ccc81052e5365"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_164.txt",
+    "bytes": 2187,
+    "sha256": "ceda8d6df258d230259799e4f63febc84497f1ae186005a817b5ad6e13b18377"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_165.txt",
+    "bytes": 530,
+    "sha256": "2a0118dfd6eb22223a8e285041c9b41e352d19126ad08c2103723c5abc1fa265"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_166.txt",
+    "bytes": 1691,
+    "sha256": "e48b532c2502791d112e1ac8c46321edee057898729815ff5106103bafd604e3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_167.txt",
+    "bytes": 487,
+    "sha256": "83ccc3d3fc0d1ea5685d10d2d27fd564c9c4e2ee98cf88d1b37f5255f0f8210e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_168.txt",
+    "bytes": 1478,
+    "sha256": "868ff257efe340f335d3179b825487ced17db5496e1c5127c0f956024e7e37c1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_169.txt",
+    "bytes": 628,
+    "sha256": "caa93b295de900f2f21ca43cd0f77601b50d71837cac9d49806b7f20254d26ab"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_170.txt",
+    "bytes": 1602,
+    "sha256": "a107cb2e46b8df94a4f8c3804ff3430fac75d5e0330582df8df4dbac7a2efa6b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_171.txt",
+    "bytes": 1846,
+    "sha256": "85153479f35181c5f4859110eacbe3d013ca1bdf881017eb1a14f08c8af9a7b7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_172.txt",
+    "bytes": 485,
+    "sha256": "c7d8b229550a40bbf6201ef1b29d1dbb8ad99516a3e07b681ccdf7be909deee0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_173.txt",
+    "bytes": 1490,
+    "sha256": "efeb5ca9d0785b1c91ee8254cad08b9f59b3fccbb6ad438028c1147a0301f071"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_174.txt",
+    "bytes": 1239,
+    "sha256": "ab3d94e5ba98c81d19db0171549cc0ccd36d861eb1bf6d6b4886325ef02e539b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_175.txt",
+    "bytes": 476,
+    "sha256": "c66be892f1e91d4a306c2f462d209503de519282802724aa1fdc1e4609431c4b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_176.txt",
+    "bytes": 843,
+    "sha256": "185513206eb2c1c20d28d533dcb928bf2238d70acd8098e425a388ee1506860d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_177.txt",
+    "bytes": 498,
+    "sha256": "8832b0418e99906cad61a349d3e9493933d17187a84f7c2482f75ac259b3ac04"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_178.txt",
+    "bytes": 444,
+    "sha256": "adb72352e5977bdb250344f1941cd3f0e62800b5c62103b89aa81ad51a86f5a1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_179.txt",
+    "bytes": 1521,
+    "sha256": "cf742a5197ece35a261ba9cb21c43039565224642dcdf9f4f598ad5574b74857"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_180.txt",
+    "bytes": 683,
+    "sha256": "7f58bbf42b679868c7f76f08ac277088fdf3dda054ec2dbfa8eeb6124cd97dfd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_181.txt",
+    "bytes": 1591,
+    "sha256": "a45fcc9a12f6e67a0fef84f9652e6d28fee7753884c32ae1c70cd65f7f6094a9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_182.txt",
+    "bytes": 1512,
+    "sha256": "855387e21b586109cee04ce5e1a0f98662431d32c264897d6af051848e3356bf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_183.txt",
+    "bytes": 398,
+    "sha256": "428b3fe3c87ce57d0ed6610fa50c45bd4d36e8eba740185816973b246695495a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_184.txt",
+    "bytes": 1523,
+    "sha256": "3afe7450a26e6271d6d621675c05e4fd3b2137c8c0f9ffea55dd24d4184dc9de"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_185.txt",
+    "bytes": 2189,
+    "sha256": "3012a6f1e13526025da123ad12fe48590f5045ec812f0b2c0d297ba73a6582b0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_186.txt",
+    "bytes": 1285,
+    "sha256": "709f0763e9c0ad8623722c4e0d6d8db57e43982cf442198111c46b447a027974"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_187.txt",
+    "bytes": 367,
+    "sha256": "e86700b0dcaaabc22acecd1ef21c7ff81b646ce15ee537406bde15a2d3693008"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_188.txt",
+    "bytes": 1608,
+    "sha256": "bc65ffe6ccd35c49d60cc711b089e00875f1761d341ce7d4a5566fd22d4f7d20"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_189.txt",
+    "bytes": 2033,
+    "sha256": "9f179dc7bd9640b9b4b5b8022729861423f0d872b0884f242323c990916e64cd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_190.txt",
+    "bytes": 640,
+    "sha256": "8d1a2eae3393334fc2d5078ff31ce2485a9b4134b98a381ceaed2f7b13b2f058"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_191.txt",
+    "bytes": 1605,
+    "sha256": "0314e1ba591a5fe74e8f4f40bc6ef0cc9237272fce5155e08cff2c7b6f7aeebf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_192.txt",
+    "bytes": 1414,
+    "sha256": "07e560d528010e99940064ea8568af475d15a715285733ad1c25dbacd97b8e72"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_193.txt",
+    "bytes": 1552,
+    "sha256": "2b8d803c1856ba1b48bdfec6c4114698ac5e67b18fed661eb924f3ce1e9be663"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_194.txt",
+    "bytes": 1009,
+    "sha256": "e4c9da55c21ba15fe6f670856375c3ee40fcd9bb9da034f7e9cb8e6d9c4d3a95"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_195.txt",
+    "bytes": 1524,
+    "sha256": "04fd07a8d055cf061b90e5b7d8ecc34f4fe5cb048b830ac21647ab616e825bd0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_196.txt",
+    "bytes": 928,
+    "sha256": "e88f5454356acb0175f1e6eb1a7566e93c0b658c328425c1ed3712282a0cd9e8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_197.txt",
+    "bytes": 1714,
+    "sha256": "5bf8e191fb87ba58c791b5af58b3b924af5f1735423389e90ca14a4b276979ac"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_198.txt",
+    "bytes": 1607,
+    "sha256": "30f543c8670ac33fc717a763f5f2f352196e9b99ea32f30d4aa433a48130b0ca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_199.txt",
+    "bytes": 201,
+    "sha256": "0bc52ac00d35a339b2ac0ccd2bb77dba08d2f76ba0861272c9e48ed76512febe"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_200.txt",
+    "bytes": 1744,
+    "sha256": "c2abc2baddf2b537ee9a7ae57a5bf9ea2b75458f2f45a4bcd34cb55842741fc9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_201.txt",
+    "bytes": 1861,
+    "sha256": "c15172778571e86d732cbf409433f8c021eb9f803ff70a05fac86fd16c16eb0d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_202.txt",
+    "bytes": 454,
+    "sha256": "cd3ed59745f39a3215e28a510b797e9cbe83910af77a5a97a9bc7e18774956bc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_203.txt",
+    "bytes": 1779,
+    "sha256": "99b89d1aa76646737635669edc01b8451eccbbaf3b7053412c69231ab168cce2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_204.txt",
+    "bytes": 1694,
+    "sha256": "d37278e3010202cb313dc0a2f7872d2286b23a97c9dd90c8a99df69e818e6e58"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_205.txt",
+    "bytes": 398,
+    "sha256": "d737304da79aa7358d56104a1f9bc35c40ad721ba9c00f13b3e9de4c21ef78d5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_206.txt",
+    "bytes": 1590,
+    "sha256": "cfd1c7a10e510fed38f72755341f5d1ea52b796a92dc312e7664ba6fab6e992b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_207.txt",
+    "bytes": 1961,
+    "sha256": "8574ad497abc609a079262e148b67c3af730a0269fa62ed8106a9694a5fc0f58"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_208.txt",
+    "bytes": 433,
+    "sha256": "b1728fda44b53dc3fcdc41d4076e6765ed608713d34c92ad1abf4d611f5e3468"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_209.txt",
+    "bytes": 1752,
+    "sha256": "b504cd36daff2d7513384a75a45f5072deb6e3cd49e6b0d89226673f1e9ccadd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_210.txt",
+    "bytes": 1542,
+    "sha256": "b0d598c1eb0bf93ca43d1cecd5173a82701226a243ecbe0acbba80254c318199"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_211.txt",
+    "bytes": 1834,
+    "sha256": "e4722cbf097d54e757a06b6754b18f2e6fbf6e8f6809cc9e0f18dac312df5086"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_212.txt",
+    "bytes": 985,
+    "sha256": "ad7e1273676621447e61e635fc3f52caf5e6bdfbfb9797be98c8407b29e60261"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_213.txt",
+    "bytes": 1530,
+    "sha256": "900012362b1600bd8de12c5ed4371b43cc95c5e7f32d58f771109ed459aa0e2b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_214.txt",
+    "bytes": 1492,
+    "sha256": "8b5e0cbeb1ed5a13a77f95cc3bad095eed2e7a223e912cbce6ef82c1cd9a8823"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_215.txt",
+    "bytes": 1693,
+    "sha256": "3cb6d1b1365677dc417cc3175ec04b14926c545ba234de02a309cd99e39403bc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_216.txt",
+    "bytes": 1714,
+    "sha256": "09a8e4de5fc0049f83de38909b4d766d0d8ec302af54857adc60e56d29c15322"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_217.txt",
+    "bytes": 191,
+    "sha256": "d3a5b7ccc3a402399a9283876a0a56abf7d1c3a176aa0780454458ba9a85edb8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_218.txt",
+    "bytes": 1650,
+    "sha256": "084b7f0b9db238dccf11c0571377f1c9e4f8de9eba3657feb782f80681dfa283"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_219.txt",
+    "bytes": 476,
+    "sha256": "014e6ed905f0f2d44e7da5ae7a9ef034841f42b7516281c7bd399cc2d8c3c378"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_220.txt",
+    "bytes": 1676,
+    "sha256": "78444724036db16aa51c9c2b05f65427581cadc53b8f80fc3318a58fc3b10087"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_221.txt",
+    "bytes": 1463,
+    "sha256": "aa96f2644b0a294a80a0f667b877b500fb20efac04864a902ca409ceadbbf4aa"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_222.txt",
+    "bytes": 1800,
+    "sha256": "af3375d75670aaf0253b563a7005d8cbfdba8b2d792abc996daf95ca4f2af6e5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_223.txt",
+    "bytes": 951,
+    "sha256": "ffce9c17f8b302d19c66d922df26286327b2fd0cb0fd7ddfb65cfe938c186800"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_224.txt",
+    "bytes": 724,
+    "sha256": "8b50cb7e2b1a2f6f36579f8adda50f6031f1e45807b3391d53f7c1fb8053342a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_225.txt",
+    "bytes": 815,
+    "sha256": "749c9789a8de67d28690c048f261d3e2a1dc0700e29981f78276233749cb02ab"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_226.txt",
+    "bytes": 880,
+    "sha256": "dc03cef8e3d65099f032208bf676abd41dabf14652423e2b67c8243b6b6db9b1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_trung/page_227.txt",
+    "bytes": 1899,
+    "sha256": "7fdcb8efb2acacf973038b0d8b185e959a35b0f74a7d74b037e2f8394f7fb63b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_001.txt",
+    "bytes": 164,
+    "sha256": "c439521beadedd342b81f681798dfcf1b5b6bf47d23d1d155b768a163ad8e4b9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_002.txt",
+    "bytes": 13,
+    "sha256": "c4a8af469049693666f390f82f1e405ffdd4f01332ede4c22bb8cc44f331f4be"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_003.txt",
+    "bytes": 17,
+    "sha256": "c9746a7467c02b4452b32425281a22ea61b591bbfa35ed210e4ebaa9d7af077e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_004.txt",
+    "bytes": 14,
+    "sha256": "12fd64226c66272f8ac6929c542607a1ed093b894cb200cb987013308de16bfb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_005.txt",
+    "bytes": 405,
+    "sha256": "11e47205caf948da7fd5d8c38493a749306c2e8f1bf1137c2d54e52834ba8321"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_006.txt",
+    "bytes": 19,
+    "sha256": "24c61972e8b3c646a6d18006f65672e11477c7af2e4323c8606deacdd7c05e07"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_007.txt",
+    "bytes": 1261,
+    "sha256": "deab9f730be1ae8ab14ea06b6c2be3e23e14b8797c57c50bb1ba591fc697dd89"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_008.txt",
+    "bytes": 2425,
+    "sha256": "76a696297c8c430a5c38c1f7af46a904158e95d84be44fc2891329f4bdb64812"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_009.txt",
+    "bytes": 1024,
+    "sha256": "a37dd72b21358e331ba7f2c9b17af2e51871862eb79729cbb432aff7941943c1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_010.txt",
+    "bytes": 19,
+    "sha256": "83d4802d778e695956201cecc50838cad4cd1764cbae713f0c08d95d5a1573be"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_011.txt",
+    "bytes": 1254,
+    "sha256": "b4ed842c0713e3398b96753438ca2db7cd5cb497e1ac451ed45263bbd3113f51"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_012.txt",
+    "bytes": 17,
+    "sha256": "5b918da4636bc2698b8df0ddd4f4809ecbe8ae48d3432f8e7126657c9e1a45b6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_013.txt",
+    "bytes": 84,
+    "sha256": "8344d61ec5171764cfdafb5d88142885a5eb2711eeb048e44bc77c241536db91"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_014.txt",
+    "bytes": 19,
+    "sha256": "24c61972e8b3c646a6d18006f65672e11477c7af2e4323c8606deacdd7c05e07"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_015.txt",
+    "bytes": 937,
+    "sha256": "d9aad0724a60d55ba361ef32e31b86b6d706fac3040467b73eefa4a591243594"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_016.txt",
+    "bytes": 1624,
+    "sha256": "c07488141d8b6367665d5108a7bb46221b5ba4cef9d7e780296c626b3056c21a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_017.txt",
+    "bytes": 416,
+    "sha256": "3b0e405fb03d24dfda3c6bf1a9e19ee2f6a207d7c1f93687291a227ba5ed4db2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_018.txt",
+    "bytes": 1023,
+    "sha256": "ff53495c3014df7934ac257889226cd288df0082158a43f055a21bfd7b6bf90f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_019.txt",
+    "bytes": 419,
+    "sha256": "e6a0896a59e2f66c4c0555f1617c6df1c3389a503dcc354f2568a1a7da90bb6a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_020.txt",
+    "bytes": 1091,
+    "sha256": "54839681a246f32ebed2124ca1085771bc69b1886c74fde2e890967c07d84947"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_021.txt",
+    "bytes": 1139,
+    "sha256": "76399f6cd4cb41b66dc9f5a5dad625cf0343cd156a557b0f9ff0d4184074cafb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_022.txt",
+    "bytes": 614,
+    "sha256": "02fd7b712ae51df9762557013cfc1fc5f2af16c15c98742855eb46adf9edb6be"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_023.txt",
+    "bytes": 1007,
+    "sha256": "a4bf68a78aef267e4be0324a81a51a0c8a7e7c8f4e8f2fc1feb595d3b8227bbb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_024.txt",
+    "bytes": 518,
+    "sha256": "6d6238bb9407485625de2ac94d3c564db89d41fc71156d47df637fe66ff0630e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_025.txt",
+    "bytes": 1214,
+    "sha256": "fd2826664aa573b837ce75789dbd76bc3e128d84dcb5276f0f12e315a2481551"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_026.txt",
+    "bytes": 238,
+    "sha256": "9d3ff7fe3a1e1ba52fa77a4ea1ebfa00384304b620856113e9b3457cac372492"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_027.txt",
+    "bytes": 1679,
+    "sha256": "06b7d21cce9643e3581a4997a803f08385360cb31692d5fb679a87fa4e921415"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_028.txt",
+    "bytes": 2232,
+    "sha256": "61e34ff679147407406c5769692d883f3ce86ffc06f778158e17159d3aefb2ab"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_029.txt",
+    "bytes": 956,
+    "sha256": "497fee0d7248f6ae482743dcfc4f64e0a98934b746bddb95d9c47c115f84b1bb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_030.txt",
+    "bytes": 1740,
+    "sha256": "3339ef7485a04c42b96f8faa0124fa1672f5100b6e40792751bbc3fe1ee30ca7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_031.txt",
+    "bytes": 1137,
+    "sha256": "78f16beb22b207e63a4d8d18b112e833b38f28ac5f2a38b7e7e207eeb22be945"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_032.txt",
+    "bytes": 1751,
+    "sha256": "c02026f2f40c6471e14dec8ee2aeda72b1b482ed8c9f3931e0ccd271fbfb2c15"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_033.txt",
+    "bytes": 2316,
+    "sha256": "7eea27f2b8e203c0e4e121aff585f4770d2e9a7622669ba978053f08938fd15a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_034.txt",
+    "bytes": 1558,
+    "sha256": "9fca63c2ea99506a6e30e2c0029228e02998cc713ccc891c1322a36160106549"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_035.txt",
+    "bytes": 412,
+    "sha256": "3c50ab8085374af86e38dba1ae6a2b19cf548d698cb47342c82d0fccbadd409d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_036.txt",
+    "bytes": 1329,
+    "sha256": "a752f4be7b48c9c8dbe9df83e2b179d61e0153e5809bfa2420681c230081cfdb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_037.txt",
+    "bytes": 420,
+    "sha256": "b8b86986dc62d8cfaaa539fd96c0c80bc6759b15e4a356a8e3ee63ea493d76af"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_038.txt",
+    "bytes": 1452,
+    "sha256": "c6e7f79467482809579e796e009cf127f85b03ddb311bd4c7c5df5515ce66c75"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_039.txt",
+    "bytes": 528,
+    "sha256": "6b804992d2722447a7da4b4061adeeb10a821a9576ff549d8c3fb9ce1d2ea44e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_040.txt",
+    "bytes": 1738,
+    "sha256": "4cb3a979a0eb0bc6543fb54f263050d9cf80e995711af655d2884ea74752dcf8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_041.txt",
+    "bytes": 555,
+    "sha256": "a7ae1c43bbb7296434d0f29cd5f5c8577d531934196434f9cd9983c0a7a7f236"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_042.txt",
+    "bytes": 1632,
+    "sha256": "1a4ab97974b5389247163684d02e2f55455a61e99c64ac9ffbf226350278f684"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_043.txt",
+    "bytes": 2029,
+    "sha256": "c7fd48230c71187d4ff761b501e9804988c3c0067da4bd7aa0610faac8a67b75"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_044.txt",
+    "bytes": 588,
+    "sha256": "36a48274aa88ca1ec4e52e0bef9f46614d2351335143d5d8cc6d89ad8143da38"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_045.txt",
+    "bytes": 1628,
+    "sha256": "39b8a1a086cd031f24f9e21d256347f9491cb10d43c55f68afb3c68e0f5487bb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_046.txt",
+    "bytes": 1017,
+    "sha256": "55a8e277563ed7738c057df7755c4881a2336c28bf580ddd933d1d506352f2dc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_047.txt",
+    "bytes": 1456,
+    "sha256": "57a96a1f4c1ccc8d3a40a47bcaa332166ce25eec77c9fd5a88f837fe9e96b5a9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_048.txt",
+    "bytes": 1667,
+    "sha256": "a8bbf06fa0f05ca26801a57d734eb22a703a39cb5bccc535555a7e305851c12b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_049.txt",
+    "bytes": 926,
+    "sha256": "788a26334fda82aba31a5258bc86b47d9eddc512ecb66d30f8afb2de8f5cfdfd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_050.txt",
+    "bytes": 1565,
+    "sha256": "c34ac93418447e55f64d1f40950b17c0e242b1516f95004a2e6821fded6e9282"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_051.txt",
+    "bytes": 929,
+    "sha256": "5495bba030bfb70e2cf53b2a5201f4f1200a49b973ea5ae94046c0b1a10f9e1c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_052.txt",
+    "bytes": 1594,
+    "sha256": "6ca1f0a2e23bf1879924ec47413de53a43d42b0e8b28fc39ae951680c77643a2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_053.txt",
+    "bytes": 2077,
+    "sha256": "446fcdccaab93871e6b9e1409425ff0712f8b02ca3baadf8665ca8d4dc9a6939"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_054.txt",
+    "bytes": 681,
+    "sha256": "19220ab8b76bab00544fa7e89154cd05c95dd3bc5ef25a38f71977a9983133bd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_055.txt",
+    "bytes": 1559,
+    "sha256": "27364f7c89a4614fd596a1a64b6aa4e7218e7052677af52004b0d061dcfe8f20"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_056.txt",
+    "bytes": 1369,
+    "sha256": "e6495fa56c9c52f1e5bf3d0ceab227b4c46256566cdc33a738a0199c7b36b302"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_057.txt",
+    "bytes": 218,
+    "sha256": "98ebe1dece7d3453105b1386c74d90cb250ef85bef458ff1986cc4ff8c1b4d82"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_058.txt",
+    "bytes": 1709,
+    "sha256": "7c4231b692a59dbb60d9b58336d43be1f18a28a660c206b64152486acb9435da"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_059.txt",
+    "bytes": 2370,
+    "sha256": "8005b3187d04f1c637343586c717ab4af367d0191f44bbb02cf5589ace708844"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_060.txt",
+    "bytes": 1690,
+    "sha256": "ab49d62aa025d32dd28e0f899d55361dbd0aa12585a57c536a0393d9412ba2f3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_061.txt",
+    "bytes": 433,
+    "sha256": "e1d0751be1e7105a590f56d5c2ec1830271c70818903325f2a9a41c875488cca"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_062.txt",
+    "bytes": 194,
+    "sha256": "18c93acc82fc4762796c2397d1b89d2931ee0105ac447f17f9af5730729620a3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_063.txt",
+    "bytes": 84,
+    "sha256": "7d0a84ef1e1a369e3c5d83a5deabe69670b065ef7f82158d4cf46b1585e7acf5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_064.txt",
+    "bytes": 18,
+    "sha256": "a50f9a2ef282a38aeac253e31385cc5e63c2498bfcc389373dece30f11c005f9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_065.txt",
+    "bytes": 908,
+    "sha256": "4134beec047cf47801bf8b6a285d7993b69db5ca2826188b862c92bada1e596d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_066.txt",
+    "bytes": 944,
+    "sha256": "38a6e73c39439ab36c83878bb0beb29249805bba3c782a48981399296e9f8323"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_067.txt",
+    "bytes": 1196,
+    "sha256": "3c1e5b1f2ad3f540ec79a44c05ae51ed34ccbdc90701358094e78cc74afb18e2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_068.txt",
+    "bytes": 468,
+    "sha256": "fe53436027146786d8a1b00312949fc2c74f214d95ab8fb760c760a05ddedc56"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_069.txt",
+    "bytes": 704,
+    "sha256": "8aada6cf13a3bf4cb3812bd1fe04da5bce2576e900ee89fb6c8b8a7ed5cf34cc"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_070.txt",
+    "bytes": 1713,
+    "sha256": "0d1bfb624b81015b4b875a016ec99ca3f76e4af4cd5a492e44787cabc6a97ef9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_071.txt",
+    "bytes": 2224,
+    "sha256": "b043761555cc775c45868ffd6b07ac98b97f0ae70fa7b7ed6c7a5a49eb5b6671"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_072.txt",
+    "bytes": 485,
+    "sha256": "f4f3fe7e06237d96db966d6393351daa3d081089b23bb09fcbec42d863d147ab"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_073.txt",
+    "bytes": 999,
+    "sha256": "a5135e78291d9d9b012dcafa766db623272770599162a8f33ee210b885e3aa5e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_074.txt",
+    "bytes": 1074,
+    "sha256": "b576fe12233bafeacb00b799e7234c228c791f63829a8d5133f304863e0764b6"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_075.txt",
+    "bytes": 419,
+    "sha256": "07997294a48a3f5982d584b6a4bbdcf789b85ad34d1669b156a1148747ebf561"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_076.txt",
+    "bytes": 1809,
+    "sha256": "4a2d5bdf443ec304f1492c4fd48d7fa1d514ca01ce2c9d1ef07e35b379e7fb8e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_077.txt",
+    "bytes": 1247,
+    "sha256": "1fa9747bf8c8a4c8eef7a4da319a4b8861d65102845a7c7371431280b4802579"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_078.txt",
+    "bytes": 992,
+    "sha256": "72cc3d2f750ab2810a6e061fb6528ed97195d1bdc971fd6741ae16cff4e9d77e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_079.txt",
+    "bytes": 1715,
+    "sha256": "4ae72a5ec5b14d8d1bc98803a0d761e40ce2ee05cc522a07e1821ac3631a9f9b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_080.txt",
+    "bytes": 1572,
+    "sha256": "52b3dc029298910504df1f93707457a0ffb6879761ce9e3dba10800ccbeede23"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_081.txt",
+    "bytes": 742,
+    "sha256": "aad522bd86244c770ef4ff6ffad43a9476c35522181e42b182f4d139940a2797"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_082.txt",
+    "bytes": 846,
+    "sha256": "f0350ade894fba60ad3326535e6d9ad0ff238f96a16c57168be0783bb3751985"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_083.txt",
+    "bytes": 1789,
+    "sha256": "43712f50b7232a3b5412b1197201012729dddd8e384b604afd3b26192e2a9441"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_084.txt",
+    "bytes": 980,
+    "sha256": "ae555dbbc97cd3cb15f2704689d328f0cd4d1192e6e2bac98a14f51091c4efa0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_085.txt",
+    "bytes": 448,
+    "sha256": "830e9e729621ec104926418344e895e4294be2896c9e45e9de77137cdb2c0c66"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_086.txt",
+    "bytes": 1234,
+    "sha256": "99c560b70c4eff30d46fcba037da09a7ebec5953aa3afaa73b96133754fd3511"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_087.txt",
+    "bytes": 802,
+    "sha256": "a06a6b20a3e627f31a3f3133a57942d9ec90dcb86931836cb57bd1bad85249b4"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_088.txt",
+    "bytes": 692,
+    "sha256": "b28db24fb109f52eae5cd1c4be4b5903b4a10e6242de85c09f231c567c1657b8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_089.txt",
+    "bytes": 1461,
+    "sha256": "225ae69ed50d95d34410b0526c6c24ce1721856a88b9ad433a942b7184eaffeb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_090.txt",
+    "bytes": 1656,
+    "sha256": "e639fba9294d5cb9f74a66df73512d839eb620ac801288eea6e5b2805452f65c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_091.txt",
+    "bytes": 435,
+    "sha256": "c93df7d80e4dc6ff7c0771428347138c2758ade1c119428a2ef2ccfc02467513"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_092.txt",
+    "bytes": 1065,
+    "sha256": "49cc4b9447dc2f7d2e8a44214fefa7074d58ae818d3e5dc0bdb12cc5ffa1f973"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_093.txt",
+    "bytes": 694,
+    "sha256": "f20017d8e12f86b362971d0200ecc37aa76f9ac5377a417ffe89d4067686fa54"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_094.txt",
+    "bytes": 1643,
+    "sha256": "495e982126143b2e618c9167fc6b7c0336f82e985f72c2884710f86c4751162e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_095.txt",
+    "bytes": 1791,
+    "sha256": "c8816c43a5956022dab28985bd3cfc3b834d7dfe5f112b15d0965f8f27cbf646"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_096.txt",
+    "bytes": 375,
+    "sha256": "2968fd69f3142a36ba85abcf908de6ff81c040b07b4ad8c5357aa6bb4d640bed"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_097.txt",
+    "bytes": 1065,
+    "sha256": "f32486630eef9c3ebef68e89a0d8f498296c7827711c7f1ffd0bbb44f7c91c56"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_098.txt",
+    "bytes": 1261,
+    "sha256": "8d687eab18db9f372b497454cca80871f452d89c06c2b1b72a395228c455dc37"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_099.txt",
+    "bytes": 1680,
+    "sha256": "27b12010d32eaf76c3737e1341b6b050397b365654280b5ad622f453aa1ebcdd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_100.txt",
+    "bytes": 1087,
+    "sha256": "1d55cfa81d4006a3f416ad1eef8cc8fc106e6bb7b983556085bbbfe83ff8df3d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_101.txt",
+    "bytes": 821,
+    "sha256": "0d7990e14257efd4f565c8945556e8644e041ca663d92620861b02467707a99c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_102.txt",
+    "bytes": 743,
+    "sha256": "0e7bc01ce59ad222ae7b9baea1f1845a0703f7a4fbfb542a806a7fe493268398"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_103.txt",
+    "bytes": 1182,
+    "sha256": "dff6714f20199c04c5cda12cca57ccba9b89005da98b3a90c6ef6d4aa5f3764e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_104.txt",
+    "bytes": 781,
+    "sha256": "2fcb3acb40e498d972eea0d74cc9928e04cbd2ba824920470f72556587ceaade"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_105.txt",
+    "bytes": 1789,
+    "sha256": "fe63b4c6a7abc3c64b3b9bfca92c9db4cf2041e523708719ccc70e8b80738a76"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_106.txt",
+    "bytes": 2107,
+    "sha256": "dd0c0211c4e79b566e3004f6732645d90ef0b8d08ade66acb63ae9eceac708de"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_107.txt",
+    "bytes": 664,
+    "sha256": "e78540d3861d1dbda76d894bd5ed2c057b17f6b7e24c89e3cda655cbdd704235"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_108.txt",
+    "bytes": 651,
+    "sha256": "d98780eee79adbb58368a1b7e2791fba2e23423316c660c8dee6ea74bf925c49"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_109.txt",
+    "bytes": 996,
+    "sha256": "e6d09d5acf197439a1bd1a60a7984ee29936d63d2e828881733e3e7ba94a9c81"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_110.txt",
+    "bytes": 770,
+    "sha256": "9ade4a362ad7304797c0a9c58e40b4e367e680dce8cad2265de49242ee62b7cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_111.txt",
+    "bytes": 1261,
+    "sha256": "df493586f72abca22bd57fc3bb5089abe2e915c891069af4f141c7e9386c6e14"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_112.txt",
+    "bytes": 400,
+    "sha256": "5c2cb91d6cd531a60b0ee42690abe5c9d99986f20e2e4bc2aaba4252f10b2f57"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_113.txt",
+    "bytes": 638,
+    "sha256": "0785c817d19fd8d50828bf3afd33a1db47afc8b9884b952b2b4019501eb5c709"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_114.txt",
+    "bytes": 1044,
+    "sha256": "529a216e2e0c5ed0a0f98afe0ff9a6d65e5aa176e494a6d82a7f779ab53e6f07"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_115.txt",
+    "bytes": 1083,
+    "sha256": "a407a1f3063707e0c1828d9048d79a8f0855c063240bd05ed09b62d33f2fb3f5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_116.txt",
+    "bytes": 248,
+    "sha256": "67d586c666a7886cfa61ecb31cad6b77db055660a5834398dc889b2e62a66089"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_117.txt",
+    "bytes": 1302,
+    "sha256": "a12f99ed67b83986df215aaf483dc7d83b685ae0ee145db79ed474a1cb7afb0a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_118.txt",
+    "bytes": 593,
+    "sha256": "fa3eb814d3724a87d7dcdee831922eabc2b8c84495e1e40f6ddf4c86196c1996"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_119.txt",
+    "bytes": 1169,
+    "sha256": "3dbad2b75f4613a5ace3907b21ae8672c78d74fdcaad495ed849418a3096d3c8"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_120.txt",
+    "bytes": 650,
+    "sha256": "02b3ac604cce97332674502fc91284999e5bcf6036cb27504dc5161a7b584711"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_121.txt",
+    "bytes": 1775,
+    "sha256": "efda0fd0cfa46e8aedcf8392be90a65ae2b8e1fcc7c8a8b3dc81a7b8f952f592"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_122.txt",
+    "bytes": 1377,
+    "sha256": "fc217aba93bb2f63490524aee1916c0f7eae6a260f9a296024e1fbdcffac4606"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_123.txt",
+    "bytes": 1036,
+    "sha256": "7ee859bacc5b6cf232bdd4b20c22abf0893ce37b0fff5fd5afc5191f3a3c4f21"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_124.txt",
+    "bytes": 572,
+    "sha256": "7f54ec57822ff10a9bb2f8b1fe45f6bc7c8c0ab84dee35d577d3c4f294d12152"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_125.txt",
+    "bytes": 1726,
+    "sha256": "60f90ec419496634088cbf1387e8f406a927561c0c32e49bc4f3d1f42bd39b08"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_126.txt",
+    "bytes": 1417,
+    "sha256": "d8bc5f37d807526da185df108208ad15871008790595e397e49617860cd2c1fd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_127.txt",
+    "bytes": 663,
+    "sha256": "54a799f05c87be089d6842cd6ba222efd0c3f8057a2d0dfac14874eb819740fb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_128.txt",
+    "bytes": 17,
+    "sha256": "a9539790279622de407b102453d970facb606eecff71c64fa1965113d9453b3b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_129.txt",
+    "bytes": 102,
+    "sha256": "463d7d25cb831734c5cc2aeb5474362cc34ca4cf9b3a4b9547824b22d487e614"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_130.txt",
+    "bytes": 21,
+    "sha256": "920e4aeaab3e6fa2798bf8bd7948169c814066c9d9d073c7b868f691a493d908"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_131.txt",
+    "bytes": 1358,
+    "sha256": "0f486dd207369a3ab8348122f288a1bc0ea75f664bfe4fc7f124a5fae1ada08a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_132.txt",
+    "bytes": 2148,
+    "sha256": "0d02e569576d31d5d042006a9d2ebd6dbfc562e1b8a070f49e4f9f58afdc984d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_133.txt",
+    "bytes": 1454,
+    "sha256": "e2a7d40476ffdd76d0af5f55730b6372a771915fc97c6bf90413d861eecf5cd3"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_134.txt",
+    "bytes": 1042,
+    "sha256": "0853b8ca34a6168b1a657721bc1d6299a9e89cb8bdd8bb2f8ca720830148cf70"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_135.txt",
+    "bytes": 713,
+    "sha256": "737351953fecb8731bc4099e877e7a4d205f345ca15b8e3121ff930bea485158"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_136.txt",
+    "bytes": 1522,
+    "sha256": "4ac072373622176367ca62fb353567a9c4c9c5374cd87b6d469ce1c5b55b5505"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_137.txt",
+    "bytes": 602,
+    "sha256": "6eaf8a662e7b04fd1b47d4c2000cefb0d162a2ff776302caf224a0ce9f48332b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_138.txt",
+    "bytes": 2123,
+    "sha256": "c53b28692b86c340d50ee5ce8499b87f6e4823ce31e71c278949d9c205f37090"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_139.txt",
+    "bytes": 1371,
+    "sha256": "1946605986cc5530366d8d99b259cebd15153545a694f558b02c398ac2331410"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_140.txt",
+    "bytes": 1515,
+    "sha256": "cdc0b5408a8ab9affc9654cdbb71373ab75b5b575a1cfdc5ed37612a0475bbea"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_141.txt",
+    "bytes": 709,
+    "sha256": "4a9c8e1df6056f94b431a97f7fa05e365d239a107f98db4efe80fb7a1258077e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_142.txt",
+    "bytes": 1570,
+    "sha256": "8cba9df002df50ea9983b0b1917107f91abf5589339a4f1a54312bf258b5fedb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_143.txt",
+    "bytes": 1471,
+    "sha256": "3de990b6a5652d632ad9e07bc581aa5d99201a16f3bba2bc7f8d08ef4dd0fa7f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_144.txt",
+    "bytes": 714,
+    "sha256": "5e1fbed4d6dd0e4f94f9a2229cd63c14bdfcba5d7560983fdd22a611ac63aec9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_145.txt",
+    "bytes": 575,
+    "sha256": "bc6e832082b10cb4827a503ad9cccfe360d0ac5731b0110942cd619801e78423"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_146.txt",
+    "bytes": 1494,
+    "sha256": "fe7240fbc8160632880e6522fe49cf8a3bb420aecb37f54e0ea5c9882e4ca78b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_147.txt",
+    "bytes": 1646,
+    "sha256": "ded1faaa2210094ff2acf38b78576491e25f0f0367245783bc2e9c43a846d258"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_148.txt",
+    "bytes": 1208,
+    "sha256": "a0d26d495f35bbec5eeda4d686f57af2b65a28f0ac03d46574205ea3c85d96cd"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_149.txt",
+    "bytes": 1465,
+    "sha256": "53fa25a69f88b5905f263de000cd2be47d11aa9276c955e026cd764820155432"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_150.txt",
+    "bytes": 411,
+    "sha256": "3261a96dc94e84a110e0a023736b2142fae788f3cf77c9a9f2ddabf1f864ee4c"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_151.txt",
+    "bytes": 907,
+    "sha256": "72c3ef5a3d3260e642edc7e8cb451f61f131d18a6357e070f5e698602e55688a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_152.txt",
+    "bytes": 1155,
+    "sha256": "a37ce4473f2922e1d9d4cf0e6f19f7d871ac744e72c430d856c7fc56d157d870"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_153.txt",
+    "bytes": 1550,
+    "sha256": "6a4b6449b04e90a36f62f80773969d1262a4e72583ba82b397da4f4173947534"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_154.txt",
+    "bytes": 2077,
+    "sha256": "fc9ffd54f74e644bdeedaab9d475372d8afb1f28f5efff62dc8afc568d27b58a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_155.txt",
+    "bytes": 463,
+    "sha256": "9469f45abf65cdb391dbe9f6d2b1b5a34edef3e2866b878935269a9214a09099"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_156.txt",
+    "bytes": 1151,
+    "sha256": "f1e4942262c67a06694f7eb4e0971d06c4a2a341ceeb75e449bfeab0347a5780"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_157.txt",
+    "bytes": 1511,
+    "sha256": "04d1dd109793f802797c555a5b10654dab128f2efbf40958e0399989a5c21127"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_158.txt",
+    "bytes": 2105,
+    "sha256": "b05b883983e9c8ad8707233d3161ec8cf9a3c59e1f8bdd232459175f2e6789cf"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_159.txt",
+    "bytes": 522,
+    "sha256": "4baaf9ad7f80cbf628a2c42b4cbdd13eb026513553bfab3e6190abc00328d0b0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_160.txt",
+    "bytes": 474,
+    "sha256": "1723f9fa0cc0ddb37bdc0aa53d57e73e87fc3afeee46940019d2de0da8a31455"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_161.txt",
+    "bytes": 837,
+    "sha256": "07f7430f6e04c06450d3ec0c61c83c88739eb64ba3988a7542aec417295e0400"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_162.txt",
+    "bytes": 1249,
+    "sha256": "e0a8cc27469a232a6e8ccf4bc2e0c4e8425dad7393eea39a6c4f53ad5a985d7d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_163.txt",
+    "bytes": 1062,
+    "sha256": "dc04729965de14ede0fe15f1b6c64d11ab4017b4016276543618cafa5c7c3102"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_164.txt",
+    "bytes": 1210,
+    "sha256": "6b485f6aaa26ac03a83050fd9b05a9e1343155ba6d2d08811a794d6928540c25"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_165.txt",
+    "bytes": 1970,
+    "sha256": "62cdb832b726478bc1cc236c22838cb9d978cc4b9ca2626a90324ae673415dcb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_166.txt",
+    "bytes": 1147,
+    "sha256": "0bfc6c0b800b3f489268ae95f126d6ca53bec11ac9f7ce76d55932e577e83ba7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_167.txt",
+    "bytes": 342,
+    "sha256": "596371cb9519bef5f635f69d52d5f468400a28d92b4e65cec565751bd9492bda"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_168.txt",
+    "bytes": 995,
+    "sha256": "bd9109be69b195e77a31629b872c7547c8d83727fd169d42e0f5b2305d181b6a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_169.txt",
+    "bytes": 1177,
+    "sha256": "e2bfdecc03bf5c1cbb92ff3c4f23ff51c847d99dfdd0f10149f8d8429821dcd9"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_170.txt",
+    "bytes": 1903,
+    "sha256": "d8155b5e01e783454bdb288d89bec72cd24adb529f80fd7b17511583bf0c83a0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_171.txt",
+    "bytes": 368,
+    "sha256": "785d0e5ffa466fd29c046bddc927a86827062833c7d451f752861096b9146adb"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_172.txt",
+    "bytes": 1771,
+    "sha256": "aa67439d9b9a8b1b038b5f5ce63faf445082c8df469dbb6ae437fa6e3aff3736"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_173.txt",
+    "bytes": 1382,
+    "sha256": "fc7784ec239eb1352b666beda0e1aa051f33f046f4b5ba0a40cec592522c248a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_174.txt",
+    "bytes": 346,
+    "sha256": "741acd1f8f13f915801e51b96e97a6acef69bbd4404777f901285f2508790483"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_175.txt",
+    "bytes": 629,
+    "sha256": "1d1d000883e3903991924b0cb0ecd0903dcf771a1eddf13cb258f9b935f17bf7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_176.txt",
+    "bytes": 864,
+    "sha256": "de26811e2da3b6e19284103263b4d1cd370fbb7333449e90f95596ad24095971"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_177.txt",
+    "bytes": 1261,
+    "sha256": "a7725041a51b928f58d797bc29777cb2649a2872c9a50df33cf7ab75d5bd4668"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_178.txt",
+    "bytes": 1121,
+    "sha256": "4f51b7f559b7ca99768f276311080d659667a603b9ce6b7c07bccebc82f27fc0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_179.txt",
+    "bytes": 1578,
+    "sha256": "8bc4b0d06a8f6d433751daf2dc96a6b1a5dabce9532c1095667e57145b86460a"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_180.txt",
+    "bytes": 1395,
+    "sha256": "437e2ca46a5c0a065496e61fa7bb8ade7a2806ca222258b24c925484cf8de4d2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_181.txt",
+    "bytes": 727,
+    "sha256": "23a2b32ca85a72da4dfe8f2bded1dd3cd920d0c02e2d1d936c2120117ff97d3e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_182.txt",
+    "bytes": 1179,
+    "sha256": "a396697ee47d60bc6ce9dabcdea116107528fce9a85b5ec9d49caf652f5e83a1"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_183.txt",
+    "bytes": 495,
+    "sha256": "fe7cc84bbd8e2bed9ad20a0d719737cdc654e3702ed9a83d75386a26d5c17e79"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_184.txt",
+    "bytes": 1627,
+    "sha256": "c062d065711c712d2d0446b3e3200e6f47838b0b2a4de3f045628885a9b00f35"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_185.txt",
+    "bytes": 2369,
+    "sha256": "6b8f0b00a89010163f642cd4bb247507a4b39262ee31ece840a53e7b83e90a59"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_186.txt",
+    "bytes": 2546,
+    "sha256": "5d54137ca89a47c47ca242b00f05d99e2d26cdce38cbcd1c9412a9a489a115a2"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_187.txt",
+    "bytes": 378,
+    "sha256": "92d46e7d7f72a1135279791de539e2cd7b167f3f06579d7fad18850d49df254f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_188.txt",
+    "bytes": 850,
+    "sha256": "659d2b9c47b5f79ca57e3ea1bf302533a6c6732624bc92bc1b817e85f881fcd7"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_189.txt",
+    "bytes": 1203,
+    "sha256": "886dd4f75e158884c2e8b46677b7d0b83332b8261327a1438cd00cd1d76dd262"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_190.txt",
+    "bytes": 603,
+    "sha256": "5ec5f56dd970d657f00aca8d1ce91e2f5bf41a11a70f49cb64c903797e0d1227"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_191.txt",
+    "bytes": 1535,
+    "sha256": "7547957206a90e1cba26584e2729efa56e3b1953e5d278ee94596131f505486b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_192.txt",
+    "bytes": 2355,
+    "sha256": "5671f69903e99c52273d893d4278e16b2e38dbec757791308e20bab175c284b5"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_193.txt",
+    "bytes": 474,
+    "sha256": "5c40cef31ee269b22dd0881f1996ed2264a3a11f3bc77cc5d96d421cf4cb29ae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_194.txt",
+    "bytes": 2146,
+    "sha256": "fbbe2e441c2d7bcc8119353452f3fd5e75e12cf2c69b26934e2fa10d97f1e05b"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_195.txt",
+    "bytes": 1539,
+    "sha256": "6544dff775bcc60dede2077833e134496ca7ac1e858b27b13b45f0b24988141f"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_196.txt",
+    "bytes": 506,
+    "sha256": "075adf09f03b70bd71f14446efdeca519a02b569369fa6e1afef48f25b91fcf0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_197.txt",
+    "bytes": 1391,
+    "sha256": "28b7a7a48fe1af95782b70dbb3ab9c4bcafb5bf643ae8b60baaa297e1db9a7d0"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_198.txt",
+    "bytes": 1504,
+    "sha256": "f9d3d4d76829c115cb1111b68924481248918c0a84cd2016e7abee99d2b33b32"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_199.txt",
+    "bytes": 820,
+    "sha256": "a60445ad0d7aa466ac03828e8e99ac73a64dcb191c00bbc90ee056a110b09b6d"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_200.txt",
+    "bytes": 1052,
+    "sha256": "021561b34147c15e60c2e3ddec193e7203caea1fcc63242a6d64c1c60b209215"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_201.txt",
+    "bytes": 877,
+    "sha256": "7742525871ae339a110fb05f04fb31d6cbefc8b7a66c6cd2e410d24bbf092999"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_202.txt",
+    "bytes": 1285,
+    "sha256": "6a2eb4be571734fdc872c04ff47db5b5c4f417403ed613684b8214e9755fd474"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_203.txt",
+    "bytes": 1244,
+    "sha256": "2543123eb441885b04fdfa4429bf2b7aba588596e883e7d6035dbb7a3a7de308"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_204.txt",
+    "bytes": 511,
+    "sha256": "517d60d1274ecbec230d7ac742f27a34ea2dad3876ce96f81b7c84f54154cd41"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_205.txt",
+    "bytes": 768,
+    "sha256": "8ae1eae33b36491df182309c80412a58e7694d3711e7332598199f239dd0cdae"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_206.txt",
+    "bytes": 829,
+    "sha256": "7da9b06461e444414cd259887ae9597cf46f41d25019fb46f2bbc2fe87c5d66e"
+  },
+  {
+    "path": "inputs/CV01_HVB_24/02_ocr_tho/viet/tap_ha/page_207.txt",
+    "bytes": 1121,
+    "sha256": "56de47e29a0720a27e8e593372f55a96ec9fc3059ad6160439e05c11efd9cd28"
+  }
+]

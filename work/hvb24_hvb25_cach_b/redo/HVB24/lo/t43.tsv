@@ -22,12 +22,12 @@ id	han_trang	viet_trang	section	kieu	han	viet	note	can_kiem_anh
 24-201-21	134	ha:49	Trần Khắc Chung (陳克終)	1-n	與人博戯嬴輸只一二緡而夜以継晝據秤啜粥其用心太苦如此	Khi đánh bạc với người, thì được thua dù có một vài liền, cũng thức suốt đêm khôug ngũ, ăn lưng cháo. Tính người như thế.	Bản Việt lược vế không nghỉ chút nào, cắt riêng Hán.	
 24-201-22	134	ha:49	Trần Khắc Chung (陳克終)	1-1	及死贈少師	Khi chết, được tặng chức Thiếu sư.		
 24-201-23	134	ha:49	Trần Khắc Chung (陳克終)	1-1	國瑱子紹武家奴斬碎其尸	Đầy tớ Thiệu Vũ, con Quốc Chân, sau chặt chém thây.		
-24-201-24	134	ha:49	Trần Khắc Chung (陳克終)	1-1	矯情利口足欺人若是無才詎得親捉虎問龍徒逞説耐渠慢罵爾亡陳	Tạm dịch .— Trần Khắc Chung Vốn quen lập di, lối lừa dân. Sao đề vô tài tới chỉ thân, Thả hồ hỏi rồng, nghề hổm mép, Dỏ chỉ mà mắng chữ vong Trần,	"Bài thơ; lỗi nghĩa câu 若是無才詎得親, Việt ""Sao đề vô tài tới chỉ thân""."	
+24-201-24	134	ha:49	Trần Khắc Chung (陳克終)	1-1	矯情利口足欺人若是無才詎得親捉虎問龍徒逞説耐渠慢罵爾亡陳	Tạm dịch .— Trần Khắc Chung Vốn quen lập di, lối lừa dân. Sao đề vô tài tới chỉ thân, Thả hồ hỏi rồng, nghề hổm mép, Dỏ chỉ mà mắng chữ vong Trần,	"Bài thơ; lỗi nghĩa câu 若是無才詎得親, Việt ""Sao đề vô tài tới chỉ thân"". Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu."	Có
 24-202-01	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-n	鄭惟㦃史記鄭惟惟雷陽水注人太尉鄭可之孫	TRỊINH-DUY-SẲN Sử chép.— Trịnh Duy Sản, người làng Thủy Chú, huyện Lôi Dương, là cháu nội Thái Úy Trinh Khả.	Ghép tiêu đề; rác số trang đầu vế bỏ riêng.	
 24-202-02	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	初従黎㐮翼帝起兵以應義功封美惠侯	Xưa, theo vua Lê Tương Dực khởi binh ứng nghĩa, có công được phong Mỹ Huệ Hầu.		
 24-202-03	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	鴻順三年山西陳珣反	Niên hiệu Hồng Thuận năm thứ 3, Trần Tuân ở Sơn Tây làm phản.		
 24-202-04	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	n-1	命領提官軍討破之還陞原郡公掌錦衣術七年又以乎黎僖鄭與之亂	Vua mệnh cho Đề Lĩnh quan quân đánh phá được, Về Kinh, được thăng Nguyên Quận Công Chưởng Cầm Y Vệ, Niên hiệu thứ 7, lại có công bình được loạn Lê Hi, Trịnh Hưng.	Gộp do dấu phẩy sau hai lần phong/thăng chức.	
-24-202-05	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	命爲都將破賊馮章於三島山	Rồi phá được giặc Phùng Chương: ở miền Tam Đảo.		
+24-202-05	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	破賊馮章於三島山	Rồi phá được giặc Phùng Chương: ở miền Tam Đảo.	Tự kiểm: đã cắt trọn vế Hán bị lược và lưu _bo.	
 24-202-06	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	以戰功典禁旅	Vì nhiều chiến công, được giữ chức Điền Cấm Lữ.		
 24-202-07	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	日益驕恣	Càng ngày càng kiêu căng, lộng quyền.		
 24-202-08	134	ha:50	Trịnh Duy Sản (鄭惟㦃)	1-1	襄翼帝不德	Vua Tương Dực không ưa.	Lỗi nghĩa 不德 (vua không đức), Việt không ưa [Sản], giữ cặp.	
@@ -46,7 +46,7 @@ id	han_trang	viet_trang	section	kieu	han	viet	note	can_kiem_anh
 24-202-21	134	ha:51	Trịnh Duy Sản (鄭惟㦃)	1-1	引至萬刼舘殺之	Giặc dẫn tới quán Vạn Kiếp rồi uiết đi.		
 24-202-22	135	ha:51	Trịnh Duy Sản (鄭惟㦃)	1-1	徒聞受走一偏言倒指旌旗犯闕門朱雀池邊南澗上巧逢假手雪前冤	Tạm dịch,— Trịnh Dugu Sản Dục vua tránh giặc cử tin đồn. Cờ lệnh quay về đánh khuyết môn. Chu tước ao xưa Nam Giản rnnới, Giặe nay giết giặc, hết tiền oan.	Bài thơ.	
 24-203-01	135	ha:52	Trịnh Tùng (鄭松)	1-n	鄭松火記鄭松鄭檢次子初封福良侯	TRỊNH-TÙNG Sử chép.— Trịnh Tùng. là con thử Trịnh Riềm, xưa phong làm Phúc Lương Hầu.	Ghép tiêu đề; Hán 火記 là OCR của 史記, giữ nguyên và cần ảnh.	Có
-24-203-02	135	ha:52	Trịnh Tùng (鄭松)	1-1	黎英尊正治十二年檢卒委長子檢代領其眾檜日縱酒色軍士離心	Đời Lê Anh Tỏng, niên hiệu Chính Trị, năm thứ 12, Kiềm chết ủy cho nhớn là Cối thay mình thống lĩnh quân đội Cối suốt ngày tửu sắc, quân sĩ chán nắn.		
+24-203-02	135	ha:52	Trịnh Tùng (鄭松)	1-1	黎英尊正治十二年檢卒委長子檢代領其眾檜日縱酒色軍士離心	Đời Lê Anh Tỏng, niên hiệu Chính Trị, năm thứ 12, Kiềm chết ủy cho nhớn là Cối thay mình thống lĩnh quân đội Cối suốt ngày tửu sắc, quân sĩ chán nắn.	Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng việc Trịnh Kiểm giao quân cho con trưởng, nhưng Hán ghi con trưởng 檢 thay vì 檜; giữ nguyên và cần ảnh.	Có
 24-203-03	135	ha:52	Trịnh Tùng (鄭松)	1-1	松與黎及第等率兵象夜奔安場行在謁帝	Tùng cùng với Lê Cấp Đệ đêm, đem binh tượng chạy ra An Trường nơi hành tại vuã, và vết kiến vua.		
 24-203-04	135	ha:52	Trịnh Tùng (鄭松)	1-1	因請移行在于萬賴	Nhân xin rời hành tại tới Vạn Lại.		
 24-203-05	135	ha:52	Trịnh Tùng (鄭松)	1-1	分兵據守檜聞之引兵還攻之	rồi chia quản chống giữ, Cối nghe tin đem quân quay về đánh.		
@@ -77,5 +77,5 @@ id	han_trang	viet_trang	section	kieu	han	viet	note	can_kiem_anh
 24-203-30	136	ha:53	Trịnh Tùng (鄭松)	1-1	弟楹自爲明都王	Em là Doanh tự phong làm Minh Đô Vương.		
 24-203-31	136	ha:53	Trịnh Tùng (鄭松)	1-1	楹死子森自爲靖都王	Doanh chết, con là SAm tự phong làm Tỉnh Đỏ Vương.		
 24-203-32	136	ha:53	Trịnh Tùng (鄭松)	1-1	及其楷苦駭切音鍇而滅	Rồi đến con là Khải thì họ Trịnh bị diệt.	Chú âm 楷 chép liền.	
-24-203-33	136	ha:54	Trịnh Tùng (鄭松)	1-1	弟兄父子尚相圗何况君臣分誼殊八殿鞫成尋出府好還不爽在湏臾	Tạm dịch — Trịnh Tùng Cha con, anh em, còn giết nhau. Khác như vua tôi, kể vào đâu. Việc điện xong, về phủ bị đuổi, Quên việc có báo, không có lâu,	Bài thơ; câu cuối dịch lệch, giữ nguyên.	
-24-203-34	136	ha:54	Trịnh Tùng (鄭松)	1-1	奸䧺到底受惡名耳竟何益㢤臣従善公綿審奉閱	Thần, Tùng Thiện Công, Miên Thầm phụng duyệt: Gian thần cảng làm càng thêm tiếng xấu, có được gì,	Lời phê Tùng Thiện công.	
+24-203-33	136	ha:54	Trịnh Tùng (鄭松)	1-1	弟兄父子尚相圗何况君臣分誼殊八殿鞫成尋出府好還不爽在湏臾	Tạm dịch — Trịnh Tùng Cha con, anh em, còn giết nhau. Khác như vua tôi, kể vào đâu. Việc điện xong, về phủ bị đuổi, Quên việc có báo, không có lâu,	Bài thơ; câu cuối dịch lệch, giữ nguyên. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu.	Có
+24-203-34	136	ha:54	Trịnh Tùng (鄭松)	1-1	奸䧺到底受惡名耳竟何益㢤臣従善公綿審奉閱	Thần, Tùng Thiện Công, Miên Thầm phụng duyệt: Gian thần cảng làm càng thêm tiếng xấu, có được gì,	Lời phê Tùng Thiện công. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu.	Có

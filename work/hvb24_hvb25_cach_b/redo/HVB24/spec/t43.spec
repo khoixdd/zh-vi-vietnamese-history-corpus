@@ -22,12 +22,12 @@
 24-201-22 | Trần Khắc Chung (陳克終) | 1-1 | 及死贈少師 |  (tở 27a) Kh…ức Thiếu sư. |  | 
 24-201-23 | Trần Khắc Chung (陳克終) | 1-1 | 國瑱子紹武家奴斬碎其尸 |  Đầy tớ Thiệ…t chém thây. |  | 
 24-201-B1 | Trần Khắc Chung (陳克終) | BOV |  |  ¶ Thơ bịnh …ĩ vong Trần. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-201-24 | Trần Khắc Chung (陳克終) | 1-1 | 矯情利口足欺人若是無才詎…問龍徒逞説耐渠慢罵爾亡陳 |  ¶ Tạm dịch …ữ vong Trần, | Bài thơ; lỗi nghĩa câu 若是無才詎得親, Việt "Sao đề vô tài tới chỉ thân". | 
+24-201-24 | Trần Khắc Chung (陳克終) | 1-1 | 矯情利口足欺人若是無才詎…問龍徒逞説耐渠慢罵爾亡陳 | ¶ Tạm dịch …ữ vong Trần, | Bài thơ; lỗi nghĩa câu 若是無才詎得親, Việt "Sao đề vô tài tới chỉ thân". Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-202-01 | Trịnh Duy Sản (鄭惟㦃) | 1-n | 鄭惟㦃史記鄭惟惟雷陽水注人太尉鄭可之孫 |  ¶ 9 TRỊINH-…y Trinh Khả. ~ 9 TRỊINH=>TRỊINH | Ghép tiêu đề; rác số trang đầu vế bỏ riêng. | 
 24-202-02 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 初従黎㐮翼帝起兵以應義功封美惠侯 |  Xưa, theo v… Mỹ Huệ Hầu. |  | 
 24-202-03 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 鴻順三年山西陳珣反 |  Niên hiệu H…b) làm phản. |  | 
 24-202-04 | Trịnh Duy Sản (鄭惟㦃) | n-1 | 命領提官軍討破之還陞原郡…術七年又以乎黎僖鄭與之亂 |  Vua mệnh ch… Trịnh Hưng. | Gộp do dấu phẩy sau hai lần phong/thăng chức. | 
-24-202-05 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 命爲都將破賊馮章於三島山 |  Rồi phá đượ…iền Tam Đảo. |  | 
+24-202-05 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 命爲都將破賊馮章於三島山 - 「命爲都將」 | Rồi phá đượ…iền Tam Đảo. | Tự kiểm: đã cắt trọn vế Hán bị lược và lưu _bo. |
 24-202-06 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 以戰功典禁旅 |  Vì nhiều ch…Điền Cấm Lữ. |  | 
 24-202-07 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 日益驕恣 |  Càng ngày c… lộng quyền. |  | 
 24-202-08 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 襄翼帝不德 |  Vua Tương Dực không ưa. | Lỗi nghĩa 不德 (vua không đức), Việt không ưa [Sản], giữ cặp. | 
@@ -47,7 +47,7 @@
 24-202-B1 | Trịnh Duy Sản (鄭惟㦃) | BOV |  |  ¶ Thơ pịnh …ết tiền oan, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-202-22 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 徒聞受走一偏言倒指旌旗犯…池邊南澗上巧逢假手雪前冤 |  ¶ Tạm dịch,…ết tiền oan. | Bài thơ. | 
 24-203-01 | Trịnh Tùng (鄭松) | 1-n | 鄭松火記鄭松鄭檢次子初封福良侯 |  ¶ TRỊNH-TÙN…c Lương Hầu. | Ghép tiêu đề; Hán 火記 là OCR của 史記, giữ nguyên và cần ảnh. | Có
-24-203-02 | Trịnh Tùng (鄭松) | 1-1 | 黎英尊正治十二年檢卒委長…領其眾檜日縱酒色軍士離心 |  Đời Lê Anh …sĩ chán nắn. |  | 
+24-203-02 | Trịnh Tùng (鄭松) | 1-1 | 黎英尊正治十二年檢卒委長…領其眾檜日縱酒色軍士離心 | Đời Lê Anh …sĩ chán nắn. | Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng việc Trịnh Kiểm giao quân cho con trưởng, nhưng Hán ghi con trưởng 檢 thay vì 檜; giữ nguyên và cần ảnh. | Có
 24-203-03 | Trịnh Tùng (鄭松) | 1-1 | 松與黎及第等率兵象夜奔安場行在謁帝 |  Tùng cùng v…ết kiến vua. |  | 
 24-203-04 | Trịnh Tùng (鄭松) | 1-1 | 因請移行在于萬賴 |  Nhân xin rờ…tới Vạn Lại. |  | 
 24-203-05 | Trịnh Tùng (鄭松) | 1-1 | 分兵據守檜聞之引兵還攻之 |  rồi chia qu…uay về đánh. |  | 
@@ -79,5 +79,5 @@
 24-203-31 | Trịnh Tùng (鄭松) | 1-1 | 楹死子森自爲靖都王 |  Doanh chết,…nh Đỏ Vương. |  | 
 24-203-32 | Trịnh Tùng (鄭松) | 1-1 | 及其楷苦駭切音鍇而滅 |  Rồi đến con…ịnh bị diệt. | Chú âm 楷 chép liền. | 
 24-203-B1 | Trịnh Tùng (鄭松) | BOV |  |  ¶ Thơ uịnh …g tại tu du. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-203-33 | Trịnh Tùng (鄭松) | 1-1 | 弟兄父子尚相圗何况君臣分…鞫成尋出府好還不爽在湏臾 |  Tạm dịch — …hông có lâu, | Bài thơ; câu cuối dịch lệch, giữ nguyên. | 
-24-203-34 | Trịnh Tùng (鄭松) | 1-1 | 奸䧺到底受惡名耳竟何益㢤臣従善公綿審奉閱 |  Thần, Tùng … có được gì, | Lời phê Tùng Thiện công. | 
+24-203-33 | Trịnh Tùng (鄭松) | 1-1 | 弟兄父子尚相圗何况君臣分…鞫成尋出府好還不爽在湏臾 | Tạm dịch — …hông có lâu, | Bài thơ; câu cuối dịch lệch, giữ nguyên. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-203-34 | Trịnh Tùng (鄭松) | 1-1 | 奸䧺到底受惡名耳竟何益㢤臣従善公綿審奉閱 | Thần, Tùng … có được gì, | Lời phê Tùng Thiện công. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

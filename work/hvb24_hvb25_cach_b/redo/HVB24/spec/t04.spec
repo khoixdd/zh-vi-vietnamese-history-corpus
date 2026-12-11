@@ -4,9 +4,9 @@
 24-005-04 | Thục An Dương Vương (蜀安陽王) | 1-1 | 盤環如螺形…古螺社 | Thành ấy được xây…tỉnh Bắc-ninh). | Chú thích nhỏ 在合東岸古螺社 chép liền trong file. |
 24-005-05 | Thục An Dương Vương (蜀安陽王) | 1-n | 王嘗得靈黾爪…金爪神弩 | Nhà vua từng được…kim trảo thần nô». |  |
 24-005-06 | Thục An Dương Vương (蜀安陽王) | 1-1 | 後趙伦率兵…佗敗走 | Đến sau, Triệu-Đà…thua chạy dài. |  |
-24-005-07 | Thục An Dương Vương (蜀安陽王) | 1-1 | 化知王有神弩…通使請和 | 1riệu-Ðà biết…tới cầu hòa. ~ 1riệu-Ðà=>Triệu-Đà |  |
+24-005-07 | Thục An Dương Vương (蜀安陽王) | 1-1 | 化知王有神弩…通使請和 | 1riệu-Ðà biết…tới cầu hòa. | Rà nguyên văn: bỏ phép sửa OCR cũ 1riệu-Ðà=>Triệu-Đà; giữ chữ trong luồng, cần ảnh. | Có
 24-005-08 | Thục An Dương Vương (蜀安陽王) | 1-n | 遣其子仲始…許之 | Và lại khiến con trai…vua bằng lòng gả. |  |
-24-005-09 | Thục An Dương Vương (蜀安陽王) | 1-1 | 仲始因誘媚珠…潛毁共機易之 | lrọng-Thủy lợi-dụng…lấy máy nõ. ~ lrọng-Thủy=>Trọng-Thủy |  |
+24-005-09 | Thục An Dương Vương (蜀安陽王) | 1-1 | 仲始因誘媚珠…潛毁共機易之 | lrọng-Thủy lợi-dụng…lấy máy nõ. | Rà nguyên văn: bỏ phép sửa OCR cũ lrọng-Thủy=>Trọng-Thủy; giữ chữ trong luồng, cần ảnh. | Có
 24-005-10 | Thục An Dương Vương (蜀安陽王) | 1-n | 託歸省親…何得相見 | Lấy trộm được bảo-vật…trông thấy nhau ? » |  |
 24-005-11 | Thục An Dương Vương (蜀安陽王) | 1-1 | 媚珠曰妾有…以示之 | My-Châu đáp:…làm dấu hiệu ». |  |
 24-005-12 | Thục An Dương Vương (蜀安陽王) | n-n | 仲始歸以告化…吾神弩耶 | Trọng-Thủy về báo-cáo…ta hay sao? › |  |
@@ -20,7 +20,7 @@
 24-005-B2 | Thục An Dương Vương (蜀安陽王) | BOV |  | (4) (4) Xe xưa…lấy đó làm rắn, | Chú thích (4) của bản dịch và hai trang PDF 44–45 lặp lại PDF 42–43 (bản scan lặp). |
 24-006-01 | Triệu Vũ Đế (趙武帝) | 1-n | 趙武帝史記外紀…漢眞定人也 | TRIỆU VÕ.-ĐẾ (5)…Chân-định, Trung-hoa. ~ [Ườ 4-a] => | Ghép tiêu đề Việt. |
 24-006-02 | Triệu Vũ Đế (趙武帝) | n-n | 初仕秦…以佗自代 | lúc trước, khi làm quan…thay thế cho mình. |  |
-24-006-03 | Triệu Vũ Đế (趙武帝) | 1-1 | 佗結婚安陽…以計取之 | lriệu-Đà kết nghĩa…Âu-lạc vậy. ~ lriệu-Đà=>Triệu-Đà |  |
+24-006-03 | Triệu Vũ Đế (趙武帝) | 1-1 | 佗結婚安陽…以計取之 | lriệu-Đà kết nghĩa…Âu-lạc vậy. | Rà nguyên văn: bỏ phép sửa OCR cũ lriệu-Đà=>Triệu-Đà; giữ chữ trong luồng, cần ảnh. | Có
 24-006-04 | Triệu Vũ Đế (趙武帝) | 1-1 | 併有林邑…自立爲南越王 | Triệu-Đà lại thôn-tinh…nước Nam-việt. |  |
 24-006-05 | Triệu Vũ Đế (趙武帝) | 1-n | 漢高祖既定…剖符通使 | Đến khi Hán Cao-Tô…thông sứ với nhan. |  |
 24-006-B1 | Triệu Vũ Đế (趙武帝) | BOV |  | (5) Triệu Võ-đế…xCci mm | Chú thích (5) của bản dịch và chữ rác chân trang. |
@@ -40,7 +40,7 @@
 24-006-17 | Triệu Vũ Đế (趙武帝) | 1-1 | 在位七十一年而崩 | Triệu Võ-đế trị vì được 71 năm rồi băng hà. |  |
 24-006-18 | Triệu Vũ Đế (趙武帝) | 1-1 | 傅文王明主…而爲漢所併 | Triệu Võ-đế truyền ngôi…nhà Hán thôn-tinh. |  |
 24-006-B3 | Triệu Vũ Đế (趙武帝) | BOV |  | Thơ vinh Triệu Võ-đế…cánh thâu thành 5. | Dòng dẫn, "Nguyên văn", chú thích (9) và phiên âm của bản dịch. |
-24-006-19 | Triệu Vũ Đế (趙武帝) | 1-1 | 併吞甌貉…更輸誠 | Tạm dịch:…dốc tấm lòng thành 5. ~ thành 5.=>thành ». | Bài thơ. OCR "5" là dấu ». |
+24-006-19 | Triệu Vũ Đế (趙武帝) | 1-1 | 併吞甌貉…更輸誠 | Tạm dịch:…dốc tấm lòng thành 5. | Bài thơ. OCR "5" là dấu ». Rà nguyên văn: bỏ phép sửa OCR cũ thành 5.=>thành ».; giữ chữ trong luồng, cần ảnh. | Có
 24-007-01 | Phụ chép (附) | 1-n | 附文乓王…在位十二年 | oÖÕo Phụ chép: TRIỆU VĂN-ĐẾ.…ở ngôi được 12 năm. | Phụ chép Triệu Văn Vương. |
 24-007-02 | Phụ chép (附) | 1-n | 附明王…在位十二年 | oÖDo Phụ chép: TRIỆU MINH-VƯƠNG.…ở ngôi được 12 năm. |  |
 24-007-B1 | Phụ chép (附) | BOV |  | oÕo (10) Đuôi lộc…quan Thái-phó. | Chú thích (10)–(13) của bản dịch. |
@@ -57,12 +57,12 @@
 24-007-13 | Phụ chép (附) | 1-1 | 我越遂屬于漢 | Nước Việt-nam ta lại…nhà Hán. |  |
 24-007-14 | Phụ chép (附) | 1-1 | 後土人哀慕…奉事之 | Đến sau, nhân đân…ở sông Hát. |  |
 24-007-B2 | Phụ chép (附) | BOV |  | Nhân dịch bài sự tích…nối nghiệp Bà? | Bài thơ của người dịch, Hán không có. |
-24-008-01 | Sĩ Vương (士王) | 1-n | 士主火記外紀…廣信人也 | SĨ-VƯƠNG (18)…quận Thương-ngó, (lầu) ~ S ÁCH=>SÁCH | Ghép tiêu đề Việt. |
+24-008-01 | Sĩ Vương (士王) | 1-n | 士主火記外紀…廣信人也 | SĨ-VƯƠNG (18)…quận Thương-ngó, (lầu) | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ S ÁCH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-008-02 | Sĩ Vương (士王) | 1-1 | 其先鲁國…避地于我越 | Nguyên Tiền.nhân…nước Nam. Việt ta. |  |
 24-008-03 | Sĩ Vương (士王) | 1-1 | 漢靈帝中平中…縣名标 | Vào khoảng niên-hiệu Trung-binh…(hay Iav.lũ). | Chú thích nhỏ (漢書羸溇交趾縣名) chép liền trong file. |
 24-008-04 | Sĩ Vương (士王) | 1-1 | 會剌史朱符…锁南海太守 | Gặp lúc quan Thứử-sử…quận Nam-hải. |  |
 24-008-05 | Sĩ Vương (士王) | 1-1 | 王器體宽厚…謙虚下士 | Vương là người có phong-thẻ…đối với kẻ dưới. |  |
-24-008-06 | Sĩ Vương (士王) | n-n | 處大亂之中…以百數 | Ở vào giữa lúc…hàng trăm người. ~ thất-nghiệp, S9 =>thất-nghiệp, |  |
+24-008-06 | Sĩ Vương (士王) | n-n | 處大亂之中…以百數 | Ở vào giữa lúc…hàng trăm người. | Rà nguyên văn: bỏ phép sửa OCR cũ thất-nghiệp, S9 =>thất-nghiệp,; giữ chữ trong luồng, cần ảnh. | Có
 24-008-07 | Sĩ Vương (士王) | 1-1 | 官事少閼…輙玩書傳 | Vào những lúc…thư truyền. |  |
 24-008-08 | Sĩ Vương (士王) | 1-n | 於春秋…古令大義 | Đối với truyện Tả-thị…Thượng-thư nữa. |  |
 24-008-09 | Sĩ Vương (士王) | 1-1 | 傅中諸疑…意思詳究 | Có những chỗ nghi-vấn…mật-thiết. |  |
@@ -72,7 +72,7 @@
 24-008-13 | Sĩ Vương (士王) | 1-1 | 在州四十年而薨 | ST-vương ở tại…mới tạ thế. |  |
 24-008-14 | Sĩ Vương (士王) | 1-1 | 我國通詩書…自王始 | Nước ta thông hiệu…S1-.vương vậy. |  |
 24-008-15 | Sĩ Vương (士王) | 1-n | 世傳王既塟之後…乃復封之 | Người đời lưu truyền…lắp đất lại. |  |
-24-008-16 | Sĩ Vương (士王) | 1-1 | 土人以爲神…在今嘉平縣 | Người dia-phương…Gia-binh ngày nay), | Chú thích nhỏ (墓在今嘉平縣). |
+24-008-16 | Sĩ Vương (士王) | 1-1 | 土人以爲神…在今嘉平縣 | Người dia-phương…Gia-binh ngày nay), | Chú thích nhỏ (墓在今嘉平縣). Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-008-17 | Sĩ Vương (士王) | 1-n | 按士爕原北人…故仍存之 | Nhận xét Šĩ-vương…ghi-chép là Vương. |  |
 24-008-B1 | Sĩ Vương (士王) | BOV |  | Thơ vinh Sĩ-vương…ST-oương tiên 5. | Dòng dẫn, "Nguyên văn", phiên âm của bản dịch. |
 24-008-18 | Sĩ Vương (士王) | 1-1 | 乘辰抱道…士王僊 | Tạm dịch:…Šĩ-pương-liên ». | Bài thơ. |

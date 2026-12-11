@@ -10,9 +10,9 @@
 24-181-10 | Lê Bá Ly (黎伯驪) | 1-1 | 中尊厚加慰納授平章軍國重事上宰演國公 |  Vua Trung-l…n-quốc-còng. |  | 
 24-181-11 | Lê Bá Ly (黎伯驪) | 1-n | 伯驪作書諭北道文武僞官附降一辰謀臣猛士尽挈而西 |  Ông H3-Iy v…về miền Tây. |  | 
 24-181-12 | Lê Bá Ly (黎伯驪) | 1-1 | 由是莫勢殘弱黎兵大振疆宇…僚鄧訓等皆爲黎烟中興名将 |  Vì thế, mà … trung-hưng. |  | 
-24-181-13 | Lê Bá Ly (黎伯驪) | 1-1 | 伯驪歸黎後六年卒年八十二追封義勲公 |  Ông Lê-bá-L…a-huân-cÒng, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-181-13 | Lê Bá Ly (黎伯驪) | 1-1 | 伯驪歸黎後六年卒年八十二追封義勲公 | Ông Lê-bá-L…a-huân-cÒng, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-181-B1 | Lê Bá Ly (黎伯驪) | BOV |  |  Thợ Vịnh Ln… ngược củng, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-181-14 | Lê Bá Ly (黎伯驪) | 1-1 | 扶勇兼優莫將䧺幾番扶定彼…反噬方歸正招叛難償助虎功 |  Tạm dịch Tư…ội trợ gian, | Bài thơ. | 
+24-181-14 | Lê Bá Ly (黎伯驪) | 1-1 | 扶勇兼優莫將䧺幾番扶定彼…反噬方歸正招叛難償助虎功 | Tạm dịch Tư…ội trợ gian, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-181-15 | Lê Bá Ly (黎伯驪) | 1-n | 臣従善公綿審奉閱鐵筆㫁定 |  Lời phê Phi…phụng duyệt. - 「Lời phê Phiên ám Thiết bút đoán định.@@Dòng dẫn và phiên âm.」 - 「gáấ š 2 # #% Ả* HM@@Chữ Hán OCR hỏng.」 | Lời phê Tùng Thiện công. | 
 24-181-B2 | Lê Bá Ly (黎伯驪) | BOV |  |  T ty [Ác m … QUYềN 7 215 | Dòng đầu trang. | 
 24-182-01 | Phạm Đốc (范篤) | n-n | 范篤史記范篤永福今永禄土…尊世官陽義侯従封討莫有功 |  PHẠM-ĐỐC ¶ …Mạc có công. | Ghép tiêu đề; chú địa danh trong Hán chép liền. | 
@@ -39,16 +39,15 @@
 24-183-07 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 辰莫敬典屡八寇有僚爲先鋒…十戦所皋功累遷西軍掌府事 |  Lúc ấy, Mạc…ướng-phủ-sự. |  | 
 24-183-08 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 十四年設大舉討莫命有僚領…萬刻日鏖戦與官軍遇于粉上 - 「挑戦移辰」 |  ¶ Năm thứ m…hấẩn-thượng. - 「T ty [Ác ¶ Lử Lá NGỰ-CHẾ VIỆT-SỬ TỒNG-VỊNH 218@@Dòng đầu trang chen trong tên Mậu Hợp.」 | Hán lặp vế khiêu chiến 移辰 trước đoạn Mạc Mậu Hợp; cắt vế không có dịch, cần ảnh trật tự. | Có
 24-183-09 | Nguyễn Hữu Liêu (阮有僚) | 1-n | 有僚先進挑戰移辰卽奮勇大…象突擊一斬賊二大将於陣前 |  Ông Hữu-Liê… trước trận. |  | 
-24-183-10 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 敵大潰敗茂洽單騎渡江走士卒争舟溺死喝水爲之不流 |  Quân địch t…y được nước, - 「hơn nửa@@Phần định lượng bản Việt thêm; Hán chỉ nói tranh thuyền chết đuối.」 | Bản Việt thêm số hơn nửa người chết chìm; cắt riêng phần thêm. | 
-24-183-11 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 官軍乘勝進擊有僚領銳卒直抵昇龍城放灭一連燒 |  Quan quân t…ửa làm hiệu. | Lỗi nghĩa/OCR: Hán 放灭一連燒, Việt phóng lửa làm hiệu, cần ảnh. | Có
+24-183-10 | Nguyễn Hữu Liêu (阮有僚) | n-n | 敵大潰敗茂洽單騎渡江走士…銳卒直抵昇龍城放灭一連燒 | Quân địch t…ửa làm hiệu. | Gộp để không chia câu Việt tại dấu phẩy. Việt thêm định lượng hơn nửa vào cùng việc chết đuối; khác số giữ nguyên và ghi note. Lỗi nghĩa/OCR: Hán 放灭一連燒, Việt phóng lửa làm hiệu, cần ảnh. | Có
 24-183-12 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 城中驚亂 |  Trong thành sợ hoảng. |  | 
 24-183-13 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 茂洽惶怖失措棄城走菩提營 |  Ông Mảu-Hợp…inh ở Bö-đề. |  | 
 24-183-14 | Nguyễn Hữu Liêu (阮有僚) | 1-n | 平旦有僚牧軍回營三軍踴躍大喜軍聲日益大振 |  Sáng sớm, ỏ…ng đại chấn. |  | 
 24-183-15 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 尋復以左軍由柳橋西門直八城内 |  Sau lại, ỏn…g vào thành. |  | 
 24-183-16 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 莫守將敗走官軍回面合攻遂復昇龍 |  Viên trấn-t… Thăng-long. |  | 
-24-183-17 | Nguyễn Hữu Liêu (阮有僚) | 1-n | 十六年論恢復功封輔國功臣陽國公二十年卒 |  ¶ Năm thử m…ơi, Ông mãt, | Giữ hai câu trong đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-183-17 | Nguyễn Hữu Liêu (阮有僚) | 1-n | 十六年論恢復功封輔國功臣陽國公二十年卒 | ¶ Năm thử m…ơi, Ông mãt, | Giữ hai câu trong đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-183-B1 | Nguyễn Hữu Liêu (阮有僚) | BOV |  |  ¶ Thơ uịnh …ận tham đàm. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-183-18 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 少年落魄已非凢奮臂従戎卽…萬盡趁趠趁音骖健音覃走貌 |  ¶ Tạm địch …thảy vỡ tan, | Bài thơ; chú âm cuối bài chép liền trong Hán. | 
+24-183-18 | Nguyễn Hữu Liêu (阮有僚) | 1-1 | 少年落魄已非凢奮臂従戎卽…萬盡趁趠趁音骖健音覃走貌 | ¶ Tạm địch …thảy vỡ tan, | Bài thơ; chú âm cuối bài chép liền trong Hán. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-183-B2 | Nguyễn Hữu Liêu (阮有僚) | BOV |  |  ¶ 2U NU-CHẾ…,VỊNH ku s A | Dòng đầu trang. | 
 24-184-01 | Văn Đình Dận (文廷胤) | 1-n | 文廷胤史記文廷胤香山人黎顯尊景興初鎮山西 |  VĂN-ĐÌNH-DẬ…ỉnh Sơn-tây. | Ghép tiêu đề Việt. | 
 24-184-02 | Văn Đình Dận (文廷胤) | 1-1 | 辰盗賊蜂起鄭楹悉大兵自將…使其將晱音関乘虛直迫珥河 |  Lúc ấy giặc…sóng Nhi-hà. |  | 
@@ -56,9 +55,9 @@
 24-184-04 | Văn Đình Dận (文廷胤) | 1-1 | 胤聞之自山西將本軍晨夜兼…燭勢其下且行且煑熟卽分食 |  Ông Dịn ngh… nhau mà ăn. | Chú âm nghĩa 㸑 鐺 漬 chép liền trong Hán. | 
 24-184-05 | Văn Đình Dận (文廷胤) | 1-1 | 八夜至昇龍 |  Đến Lõi quả… Thăng-long. |  | 
 24-184-06 | Văn Đình Dận (文廷胤) | 1-n | 賊在北岸有舟五百艘將渡河…線香墊之夜于河津絡繹布列 |  Giác dang đ…g và phố xá. | Lỗi nghĩa 黑線香 là hương đen dạng dây, Việt diễn dây bôi nhiên liệu. | 
-24-184-07 | Văn Đình Dận (文廷胤) | 1-1 | 賊望見南岸火點零星以爲援兵大集驚惧道去 |  Giặc thấy ở…sợ trön mặt, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-184-07 | Văn Đình Dận (文廷胤) | 1-1 | 賊望見南岸火點零星以爲援兵大集驚惧道去 | Giặc thấy ở…sợ trön mặt, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-184-B1 | Văn Đình Dận (文廷胤) | BOV |  |  ¶ 1hơ Vịnh …ý hoài nghị, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-184-08 | Văn Đình Dận (文廷胤) | 1-1 | 昇龍無備賊氛彌率旅勤王曰…勢鐺思滅賊燃香揷杖俾懷疑 |  Tạm dịch Th…iặc lui tan, | Bài thơ. | 
+24-184-08 | Văn Đình Dận (文廷胤) | 1-1 | 昇龍無備賊氛彌率旅勤王曰…勢鐺思滅賊燃香揷杖俾懷疑 | Tạm dịch Th…iặc lui tan, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-185-01 | Nguyễn Phan (阮潘) | 1-n | 阮潘史記阮潘弘化人孤貧以…顯尊初従鄭楹討銀茄賊有功 |  ¶ NGUYỄÊN-P…gia có công. | Ghép tiêu đề; V nhầm 顯尊 thành Hiến Tông, giữ nguyên. | 
 24-185-02 | Nguyễn Phan (阮潘) | 1-1 | 二年従官軍討寕舍賊阮蘧破之 |  ¶ Năm thử h…á được giặc. |  | 
 24-185-03 | Nguyễn Phan (阮潘) | 1-1 | 景興中安樂人阮名芳煽亂號…上游依獨尊玉珮二山爲巢穴 |  ¶ Trong niê…m sào huyệt. |  | 
@@ -71,7 +70,7 @@
 24-185-10 | Nguyễn Phan (阮潘) | 1-1 | 朝廷議攻勦率以難視之 |  Triều-đình …là khó khăn. |  | 
 24-185-11 | Nguyễn Phan (阮潘) | 1-1 | 尋以裴世逹爲統領而命潘爲督領調三道兵討之 |  lồi sai ông…uân đi đánh. |  | 
 24-185-12 | Nguyễn Phan (阮潘) | n-1 | 楹聞官軍至倚山爲固堅壁自守潘與世逹縁崖而八至峙外 |  Ông Mật ngh…ến ngoài gò. | Gộp do dấu phẩy nối thế phòng thủ của Duy Mật. | 
-24-185-13 | Nguyễn Phan (阮潘) | 1-1 | 世逹畏縮不敢進潘以計激之乃進兵 |  Thế.Đạt sợ …ồi tấn binh. |  | 
+24-185-13 | Nguyễn Phan (阮潘) | 1-1 | 世逹畏縮不敢進潘以計激之乃進兵 | Thế.Đạt sợ …ồi tấn binh. | Hán 乃進兵 sau kích Bùi Thế Đạt, Việt không nêu lại chủ thể tiến binh; giữ cách diễn dịch. |
 24-185-14 | Nguyễn Phan (阮潘) | 1-1 | 樒遂潰敗縱火自焚死 |  Ông Mật bị … thiêu chết. |  | 
 24-185-15 | Nguyễn Phan (阮潘) | 1-1 | 以功進太宰 |  Ông Phan có…hức Thái-tê. |  | 
 24-185-B1 | Nguyễn Phan (阮潘) | BOV |  |  Thơ Vịnh Ng…c bằng kiên, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 

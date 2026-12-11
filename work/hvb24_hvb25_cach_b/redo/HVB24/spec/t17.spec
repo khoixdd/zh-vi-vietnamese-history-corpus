@@ -19,10 +19,10 @@
 24-084-B1 | Trần Quốc Toản (陳國瓚) | BOV |  | Thơ vinh Trần-quốc-Toắn…toái cam». (209) | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-084-06 | Trần Quốc Toản (陳國瓚) | 1-1 | 六字旗開…碎柑 | Tạm dịch:…hẹn kÙ công › | Bài thơ. |
 24-084-B2 | Trần Quốc Toản (陳國瓚) | BOV |  | (202) Bài thơ này…vô củng). | Chú thích (202). |
-24-085-01 | Trần Quốc Chân (陳國瑱) | 1-n | 陳國瑱史記…拜八内平章 | TRẦN QUỐC-CHÂN .…Nhập-Nội Bình-Chương. ~ TruEo Sử-ký=>Theo Sử-ký | Ghép tiêu đề Việt. |
+24-085-01 | Trần Quốc Chân (陳國瑱) | 1-n | 陳國瑱史記…拜八内平章 | TRẦN QUỐC-CHÂN .…Nhập-Nội Bình-Chương. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ TruEo Sử-ký=>Theo Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-085-02 | Trần Quốc Chân (陳國瑱) | 1-1 | 興隆二十年從征占城有功 | Năm thứ hai muươi…công trạng. |  |
 24-085-03 | Trần Quốc Chân (陳國瑱) | 1-1 | 英尊以明尊爲托…爲明尊妃 | Vua Trần Anh-Tòong…vợ Minh. Tông. |  |
-24-085-04 | Trần Quốc Chân (陳國瑱) | 1-n | 英尊寝疾…無所嫌間也 | [Jở 18-b] Khi Anh.Tòng…dè dặt gì với nhau, ~ [Jở 18-b] =>;[tờ!9-a]=> |  |
+24-085-04 | Trần Quốc Chân (陳國瑱) | 1-n | 英尊寝疾…無所嫌間也 | [Jở 18-b] Khi Anh.Tòng…dè dặt gì với nhau, ~ [Jở 18-b] =>;[tờ!9-a]=> | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-085-05 | Trần Quốc Chân (陳國瑱) | 1-1 | 明尊開泰元年…檢校太尉 | Năm đầu niên hiệu Khai-thái…Thái-Úy. |  |
 24-085-06 | Trần Quốc Chân (陳國瑱) | 1-n | 明尊在位十有五年…使之自盡 | Minh.Tông làm vua…Quốc-Chân phải chết. |  |
 24-085-07 | Trần Quốc Chân (陳國瑱) | n-n | 皇后以衣漬水…文憲䧏爲庶人 | Hoàng-Hậu phải lấy áo…thường dân. |  |
@@ -30,12 +30,12 @@
 24-085-B1 | Trần Quốc Chân (陳國瑱) | BOV |  | Thơ vinh Trần-quốc-Chân…ngẫu nhĩ tùu ›. l | Dòng dẫn, "Nguyên văn", phiên âm, chú thích (203). |
 24-085-09 | Trần Quốc Chân (陳國瑱) | 1-1 | 早建東朝…偶爾隨 | Tạm dịch:…chuuên khú kù ». | Bài thơ. |
 24-085-B2 | Trần Quốc Chân (陳國瑱) | BOV |  | (204) Bảnh-Việt…(Hán Cao-Tö | Chú thích (204). |
-24-086-01 | Trần Nguyên Đán (陳元旦) | 1-n | 陳元旦史記本紀…國上侯 | ta TRẤN NGUYÊN - ĐÁN…quốc-thượng Hầu. ~ ta TRẤN=>TRẦN;Tu 1O Sử-ký=>Theo Sử-ký | Ghép tiêu đề Việt. |
+24-086-01 | Trần Nguyên Đán (陳元旦) | 1-n | 陳元旦史記本紀…國上侯 | ta TRẤN NGUYÊN - ĐÁN…quốc-thượng Hầu. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ ta TRẤN=>TRẦN, Tu 1O Sử-ký=>Theo Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-086-02 | Trần Nguyên Đán (陳元旦) | 1-n | 楊日禮之亂…兼知廣威軍事 | khi Dương-Nhật-LỄ…Quảng-oai quân sự. |  |
 24-086-03 | Trần Nguyên Đán (陳元旦) | 1-n | 廢帝昌符中…遂詣老歸崑山 | lờ 20-2] Khoảng niên hiệu…tại Côn-Sơn. ~ lờ 20-2] => |  |
 24-086-04 | Trần Nguyên Đán (陳元旦) | 1-n | 寄僚友詩…諫書稀 | Trong bài thơ gởi…phải tróng cho tường ». - 「CHẾ “2…hụ ›. :」 | Bỏ chữ Hán in và phiên âm hai câu thơ. |
 24-086-05 | Trần Nguyên Đán (陳元旦) | 1-n | 藝尊嘗幸其第…臣雖死且不朽 | Vua Nghệ - Tòng thường tới…với có cây ». |  |
-24-086-06 | Trần Nguyên Đán (陳元旦) | 1-n | 嘗作十禽詩…托順尊於季犛也 | Ông có làm bài thơ Thập Cam…cho Hö Qui-l,y, - 「m : tỷ…liên ái phủ ? »」 |  |
+24-086-06 | Trần Nguyên Đán (陳元旦) | 1-n | 嘗作十禽詩…托順尊於季犛也 | Ông có làm bài thơ Thập Cam…cho Hö Qui-l,y, - 「m : tỷ…liên ái phủ ? »」 | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-086-07 | Trần Nguyên Đán (陳元旦) | 1-1 | 顺尊光㤗三年卒 | Năm thứ ba hiệu Quang-Thái…Nguyên-Đán mất. |  |
 24-086-08 | Trần Nguyên Đán (陳元旦) | 1-1 | 子夢與叔瑗…圖免後患 | Có ba người con…tránh hậu hoạn. |  |
 24-086-09 | Trần Nguyên Đán (陳元旦) | 1-n | 季犛以尊室女…其子孫皆免患 | Sau đó Qui-L,y…4ai họa. |  |
@@ -51,7 +51,7 @@
 24-087-06 | Trần Ngạc (陳頠) | 1-n | 廢帝與颊謀曰…是爲順尊 | [lờ 22-a] Phế-Đế cùng…tức là Thuận-Tòng. |  |
 24-087-07 | Trần Ngạc (陳頠) | 1-n | 靈德旣廢…封頰爲大王 | [7 22-b] Sau khi Linh-Đức…tước Đại-Vương. ~ [7 22-b] => |  |
 24-087-08 | Trần Ngạc (陳頠) | 1-n | 後頰與季犛有隙…降頰爲愍王 | Nhưng rồi sau đó…Mẫn-Vương. |  |
-24-087-09 | Trần Ngạc (陳頠) | 1-n | 上皇尋悔悟…仁烈惧自殺 | Cho đến khi Thượng-hoàng…tự sát chết, |  |
+24-087-09 | Trần Ngạc (陳頠) | 1-n | 上皇尋悔悟…仁烈惧自殺 | Cho đến khi Thượng-hoàng…tự sát chết, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-087-B1 | Trần Ngạc (陳頠) | BOV |  | Thơ vinh Trần.Ngac…nhất từ tri. | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-087-10 | Trần Ngạc (陳頠) | 1-1 | 人位惟艱…一死遲 | Tạm dịch:…xuống chậm giờ ». m ~ giờ ». m=>giờ ». | Bài thơ. |
 24-088-01 | Lê Khôi (黎魁) | 1-n | 黎魁史記…黎太祖兄子 | LÊ-KHÔI…vua Lê Thái-Tô. ~ [ƯVờ 25-a] => | Ghép tiêu đề Việt. |
@@ -59,7 +59,7 @@
 24-088-03 | Lê Khôi (黎魁) | 1-n | 太祖自藍山…擒之 | Khi Lê Thái-Tòô xuất phát…Xương-ulang. |  |
 24-088-04 | Lê Khôi (黎魁) | 1-n | 顺天初以功…尋陞司馬 | Năm đầu niên hiệu Thuận.Thiên…thăng Tư-Mã. |  |
 24-088-05 | Lê Khôi (黎魁) | 1-n | 三年太祖以化州…乃命就镇 | [Zờ 25-5] Ba năm sau…trấn nhậm tại đó. ~ [Zờ 25-5] => |  |
-24-088-06 | Lê Khôi (黎魁) | n-n | 旣至州…往往陶公安否 | Tới nơi trấn nhậm…bình yên không? |  |
+24-088-06 | Lê Khôi (黎魁) | n-n | 旣至州…往往陶公安否 | Tới nơi trấn nhậm…bình yên không? - 「bọc hành và@@Việt thêm việc học hành ngoài vế nông tang.」 | Tự kiểm: cắt vế Việt thêm, đã lưu _bo. Việt thêm việc học hành ngoài vế nông tang. 遣歸 (cho về) bị Việt diễn định cư ở vùng an ninh; giữ nguyên lỗi nghĩa. |
 24-088-07 | Lê Khôi (黎魁) | 1-n | 尋以太原石林賊…以歸 | Khi tại vùng Thái- nguyên…về Kinh đò. |  |
 24-088-08 | Lê Khôi (黎魁) | 1-1 | 順天六年…公瑾投通 | Năm thứ sáu niên hiệu Thuận-Thiên…(> ở 3$ &) |  |
 24-088-09 | Lê Khôi (黎魁) | n-n | 大尊紹平四年…知人安府事 | [Jờ 24-a] Năm thứ tư…Tri-phủ Nghệ-An (206). |  |

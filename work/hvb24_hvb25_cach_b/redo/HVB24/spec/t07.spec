@@ -1,4 +1,4 @@
-24-026-01 | Lý Thái Tông (李太宗) | 1-n | 太尊史記本紀…大租長子 | [Tờ 25-4] VUA LÝ THÁI-TÔNG (s2)…con dầu lòng của vua lý Thái-Tô. ~ [Tờ 25-4] =>;S( CIH Sứ-ký=>Sách Sử-ký | Ghép tiêu đề Việt. |
+24-026-01 | Lý Thái Tông (李太宗) | 1-n | 太尊史記本紀…大租長子 | [Tờ 25-4] VUA LÝ THÁI-TÔNG (s2)…con dầu lòng của vua lý Thái-Tô. ~ [Tờ 25-4] => | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ S( CIH Sứ-ký=>Sách Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-026-02 | Lý Thái Tông (李太宗) | 1-1 | 太祖得國…立爲上太子 | Nau khi Lý Thái- Tô…lloàng-Thái-Tử. |  |
 24-026-03 | Lý Thái Tông (李太宗) | n-n | 太祖崩…乃卽位 | Đến khi Lý Thái-VÒ mất…tức Lý Thái-Tông. |  |
 24-026-04 | Lý Thái Tông (李太宗) | n-n | 在位二十七年…帝皆平之 | Ngài ở ngôi được 27 năm…dẹp vên được cả. |  |
@@ -12,7 +12,7 @@
 24-027-02 | Lý Thánh Tông (李聖宗) | 1-1 | 在位十七年 | Đế trị vì được 27 năm. | Hán 十七年, Việt "27 năm" (cần xem ảnh). | Có
 24-027-03 | Lý Thánh Tông (李聖宗) | 1-1 | 帝誠心愛民 | Vua Lý-Thánh-Tông thật lòng yêu-thương nhân-dân. |  |
 24-027-04 | Lý Thánh Tông (李聖宗) | 1-n | 一日大寒…日二次給之 | Một hôm, nhân gặp ngày đại-hàn…mỗi ngày hai lần. |  |
-24-027-05 | Lý Thánh Tông (李聖宗) | 1-n | 李氏荣尚浮屠…高數十大 | Họ Iý vốn sùng-thượng…cao mấy mươi lrượng. - 「xi “…Lễ! n」 ~ 12 Na s tầng=>12 tầng |  |
+24-027-05 | Lý Thánh Tông (李聖宗) | 1-n | 李氏荣尚浮屠…高數十大 | Họ Iý vốn sùng-thượng…cao mấy mươi lrượng. - 「xi “…Lễ! n」 | Rà nguyên văn: bỏ phép sửa OCR cũ 12 Na s tầng=>12 tầng; giữ chữ trong luồng, cần ảnh. | Có
 24-027-06 | Lý Thánh Tông (李聖宗) | 1-1 | 初帝年四十…祈嗣 | lrước lúc ấy…con nối dọi). |  |
 24-027-07 | Lý Thánh Tông (李聖宗) | 1-1 | 車駕所遇觀者載道 | Ngự giả dĩ tới đâu…đứng dây đường. |  |
 24-027-08 | Lý Thánh Tông (李聖宗) | 1-1 | 至上磊黯鄉…倚立蘭草中 | Khi đến làng Thô-lỗi…đám có lan. |  |
@@ -27,8 +27,8 @@
 24-027-17 | Lý Thánh Tông (李聖宗) | 1-1 | 帝幼不能辨…殉于聖尊陵 | Vua Lý Nhân.Tông lúc đó…Lý Thánh-Tôn. |  |
 24-027-B1 | Lý Thánh Tông (李聖宗) | BOV |  | lhơ vinh Lý Thánh-Tôn…bị thuu tu 5. | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-027-18 | Lý Thánh Tông (李聖宗) | 1-1 | 狐裘獸炭…爲誰修 | Tạm dịch :…uì ai tu ? 5 | Bài thơ. |
-24-027-19 | Lý Thánh Tông (李聖宗) | n-n | 従善公綿密奉閲…造語明快 | „ Phê-bình bài thơ trên:…Nguyễn-tư-Giản phụng duyệt. ~ .„P^ => | Lời bình. |
-24-028-01 | Lý Nhân Tông (李仁宗) | 1-n | 仁尊史記本紀…聖尊長子 | VUA LÝ NHÂN-TÔNG (7)…vua Lý Thánh-Tông. ~ ĐácH=>Sách | Ghép tiêu đề Việt. |
+24-027-19 | Lý Thánh Tông (李聖宗) | n-n | 従善公綿密奉閲…造語明快 | „ Phê-bình bài thơ trên:…Nguyễn-tư-Giản phụng duyệt. | Lời bình. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Hai lời bình và hai dòng ký đúng phạm vi. Việt cuối lời bình Nguyễn Tư Giản hỏng chữ thành :+:; cần ảnh, không đoán. Rà nguyên văn: bỏ phép sửa OCR cũ .„P^ =>; giữ chữ trong luồng, cần ảnh. | Có
+24-028-01 | Lý Nhân Tông (李仁宗) | 1-n | 仁尊史記本紀…聖尊長子 | VUA LÝ NHÂN-TÔNG (7)…vua Lý Thánh-Tông. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ ĐácH=>Sách; giữ chữ trong luồng, cần ảnh. | Có
 24-028-02 | Lý Nhân Tông (李仁宗) | 1-1 | 在位五十六年 | Ngài trị vì được 56 năm. |  |
 24-028-03 | Lý Nhân Tông (李仁宗) | n-n | 北却宋師…爲盛德之累耳 | Về phương Bắc…trả đất cho nước ta. | Chú thích nhỏ trong bản Hán (chiến sự với Tống, Chiêm Thành) chép liền trong file; bản dịch để thành các đoạn sau. |
 24-028-X1 | Lý Nhân Tông (李仁宗) | BO | 齠齓都音…始投吉尚胡乱 |  | Chú âm, giải nghĩa chữ 齠齓 (ghi nhỏ), bản dịch không dịch (chỉ có chú thích riêng của người dịch). |
@@ -36,7 +36,7 @@
 24-028-04 | Lý Nhân Tông (李仁宗) | 1-1 | 膺圖曆數…洗上陽 | Tạm dịch :…rửa Thượng-dương. | Bài thơ. |
 24-028-05 | Lý Nhân Tông (李仁宗) | 1-n | 帝幸霪浮…欲行纂武也 | (59) Lúc vua Lý Nhân-Tông…cướp ngòi) vậy. ~ [tờ 29.b] => | Lời chú của bản Hán về điển 洮江; bản dịch đặt thành chú thích (59). |
 24-028-B2 | Lý Nhân Tông (李仁宗) | BOV |  | (68) Răng sữa…sạch tội lỗi. : | Chú thích (58), (59) của người dịch. |
-24-029-01 | Lý Thần Tông (李神宗) | 1-n | 神尊史記本紀…荣賢侯之子 | VUA LÝ THẦN-TÔNG (6o)…Sùng-hiền-Hiãu. ~ SỐ CH=>SÁCH | Ghép tiêu đề Việt. |
+24-029-01 | Lý Thần Tông (李神宗) | 1-n | 神尊史記本紀…荣賢侯之子 | VUA LÝ THẦN-TÔNG (6o)…Sùng-hiền-Hiãu. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ SỐ CH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-029-02 | Lý Thần Tông (李神宗) | 1-1 | 初荣賢侯未有子…祈嗣事 | Trước kia, khi Sủng-hiền-Hầu…việc cầu tự. |  |
 24-029-03 | Lý Thần Tông (李神宗) | n-n | 道行日他日…產難 | Từ-đạo-Hành nói:…nhưng khó sanh. |  |
 24-029-04 | Lý Thần Tông (李神宗) | 1-n | 侯追念道行之言…尸觧而逝 | Hầu ấy nhớ lại…mà đi luôn. |  |
@@ -57,7 +57,7 @@
 24-029-B1 | Lý Thần Tông (李神宗) | BOV |  | Thơ vịnh Lý Thần-Tòông…khúc búi đình ›. | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-029-18 | Lý Thần Tông (李神宗) | 1-1 | 得鹿臣諛…曲筆停 | Tạm dịch:…bút cong đình». | Bài thơ. |
 24-029-B2 | Lý Thần Tông (李神宗) | BOV |  | (61) Đắc lộc thần du…mà được thăng quan. | Chú thích (61). |
-24-030-01 | Lý Anh Tông (李英宗) | 1-n | 英尊史記本紀…紹明兵初元也 | VUA LÝ ANH.TÔNG (62)…niên hiệu đầu tiên của Ngài. ~ vi Sử-ký=>Sử-ký | Ghép tiêu đề Việt. |
+24-030-01 | Lý Anh Tông (李英宗) | 1-n | 英尊史記本紀…紹明兵初元也 | VUA LÝ ANH.TÔNG (62)…niên hiệu đầu tiên của Ngài. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ vi Sử-ký=>Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-030-02 | Lý Anh Tông (李英宗) | 1-1 | 初嗣位年方三崴…太尉杜英武 | Lúc lèn nối ngôi…Đỗ-anh-Võ (63). |  |
 24-030-03 | Lý Anh Tông (李英宗) | 1-n | 英武與黎太后…莫敢言者 | Đỗ.anh-Vö cùng…năng gì cả. |  |
 24-030-04 | Lý Anh Tông (李英宗) | 1-1 | 帝以武帶誉…配田兒 | Đế nghe bọn Võ-Đái…trại Điền-nhi. |  |
@@ -69,14 +69,14 @@
 24-030-09 | Lý Anh Tông (李英宗) | n-n | 及蒙英武死…奉貢不缺 | Đến khi Đô-anh-Võ chết…đầy đủ như trước. |  |
 24-030-B2 | Lý Anh Tông (李英宗) | BOV |  | Thơ vinh Lý-Anh-Tông…Thái-úu sinh », | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-030-10 | Lý Anh Tông (李英宗) | 1-1 | 納叛容姦…太尉生 | Tạm dịch:…Úu khác sinh » | Bài thơ. |
-24-030-11 | Lý Anh Tông (李英宗) | 1-1 | 従善公綿審奉閲確當 | oOo Phê-bình bài thơ trên:…Miên-Thầm phụng duyệt. | Lời bình (bản dịch diễn rộng hai chữ 確當). |
-24-031-01 | Lý Cao Tông (李高宗) | 1-n | 高尊史記本紀…英尊次子 | VUA LÝ CAO-TÔNG (64)…vua Lý Ảnh-Tông. ~ S ÁCH=>SÁCH | Ghép tiêu đề Việt. |
+24-030-11 | Lý Anh Tông (李英宗) | 1-1 | 従善公綿審奉閲確當 | oOo Phê-bình bài thơ trên:…Miên-Thầm phụng duyệt. - 「lời văn hồi-hoàn (nói đi rồi lượn quanh trở lại), đối chiếu và hướng-ứng với nhau@@Hán chỉ bình 確當; cắt nhận định Việt thêm về lời hồi hoàn/đối chiếu/hướng ứng, giữ xác đáng và người phụng duyệt.」 | Hán chỉ bình 確當; cắt nhận định Việt thêm về lời hồi hoàn/đối chiếu/hướng ứng, giữ xác đáng và người phụng duyệt. |
+24-031-01 | Lý Cao Tông (李高宗) | 1-n | 高尊史記本紀…英尊次子 | VUA LÝ CAO-TÔNG (64)…vua Lý Ảnh-Tông. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ S ÁCH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-031-02 | Lý Cao Tông (李高宗) | n-n | 年二歲辰…乃大笑 | Nhi Đế mới lên 2 tuôi…Đế bèn cười lớn. |  |
 24-031-03 | Lý Cao Tông (李高宗) | 1-1 | 英尊遂立爲嗣 | Vua Lý Anh-Tòng mới sách-lập…Tự-(uân. |  |
 24-031-04 | Lý Cao Tông (李高宗) | 1-1 | 在位三十五年 | Lý Cao.,Tông ở ngòi được 35 năm. |  |
 24-031-05 | Lý Cao Tông (李高宗) | n-n | 帝營造不息…敗七之兆 | Trong thời.gian tại vị…của nhà Lý vậy. |  |
 24-031-06 | Lý Cao Tông (李高宗) | 1-n | 末年廓卜等…迎還 | Đến mấy năm sau…về chốn kinh-đô. |  |
-24-031-07 | Lý Cao Tông (李高宗) | 1-1 | 陳氏代李寔基於此 | Đến sau, họ Trần…tử đây vậy, |  |
+24-031-07 | Lý Cao Tông (李高宗) | 1-1 | 陳氏代李寔基於此 | Đến sau, họ Trần…tử đây vậy, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-031-B1 | Lý Cao Tông (李高宗) | BOV |  | lhơ Hán.văn vinh Lý Cao-Tông…thủu bất lưu». | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-031-08 | Lý Cao Tông (李高宗) | 1-1 | 襁褓悲嚬…水不流 | Tạm dịch:…nước chủu trôi ». | Bài thơ. |
 24-031-09 | Lý Cao Tông (李高宗) | n-n | 意盡而詞不盡…阮思僴奉閲 | oOo ¶ Phê-bình bài thơ trên:…Nguyễn-tư-Giản phụng duyệt. | Lời bình. |

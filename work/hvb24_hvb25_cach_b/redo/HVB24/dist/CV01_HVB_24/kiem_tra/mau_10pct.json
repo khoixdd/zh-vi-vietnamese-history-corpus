@@ -1,0 +1,6 @@
+{
+  "seed": 20261211,
+  "tong_goc": 3222,
+  "n": 323,
+  "quy_tac": "ceil(10%); random.Random(seed).sample; giữ nguyên mẫu và ảnh chụp văn bản trước sửa"
+}

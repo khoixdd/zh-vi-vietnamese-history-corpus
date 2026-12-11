@@ -4,7 +4,7 @@
 24-222-02 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 安生王在太尊辰太尊聽守度計奪其妻順夫公主 |  ¶ An-Sinh-V…n Công-chúa. | Khác tên Thuận Thiên với luồng Hán 順夫; giữ nguyên. | 
 24-222-03 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 遂生嫌隙心懷鞅軟將終嘱國…下吾死不瞑目國峻不以爲然 |  Do đó sinh … đó là phải. |  | 
 24-222-04 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 及天下板蕩軍國之柄自巳出 |  Kịp lúc thi…y Quốc Tuần. |  | 
-24-222-05 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-n | 一曰以父言佯問其次子國顙…罪日亂臣出於不孝子欲殺之 |  Một hôm Ông… Quốu, Tầng, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-222-05 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-n | 一曰以父言佯問其次子國顙…罪日亂臣出於不孝子欲殺之 | Một hôm Ông… Quốu, Tầng, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-222-06 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-n | 紹寳中元入八宼聖尊辰爲上…追襲之元兵大潰秋其將李恒 |  ¶ Ỗ tu Í Ác…ằng bị giết. - 「Ỗ tu Í Ác: 4H HO ¶ 130 NGƯ CHẾ VIỆT-SỬ TỒNG-VỊNH@@Dòng đầu trang chen giữa hai đoạn.」 | Giữ liền lời hỏi hàng, đáp, hội quân vì dấu phẩy nối. | 
 24-222-07 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 重興二年元復舉大八寇 |  ¶ Năm Trùng…ành nước ta. |  | 
 24-222-08 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 帝召公問計公曰今年賊閑葢…先令植樁于白藤江蔽草其上 |  Vua vời ông… có phủ kín. | Chú 葢言易也 chép liền trong Hán; Việt có giải đại ý dễ thắng. | 
@@ -19,23 +19,23 @@
 24-222-17 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 没後贈興道大玉 |  Sau khi mất…o-Đại-Vương. |  | 
 24-222-18 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 至靈萬刼有祠禱之輒應每有警总致告其祠匣劔鳴必大㨿 |  Tại Chỉ Lin…c đại thắng. |  | 
 24-222-B2 | Chiếc gậy Hưng Đạo Vương (興道王杖) | BOV |  |  ¶ Vịnh Hing…ng hiếu đàn, | Dòng dẫn, chữ Hán OCR hỏng, phiên âm và dòng đầu trang. | 
-24-222-19 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 杖下有錞危不如無錞安頭可…骨肉两無間幹父之蠱忠孝殚 |  Tạm địch : …àng vẹn hai, | Bài thơ, giữ cả tám câu lục bát dịch sáu câu Hán. | 
+24-222-19 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 杖下有錞危不如無錞安頭可…骨肉两無間幹父之蠱忠孝殚 | Tạm địch : …àng vẹn hai, | Bài thơ, giữ cả tám câu lục bát dịch sáu câu Hán. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-222-20 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-n | 興道不従亂命大學問犬見識…特筆尤超臣従善公綿蕃奉閱 |  ¶ Lời phê b…phụng duyệt. | Lời bình Tùng Thiện công; chữ ký Hán 綿蕃 khác Việt Miên Thầm, giữ nguyên. | 
-24-222-21 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 深得風人之遺臣范富庶臣潘廷評臣阮有立臣陳文係奉閱 |  ¶ Rất hợp v…Phụng duyệt, | Lời bình Phạm Phú Thứ và đồng duyệt. | 
+24-222-21 | Chiếc gậy Hưng Đạo Vương (興道王杖) | 1-1 | 深得風人之遺臣范富庶臣潘廷評臣阮有立臣陳文係奉閱 | ¶ Rất hợp v…Phụng duyệt, | Lời bình Phạm Phú Thứ và đồng duyệt. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-223-01 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-n | 國公洗上相陳光啟太尊次子爲人聰明有學識 |  ¶ ỐC CÔNG T…có học thức. ~ ỐC CÔNG TẢ QUỐC=>QUỐC | Ghép tiêu đề; bỏ mẩu tiêu đề OCR lặp trước tiêu đề chính. | 
 24-223-02 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-n | 聖尊拜相國仁尊朝進位上相 |  Vua Thánh-l…hượng Tướng. |  | 
-24-223-03 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 紹寳間元人唆都八寇將兵禦…子闗太平湏致力萬古此江山 |  Khoảng niên…thu lâu dài, - 「Nguuên băn…Vạu cô thử giaug sau@@Chữ Hán OCR hỏng và phiên âm bài thơ trích.」 | Giữ trọn bài thơ trích trong truyện. | 
+24-223-03 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 紹寳間元人唆都八寇將兵禦…子闗太平湏致力萬古此江山 | Khoảng niên…thu lâu dài, - 「Nguuên băn…Vạu cô thử giaug sau@@Chữ Hán OCR hỏng và phiên âm bài thơ trích.」 | Giữ trọn bài thơ trích trong truyện. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-223-04 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 尋進太師昭明大王 |  ¶ Sau dược …h Đại Vương. |  | 
 24-223-05 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 初與興道王國峻不協 |  Đương sơ ôn…ng hòa hiệp. |  | 
 24-223-06 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 一日與道王自萬刼來光啟下…沐嘗戲光啟身體汚垢請落之 |  ¶ Một hôm H… lắm rửa hộ. |  | 
 24-223-07 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-n | 乃解光啟衣以清水香澡洗曰…相光啟亦曰今日得國公洗浴 |  Nói rồi bèn…ắm lội cho». |  | 
-24-223-08 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 自此情好愈篤舟為將相夾輔王室二公爲稱首 |  Từ đấy tình…u triều vậy, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-223-08 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 自此情好愈篤舟為將相夾輔王室二公爲稱首 | Từ đấy tình…u triều vậy, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-223-09 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 英尊世光啟五年十餘卒 |  ¶ lưới triề…m mươi tuổi. | Hán 五年十餘 nghi đảo chữ OCR tuổi, cần ảnh. | Có
 24-223-10 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 光啟嗜學能詩有樂道集行于世子文肅王道載亦以文學名 |  Ông là ngườ… về văn.học. |  | 
 24-223-B1 | Quốc công tắm rửa Thượng tướng (國公洗上相) | BOV |  |  ¶ Vịnh quốc…ự bạ kỳ ngụ, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-223-11 | Quốc công tắm rửa Thượng tướng (國公洗上相) | 1-1 | 洗上相非洗軀平昔久不協一…俱胡爲胡乎喪名偾事何其愚 |  ¶ Tạm dịch …o. lạ lùng ? | Bài thơ dài giữ trọn; lời giải thích ngắn trong ngoặc giữ nguyên. | 
 24-223-B2 | Quốc công tắm rửa Thượng tướng (國公洗上相) | BOV |  |  ¶ (1) Đội g…y 5n vi bạn. | Chú thích (1) về Lạn Tương Như, Liêm Pha, phụ kinh vẫn cảnh; không thuộc bản dịch bài thơ. | 
-24-224-01 | Người đội biểu nhà vua (官家捧檄表人) | 1-n | 官家捧檄表人饭汝諧嘉福長…師徧觀宮殿英尊劇醉久不覺 |  ¶ ” ss NGƯỜ… biết gì cã. ~ ” ss NGƯỜI=>NGƯỜI | Ghép tiêu đề; Hán tên Đoàn Nhữ Hài bị chữ 饭 trong luồng, cần ảnh. | Có
+24-224-01 | Người đội biểu nhà vua (官家捧檄表人) | 1-n | 官家捧檄表人饭汝諧嘉福長…師徧觀宮殿英尊劇醉久不覺 | ¶ ” ss NGƯỜ… biết gì cã. ~ ss NGƯỜI=>NGƯỜI | Ghép tiêu đề; Hán tên Đoàn Nhữ Hài bị chữ 饭 trong luồng, cần ảnh. | Có
 24-224-02 | Người đội biểu nhà vua (官家捧檄表人) | 1-1 | 上皇怒駕回天長詔百官俱至天長府㸃集 |  ¶ Thượng Ho…hiên Trường. |  | 
 24-224-03 | Người đội biểu nhà vua (官家捧檄表人) | 1-1 | 英宗醒覺大惧直趨殿外遏資…汝諧對曰臣以習學誤在此耳 |  ¶ Đến khi v…n đây vậy ». |  | 
 24-224-04 | Người đội biểu nhà vua (官家捧檄表人) | 1-n | 遂引汝諸八曰頃者朕爲酒困…尊遂與汝諧偕往天長府謝罪 |  Nhà Văn bên…ên Trường tạ | Giữ trọn chuỗi dặn soạn biểu; câu Việt đứt sau chữ tạ, không tự điền. | Có

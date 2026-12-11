@@ -16,13 +16,13 @@
 24-193-16 | Hồ Quý Ly (胡季犛) | 1-1 | 季犛譖于上皇藝尊 |  Qui Ly gièm…(Nghệ Tông). |  | 
 24-193-17 | Hồ Quý Ly (胡季犛) | 1-1 | 遂被廢 |  Vua bị phế. |  | 
 24-193-18 | Hồ Quý Ly (胡季犛) | 1-n | 順尊立尚㓜上皇命季犛輔之…順尊后國家行大政悉以委之 |  Thuận ¶ (lờ…ều giao cho. | Gộp vì Việt nối bằng dấu phẩy sau bốn phụ đồ. | 
-24-193-19 | Hồ Quý Ly (胡季犛) | 1-1 | 上皇嘗夢見睿尊嶺軍來誦詩…巳定與亡事不在前頭在後頭 |  ¶ Thượng Ho…, ở hậu đầu, | Thơ vua mộng thấy, giữ trọn bài. | 
+24-193-19 | Hồ Quý Ly (胡季犛) | 1-1 | 上皇嘗夢見睿尊嶺軍來誦詩…巳定與亡事不在前頭在後頭 | ¶ Thượng Ho…, ở hậu đầu, | Thơ vua mộng thấy, giữ trọn bài. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-193-20 | Hồ Quý Ly (胡季犛) | 1-n | 上皇自柝其字赤觜季犛也白…季犛免冠謝誓以不敢有異圗 |  ¶ (Tờ 9 b) …m có ý khác. | Giữ trọn diễn giải chiết tự và lời nói nối dấu phẩy. | 
 24-193-21 | Hồ Quý Ly (胡季犛) | 1-n | 蓺台尊崩季犛自爲八内輔政…音義太子甫三嵗受禅不能拜 - 「經查未詳音義」 |  ¶ Nghệ Tông…hưa biết lẻ. | Chú tên thái tử 案經查未詳音義: Hán ghi chưa rõ âm nghĩa, Việt chỉ phiên Án; ghi riêng phần chú. | 
 24-193-22 | Hồ Quý Ly (胡季犛) | 1-1 | 季犛自称輔政太師欽德興烈大王 |  Quí Ly tự x…t Dại Vương. |  | 
 24-193-23 | Hồ Quý Ly (胡季犛) | n-1 | 二年弑順尊於玉清觀自称國…位及刼尊室大臣三上表勸進 |  Năm thứ hai…n nhận ngói. | Gộp vì dấu phẩy nối sự kiện năm thứ hai và thứ ba. | 
 24-193-24 | Hồ Quý Ly (胡季犛) | n-1 | 僞辞曰八地有期将何面目見…虞改姓胡尋廢少帝爲保寕王 |  Lại còn giả… Ninh Vương. | Gộp vì Việt nối sau lời giả từ chối; giữ trọn lời nói. | 
-24-193-25 | Hồ Quý Ly (胡季犛) | 1-1 | 僭位一年以位與其子漢蒼自称上皇同咱政 |  Tiếm ngồi đ…i việc nước, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-193-25 | Hồ Quý Ly (胡季犛) | 1-1 | 僭位一年以位與其子漢蒼自称上皇同咱政 | Tiếm ngồi đ…i việc nước, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-193-B1 | Hồ Quý Ly (胡季犛) | BOV |  |  ¶ Thơ uịnh …ến Bắc quản. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-193-26 | Hồ Quý Ly (胡季犛) | 1-1 | 四輔圖成墨尚新蒲黄異服巳…臨泉下逢陳主亦燕京見北居 |  ¶ Tụm dịch.…ại Yên Kinh. | Bài thơ; chữ Hán câu cuối Bắc cư nghi OCR sai, giữ nguyên và cần ảnh. | Có
 24-194-01 | Hồ Hán Thương (胡漢蒼) | 1-n | 胡漢蒼史記胡漢蒼初名火季…明尊之女季犛篡位立爲太子 |  ¶ HỒ-HÁN TH…làm Thái Tử. | Ghép tiêu đề Việt. | 
@@ -46,7 +46,7 @@
 24-195-05 | Mạc Đăng Dung (莫登庸) | n-1 | 尋遷天武衞指揮使進武川伯…命鎮守山南加封副將左都督 |  Rồi đồi san…g Tả Đô Đốc. | Gộp do dấu phẩy nối sau Vũ Xuyên bá. | 
 24-195-06 | Mạc Đăng Dung (莫登庸) | 1-1 | 登庸内藏奸詐而外示樸直以沽名譽 |  Đăng Dung t… tiếng khen. |  | 
 24-195-07 | Mạc Đăng Dung (莫登庸) | 1-1 | 紹國公黎廣義以降賊爲鎮將…執登庸土表諫其不忠請誅之 |  Có Thiệu Qu…g, xin giết. |  | 
-24-195-08 | Mạc Đăng Dung (莫登庸) | n-1 | 辰鐵山伯陳眞既平賊嵩威權…民女結爲黨援昭尊以讒殺真 |  Khi đó, Thi…, giết Chân. | Gộp do dấu phẩy; tên con gái Trần Chân 眞民女 có chữ hỏng, giữ nguyên. | Có
+24-195-08 | Mạc Đăng Dung (莫登庸) | n-1 | 辰鐵山伯陳眞既平賊嵩威權…民女結爲黨援昭尊以讒殺真 | Khi đó, Thi…, giết Chân. | Gộp do dấu phẩy; tên con gái Trần Chân 眞民女 có chữ hỏng, giữ nguyên. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đã đối chiếu toàn bộ hai vế trên luồng chữ; sự kiện, lời nói hoặc toàn bài thơ cùng phạm vi; không phát hiện vế thêm/lược hay ghép sai. | Có
 24-195-09 | Mạc Đăng Dung (莫登庸) | 1-1 | 其徒阮敬作亂昭尊出幸北江召莫登庸討賊 |  Đồ đẳng là …ề đánh giặc. |  | 
 24-195-10 | Mạc Đăng Dung (莫登庸) | 1-1 | 登庸以帝在純美堂稍近眞子弟地方諸遷寳洲 |  Đăng Dung c…ới Bảo Châu. |  | 
 24-195-11 | Mạc Đăng Dung (莫登庸) | 1-1 | 都御史杜岳爭之爲所殺 |  Đô Ngự Sử l…ăn, bị giết. |  | 
@@ -67,8 +67,7 @@
 24-195-26 | Mạc Đăng Dung (莫登庸) | 1-1 | 密使范金榜弑之 |  Mật sai tên…ảng giết di. |  | 
 24-195-27 | Mạc Đăng Dung (莫登庸) | 1-1 | 六年自進太師安興王加九錫 |  ¶ Năm thứ s…ng cửu tích. |  | 
 24-195-28 | Mạc Đăng Dung (莫登庸) | 1-1 | 遂逼椿禅位 |  Rồi ép Xuân…nhường ngòi. |  | 
-24-195-29 | Mạc Đăng Dung (莫登庸) | 1-1 | 稱皇帝僣號天德廢椿爲恭王立其子登瀛爲太子 - 「稱皇帝僣號天德廢椿爲恭王」 |  Lập con là …làm Thải Tử, | Bản Việt lược cả đoạn tự xưng đế, niên hiệu Thiên Đức và phế Xuân làm Cung vương; cắt Hán riêng. | 
-24-195-30 | Mạc Đăng Dung (莫登庸) | 1-n | 以篡逆得國恐明師問罪乃遣…嘱大臣權管國事明人未之信 |  Vì sự cướp …) khỏng tin. |  | 
+24-195-29 | Mạc Đăng Dung (莫登庸) | n-n | 稱皇帝僣號天德廢椿爲恭王…嘱大臣權管國事明人未之信 - 「稱皇帝僣號天德廢椿爲恭王」 | Lập con là …) khỏng tin. | Gộp để không chia câu Việt tại dấu phẩy. Bản Việt lược cả đoạn tự xưng đế, niên hiệu Thiên Đức và phế Xuân làm Cung vương; cắt Hán riêng. |
 24-195-31 | Mạc Đăng Dung (莫登庸) | n-1 | 登庸多以貨賂明邊臣明臣納…称太上皇退居古齋以漁爲事 |  Đăng Dung đ…ngày câu cá. - 「l ¶@@Rác OCR cuối trang.」 | Gộp vì dấu phẩy nối sau các quan nhận lễ; rác l giữa trang cắt riêng. | 
 24-195-32 | Mạc Đăng Dung (莫登庸) | 1-n | 登瀛立三年㑹黎莊尊卽位于…命毛伯温等往討之師至南寕 |  Đăng Doanh …ới Nam Ninh. |  | 
 24-195-33 | Mạc Đăng Dung (莫登庸) | 1-1 | 登庸父子懼乃與大臣各持尺…盡籍國内土地人民悉咱處分 |  Cha con Mạc…ệnh phân xử. |  | 
@@ -82,4 +81,4 @@
 24-195-41 | Mạc Đăng Dung (莫登庸) | 1-1 | 被擒據昇龍凢六十六年 |  Bị bắt, Tất…được 66 năm. |  | 
 24-195-42 | Mạc Đăng Dung (莫登庸) | 1-n | 後其黨敬恭走據髙平私傳敬寬敬宇又六十二年而滅 |  Về sau (Tờ …Hồi bị diệt. |  | 
 24-195-B1 | Mạc Đăng Dung (莫登庸) | BOV |  |  ¶ Thơ upịnh…g thiên pha. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-195-43 | Mạc Đăng Dung (莫登庸) | 1-1 | 鐵山已汶有誰何爲賊爲漁術…軍前還賜爵胡爲皇極尚偏頗 |  Tạm dịch.— … nhục thế a, | Bài thơ; câu cuối lệch nghĩa, giữ nguyên. | 
+24-195-43 | Mạc Đăng Dung (莫登庸) | 1-1 | 鐵山已汶有誰何爲賊爲漁術…軍前還賜爵胡爲皇極尚偏頗 | Tạm dịch.— … nhục thế a, | Bài thơ; câu cuối lệch nghĩa, giữ nguyên. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

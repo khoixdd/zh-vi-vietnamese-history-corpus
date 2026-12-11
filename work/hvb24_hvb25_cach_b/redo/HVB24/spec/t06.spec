@@ -1,12 +1,12 @@
 24-017-B3 | Ngô Tiên Chúa (吳先主) | BOV |  | n. +. (06) -Yền qua…binh khi ngày xưa, | Chú thích (36) và trang PDF lặp lại (scan lặp). |
-24-018-01 | Ngô Hậu Chúa (吳後主) | 1-n | 吳後主史記外紀…先主第二子 | [T>17-a]l NGO HẠU-CHUA (27)…con thứ hai của Ngô Tiên-chúa. ~ l NGO HẠU=>NGO HẠU;S ÁCH=>SÁCH | Ghép tiêu đề Việt. |
+24-018-01 | Ngô Hậu Chúa (吳後主) | 1-n | 吳後主史記外紀…先主第二子 | [T>17-a]l NGO HẠU-CHUA (27)…con thứ hai của Ngô Tiên-chúa. ~ l NGO HẠU=>NGO HẠU | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ S ÁCH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-018-02 | Ngô Hậu Chúa (吳後主) | 1-1 | 初三哥旣篡…以昌文爲巴子 | lrước kia, khi Dương-tam-Kha…làm con mình. |  |
 24-018-03 | Ngô Hậu Chúa (吳後主) | 1-1 | 居三年…唐阮二村 | Sau khi Xương-Văn ở với…Đường-nguyễn. |  |
 24-018-04 | Ngô Hậu Chúa (吳後主) | 1-n | 行至慈廉…爲之柰何 | Khi đi đến huyện Tửừ-Liêm…làm thế nào ? |  |
 24-018-05 | Ngô Hậu Chúa (吳後主) | n-n | 二使日惟君之命…之業可乎 | Hai sử đáp :…có: tên không ? » |  |
 24-018-06 | Ngô Hậu Chúa (吳後主) | 1-1 | 二使日善 | Hai sử lại nói : « Hất nên ». |  |
 24-018-07 | Ngô Hậu Chúa (吳後主) | 1-1 | 昌爻乃還師襲三哥 | l3ấy giờ Xương-Văn…Tam.Nha. |  |
-24-018-08 | Ngô Hậu Chúa (吳後主) | 1-n | 衆欲殺之…豈忍加刑 | Quân lính muốn giết…con người ấy». |  |
+24-018-08 | Ngô Hậu Chúa (吳後主) | 1-n | 衆欲殺之…豈忍加刑 | Quân lính muốn giết…con người ấy». - 「cho bỏ giản@@Việt thêm mục đích bỏ giận, Hán chỉ nói mọi người muốn giết Tam Kha.」 | Tự kiểm: cắt vế Việt thêm, đã lưu _bo. Việt thêm mục đích bỏ giận, Hán chỉ nói mọi người muốn giết Tam Kha. |
 24-018-09 | Ngô Hậu Chúa (吳後主) | 1-1 | 乃䧏爲張楊公…食邑 | Xương-Viăn siáng…ăn lộc ấp. |  |
 24-018-10 | Ngô Hậu Chúa (吳後主) | 1-1 | 昌文旣黜三哥…稱天策主 | Truấtphế Tam-Kha rồi…việc trị nước. |  |
 24-018-11 | Ngô Hậu Chúa (吳後主) | 1-1 | 昌岌擅作威福…预政 | Tựxung Thiên-Sách-vương…quốc-chiính nữa. |  |
@@ -34,9 +34,9 @@
 24-020-16 | Đinh Tiên Hoàng (丁先皇) | 1-1 | 衛王方幼…遂奪其位 | Vệ vương-Toàn còn thơ-ấu…cướp ngôi vua luôn. |  |
 24-020-B1 | Đinh Tiên Hoàng (丁先皇) | BOV |  | Thơ vinh Đỉnh tiên-Hoàng…nhựt tại bảng ». | Dòng dẫn, "Nguyên văn", chú thích (41), phiên âm. |
 24-020-17 | Đinh Tiên Hoàng (丁先皇) | 1-1 | 蘆伏争扶…日在傍 | Tạm dịch:…đã rập-rinh. | Bài thơ (hai bản dịch thơ). |
-24-020-18 | Đinh Tiên Hoàng (丁先皇) | n-n | 雋冷従善公…意則遠 | oOo Phê-bình bài thơ trên:…Nguyễn-tư-Giản phụng duyệt, | Lời bình của Tùng Thiện công và Nguyễn Tư Giản. |
+24-020-18 | Đinh Tiên Hoàng (丁先皇) | n-n | 雋冷従善公…意則遠 | oOo Phê-bình bài thơ trên:…Nguyễn-tư-Giản phụng duyệt, | Lời bình của Tùng Thiện công và Nguyễn Tư Giản. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-021-01 | Phụ: Đinh Phế Đế (附廢帝) | 1-n | 附廢帝…降爲術王 | oOo [Jờ 21-a| Phụ lục :…làm Vệ-vương. ~ [Jờ 21-a| => |  |
-24-022-01 | Lê Đại Hành (黎大行帝) | 1-n | 黎大行帝史記本紀…愛州人 | VUA LÊ ĐẠI- HÀNH (42)…người đất Ái-châu. ~ Sị CH Sửc-ký=>SÁCH Sử-ký | Ghép tiêu đề Việt. |
+24-022-01 | Lê Đại Hành (黎大行帝) | 1-n | 黎大行帝史記本紀…愛州人 | VUA LÊ ĐẠI- HÀNH (42)…người đất Ái-châu. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ Sị CH Sửc-ký=>SÁCH Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-022-02 | Lê Đại Hành (黎大行帝) | 1-1 | 丁少帝立…自稱副王 | Nguyên Đinh Thiếu-đế…xưng Phó-vương. |  |
 24-022-03 | Lê Đại Hành (黎大行帝) | 1-1 | 阮匐丁伯等…不克 | Các ông Nguyễn.Bặc…đánh không được. |  |
 24-022-04 | Lê Đại Hành (黎大行帝) | 1-1 | 會宋帝獸命…選勇士拒之 | Gặp lúc vua nhà Tống…quân nhà Tống. |  |
@@ -46,7 +46,7 @@
 24-022-B1 | Lê Đại Hành (黎大行帝) | BOV |  | _. Thơ vinh Lê Đại-Hành…thị triều, | Dòng dẫn, "Nguyên văn", phiên âm, chú thích (43). |
 24-022-08 | Lê Đại Hành (黎大行帝) | 1-1 | 十道威權…盍自觀 | Tạm dịch:…hãu xét mình». | Bài thơ. |
 24-023-01 | Phụ: Lê Trung Tông (附中尊) | 1-n | 附中尊…所弑 | oÖOo Phụ lục :…giết chết. |  |
-24-024-01 | Lê Ngọa Triều (黎卧朝帝) | 1-n | 黎卧朝帝史記外紀…至患 + 「大行第五子」 | VUA LẺ NGỌA-TRIỀU (44)…vua Lê Đại-Hành. ~ S ÁCH=>SÁCH | Ghép tiêu đề Việt. Vế 大行第五子 trong file đứng sau lời chú về tên, chuyển về cặp này theo bản dịch. |
+24-024-01 | Lê Ngọa Triều (黎卧朝帝) | 1-n | 黎卧朝帝史記外紀…至患 + 「大行第五子」 | VUA LẺ NGỌA-TRIỀU (44)…vua Lê Đại-Hành. | Ghép tiêu đề Việt. Vế 大行第五子 trong file đứng sau lời chú về tên, chuyển về cặp này theo bản dịch. Rà nguyên văn: bỏ phép sửa OCR cũ S ÁCH=>SÁCH; giữ chữ trong luồng, cần ảnh. | Có
 24-024-02 | Lê Ngọa Triều (黎卧朝帝) | 1-1 | 宋以仁寳…名至忠 | »„ (Sau khi Hầu Nhân-Báu…«(,hí-trung»). | Lời chú trong bản Hán. |
 24-024-03 | Lê Ngọa Triều (黎卧朝帝) | n-n | 大行第五子初求爲太子…行諱帝悦甚 - 「大行第五子」 | Trước kia, Lê Long-Đỉính…vui-mừng lắm. - 「(44) Lê-Ngọa-Triêu…thì Đế mất.」 |  |
 24-024-04 | Lê Ngọa Triều (黎卧朝帝) | 1-n | 性好殺…令不得逑死 | Lê Long-Đinh có tánh…chết mau. |  |
@@ -55,7 +55,7 @@
 24-024-07 | Lê Ngọa Triều (黎卧朝帝) | 1-1 | 以耽酒色…卧朝皇帝 | Lê Ngọa-Triều say-mê…Hoàng-đế . |  |
 24-024-B1 | Lê Ngọa Triều (黎卧朝帝) | BOV |  | Thơ vinh Lê Ngọa-Triều…huống ụ thôn. | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-024-08 | Lê Ngọa Triều (黎卧朝帝) | 1-1 | 無君無父…况醫身 | Tạm dịch:…huống chữa thân ? » | Bài thơ. |
-24-025-01 | Lý Thái Tổ (李太祖) | 1-n | 李紀太租史記本紀…今束房线人 | SỬ GHI CHÉP VỀ ĐỜI NHÀ LÝ…tỉnh DBắc-ninh). ~ [I 25⁄5] =>;SácH=>Sách | Ghép tiêu đề Việt. |
+24-025-01 | Lý Thái Tổ (李太祖) | 1-n | 李紀太租史記本紀…今束房线人 | SỬ GHI CHÉP VỀ ĐỜI NHÀ LÝ…tỉnh DBắc-ninh). ~ [I 25⁄5] => | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ SácH=>Sách; giữ chữ trong luồng, cần ảnh. | Có
 24-025-02 | Lý Thái Tổ (李太祖) | 1-1 | 應天中起家…事黎中尊 | Vào khoảng giữa niên-hiệu…Lê Trung-Tông (49). |  |
 24-025-03 | Lý Thái Tổ (李太祖) | 1-1 | 中尊爲队朝所弑…抱屍而哭 | Đến khi Lê Trung-Tông bị…mà khóc-lóc. |  |
 24-025-04 | Lý Thái Tổ (李太祖) | 1-1 | 队朝嘉其忠…副指揮使 | Vua Ngọa-Triều khen-ngợi…chỉ-huy-sứ ». |  |
@@ -68,7 +68,7 @@
 24-025-10 | Lý Thái Tổ (李太祖) | 1-1 | 及队朝崩…謀册立 | Kip đến khi Ngọa-Triều mất…lên làm Thiên-tử. |  |
 24-025-11 | Lý Thái Tổ (李太祖) | 1-1 | 人皆悦服 | Người người đều bằng lòng và phục-tùng. |  |
 24-025-12 | Lý Thái Tổ (李太祖) | 1-1 | 於是扶公藴…立爲帝 | Bấy giờ, triều-đình…tức vua Lý Thái-Tồ. |  |
-24-025-13 | Lý Thái Tổ (李太祖) | 1-1 | 徙都昇龍在位十八年 | Vua Lý Thái-Tồ dời…được 18 năm, |  |
+24-025-13 | Lý Thái Tổ (李太祖) | 1-1 | 徙都昇龍在位十八年 | Vua Lý Thái-Tồ dời…được 18 năm, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-025-B2 | Lý Thái Tổ (李太祖) | BOV |  | Thơ vinh Lý Thái-Tồ:…khỏe thám 5. | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-025-14 | Lý Thái Tổ (李太祖) | 1-1 | 十八子成…一哭深 | Tạm dịch:…kẻ khóc sâu ? | Bài thơ (hai bản dịch thơ). |
 24-025-B3 | Lý Thái Tổ (李太祖) | BOV |  | (00) Thập bát tử…Nhà Lê suy vong. | Chú thích (50), (51). |

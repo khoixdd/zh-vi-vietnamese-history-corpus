@@ -1,15 +1,26 @@
-# Trạng thái làm lại HVB24 (Ngự chế Việt sử tổng vịnh) — cách B hai vế
+# Trạng thái HVB24 — đã hoàn tất cách B
 
-- Nguồn: Hán = `inputs/CV01_HVB_24/02_ocr_tho/han/page_001…159.txt` (văn bản Hán gõ sẵn, 73.634 ký tự sau nối dòng).
-  Việt = OCR bỏ phiếu `02_ocr_tho/viet/tap_{thuong,trung,ha}` (323/227/207 trang = số trang PDF `01_nguon/viet/NCVSTV_Tap_*_viet.pdf`).
-- Công cụ: `scripts/s24.py view TAP [nh] [nv]` (in hai luồng từ con trỏ, ⟨pN⟩ = trang PDF Việt), `s24.py make TAP SPEC OUT [--dry]`.
-  Cả hai vế cắt nguyên văn bằng mốc "đầu…cuối"; mỗi phía liền mạch (con trỏ `lo/cur_han.txt`, `lo/cur_viet_TAP.txt`).
-  Làm sạch Việt: bỏ dòng đầu trang, dòng rác (chữ Hán OCR hỏng), chú thích cuối trang (đoạn bắt đầu "(n)"), mốc [tờ Na], số chú thích (n); nối dòng.
-  Sửa OCR Việt chỉ khi lỗi làm hỏng nghĩa hoặc chữ hoa đầu đoạn: "… ~ X=>Y" (ghi note).
-- Đơn vị: mỗi bài = tiêu đề + tiểu truyện văn xuôi + bài thơ (Hán 4 câu 7 chữ ↔ "Tạm dịch"; bỏ "Nguyên văn"/"Phiên âm" của bản dịch).
+- Cập nhật: 11/12/2026 16:54 (Asia/Ho_Chi_Minh).
+- Tiếp theo: không còn luồng chữ chưa xử lý. Đã xong t01–t50, đến hết Tổng bình và loại phần ấn loát/mục lục/đính chính không có Hán tương ứng.
+- Baseline trước t32: đã chạy `bash redo/HVB24/scripts/rebuild.sh`, xác nhận đúng **1.808 cặp đến t31** trước khi viết lô mới. Sau tự kiểm/gộp câu ở lô cũ, t01–t31 hiện có số cặp khác baseline; xem log sửa, không dùng số sau sửa để thay kết quả baseline.
+- Gói: `out/CV01_HVB_24`; bản đóng gói: `dist/CV01_HVB_24` và zip. Chưa chép ảnh/PDF và chưa ghi đè Data/Submission.
 
-## Tiến độ (cập nhật mỗi lô)
-- Lô xong (spec/tNN*.spec → lo/tNN*.tsv, chạy lần lượt t01→t06 với tập thuong): t01 tựa 32, t02 biểu 32, t03 phàm lệ + Hùng Vương 23, t04 An Dương–Triệu Vũ–Sĩ Vương 69, t05 Lý Nam Đế→Ngô Tiên Chúa 93, t06 Ngô Hậu Chúa→Lý Thái Tổ 66. Tổng 315 cặp. Hán → 8.467/73.634 (tr.24); Việt Thượng → PDF 90.
-- Tiếp theo: 騷壇元帥黎聖尊英明才畧荣尚儒術振拔人才驍勇軍士亦令讀書揆文奮武治具畢張 ↔ Việt ha PDF 171 (TAP=ha). Đã xong t01–t49, 3147 cặp.
-- Mẹo: gộp theo đoạn khi câu Việt nối bằng dấu phẩy; chú thích chen giữa đoạn dùng " - 「X…Y」"; chữ Hán ghi lề lệch chỗ dùng " + 「…」" / " - 「…」"; tránh chuỗi " | " trong mốc (là dấu tách cột).
-- Nếu đổi cách làm sạch luồng Việt (s24.py) thì dựng lại toàn bộ lô từ t01 (xóa lo/cur_*.txt rồi chạy lần lượt).
+| Thống kê từ export24.py | Kết quả |
+|---|---:|
+| Cặp / dòng Hán / dòng Việt | 3177 / 3177 / 3177 |
+| Kiểu | 1-1 = 2155; 1-n = 779; n-1 = 55; n-n = 188 |
+| Hán xử lý (gồm đoạn bỏ) | 73634/73634 = 100%, trang 159 |
+| Việt Thượng / Trung / Hạ | hết PDF 323 / 227 / 207; chỉ dư whitespace/phân đoạn |
+| Cờ Có cần xem ảnh | 417 |
+| Đoạn không dóng | 621 |
+| Tự kiểm cố định | 323/3222, seed 20261211 |
+| Lỗi trước sửa | 16/323 = 4.95%; Wilson 95% 3.07–7.89% |
+| Validate | LỖI: không có; CẢNH BÁO: không có; đã soát từng cặp nghi vấn |
+
+## Tái dựng và truy vết
+
+Từ `work/hvb24_hvb25_cach_b/`: `TAP_HA_FROM=40 bash redo/HVB24/scripts/rebuild.sh`, rồi `python3 redo/HVB24/scripts/export24.py` (cần openpyxl). Tập Hạ bắt đầu t40. Validator: `python3 scripts/validate_package.py redo/HVB24/out/CV01_HVB_24 HVB_24 --show 40`.
+
+Hai vế lấy từ luồng bằng đặc tả, không gõ lại lời dịch. Lỗi nghĩa giữ cặp và ghi note; vế thêm/lược cắt riêng, đủ nội dung/lý do trong `_bo` và `notes.xlsx`. Không chia câu kể ở dấu phẩy; đoạn/bài thơ kết dấu phẩy OCR trước đơn vị mới gắn Có cần ảnh, không đoán dấu chấm. Đã khôi phục 95 phép sửa OCR cũ đổi chữ/tác động thân vế, giữ nguyên văn và cờ ảnh. Log chi tiết ở `check/`; mẫu gốc giữ nguyên, không rút lại sau gộp.
+
+Không có ảnh/PDF trong repo. Tự kiểm đọc trên hai luồng chữ, không phải kiểm định độc lập và không đo lại tỷ lệ sau sửa. Chủ dự án cần bổ sung `01_nguon` thật, kiểm các cờ Có rồi tự thay bản nộp cũ trên máy gốc.

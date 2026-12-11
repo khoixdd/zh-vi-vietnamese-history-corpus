@@ -1,4 +1,4 @@
-24-036-01 | Trần Nhân Tông (陳仁宗) | 1-n | 仁尊史記本紀…聖尊長子 | VUA TRÂẮN-NHÂN-TÔNG…vua Trần Thánh-Tông. ~ ¬ˆ H s ', ặ % Lư. Tux ! sách Stư-ký=>Sách Sử-ký | Ghép tiêu đề Việt. |
+24-036-01 | Trần Nhân Tông (陳仁宗) | 1-n | 仁尊史記本紀…聖尊長子 | VUA TRÂẮN-NHÂN-TÔNG…vua Trần Thánh-Tông. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ ¬ˆ H s ', ặ % Lư. Tux ! sách Stư-ký=>Sách Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-036-02 | Trần Nhân Tông (陳仁宗) | 1-n | 紹寳四年…寔則來侵 | Năm thứ tư niền-hiệu…xâm-lấn nước ta. |  |
 24-036-03 | Trần Nhân Tông (陳仁宗) | 1-1 | 帝命駕幸平灘…攻守之策 | Nhà vua ngư giá…công và thủ. |  |
 24-036-04 | Trần Nhân Tông (陳仁宗) | n-n | 以興道王…帝如海束 | Ngài chọn Ilưng-dao-vương…vùng Đòng-hải. |  |
@@ -13,9 +13,9 @@
 24-036-X1 | Trần Nhân Tông (陳仁宗) | BO | 切當不可移 |  | Lời bình ghi lề, bản dịch không dịch. |
 24-036-B2 | Trần Nhân Tông (陳仁宗) | BOV |  | Thơ vinh Trần-Nhân-Tông…phụng biều hàng ». | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-036-12 | Trần Nhân Tông (陳仁宗) | 1-1 | 两却元兵…奉表降 | Tạm dịch:…then lắm mà!» | Bài thơ. |
-24-036-13 | Trần Nhân Tông (陳仁宗) | n-n | 臣従善公…臣阮思個奉閱 | oÕo ¶ Phê-bình bài thơ trên:…Nguyễn-Tư-Giản phụng duyệt, | Lời bình. |
+24-036-13 | Trần Nhân Tông (陳仁宗) | n-n | 臣従善公…臣阮思個奉閱 | oÕo ¶ Phê-bình bài thơ trên:…Nguyễn-Tư-Giản phụng duyệt, | Lời bình. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-036-B3 | Trần Nhân Tông (陳仁宗) | BOV |  | (79) Huy:…có thể chết theẹn được, | Chú thích (79), (80). |
-24-037-01 | Trần Anh Tông (陳英宗) | 1-n | 英尊史記本紀…仁尊長子 | VUA TRẦN ANH - TÔNG (8i)…vua Trần Nhân-Tông. ~ SácH=>Sách | Ghép tiêu đề Việt. |
+24-037-01 | Trần Anh Tông (陳英宗) | 1-n | 英尊史記本紀…仁尊長子 | VUA TRẦN ANH - TÔNG (8i)…vua Trần Nhân-Tông. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ SácH=>Sách; giữ chữ trong luồng, cần ảnh. | Có
 24-037-02 | Trần Anh Tông (陳英宗) | 1-1 | 帝承聖仁二帝…陳之盛主也 | Được thừa-hưởng…triểu nhà Trần vậy. |  |
 24-037-03 | Trần Anh Tông (陳英宗) | 1-1 | 在位二十一年 | Vua Trần Ảnh-Tông trị vì được 21 năm. |  |
 24-037-04 | Trần Anh Tông (陳英宗) | 1-1 | 嘗飲菖蒲酒劇醉 | Trần Anh-Tòng thường ngày…bất tỉnh. |  |
@@ -36,7 +36,7 @@
 24-037-18 | Trần Anh Tông (陳英宗) | 1-1 | 氛校初消…捧表人 | l Tạm dịch:…cầm biều trần. ~ l Tạm dịch:=>Tạm dịch: | Bài thơ (hai bản dịch thơ). |
 24-037-19 | Trần Anh Tông (陳英宗) | 1-n | 只此數語…尤爲精警 | oÖOo ¶ Phê bình bài thơ trên…Nguyễn-Tư.Griân phụng duyệt. | Lời bình. |
 24-037-B2 | Trần Anh Tông (陳英宗) | BOV |  | bà _ (84) Kẻ dàng thư…mhữ-Hài -. : | Chú thích (84). |
-24-038-01 | Trần Minh Tông (陳明宗) | 1-1 | 明尊史記本紀…英尊第四子 | Dic IH Sử-ký bản-kÝ chép:…vua Trần Ảnh-Tòông. ~ Dic IH Sử-ký=>Sách Sử-ký | OCR mất dòng tiêu đề Việt "VUA TRẦN MINH-TÔNG". | Có
+24-038-01 | Trần Minh Tông (陳明宗) | 1-1 | 明尊史記本紀…英尊第四子 | Dic IH Sử-ký bản-kÝ chép:…vua Trần Ảnh-Tòông. | OCR mất dòng tiêu đề Việt "VUA TRẦN MINH-TÔNG". Rà nguyên văn: bỏ phép sửa OCR cũ Dic IH Sử-ký=>Sách Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-038-02 | Trần Minh Tông (陳明宗) | 1-n | 旣受禅…若神僊中人 | Sau khi dược vua cha…cối Thâần-Tiên ». |  |
 24-038-03 | Trần Minh Tông (陳明宗) | 1-1 | 在位十五年 | Vua Trần Minh-Tong ở ngồi dược 15 năm. |  |
 24-038-04 | Trần Minh Tông (陳明宗) | 1-1 | 初英尊弗豫…居止 | Trước kia, khi vua cha…nội Lìm (87). |  |
@@ -49,7 +49,7 @@
 24-038-10 | Trần Minh Tông (陳明宗) | 1-1 | 立政曾因…上宰冤 | Tạm dịch:…Thượng-tê hồn !» | Bài thơ. |
 24-039-01 | Phụ: Trần Hiến Tông (憲宗) | 1-n | 憲尊帝諱旺…在位十三年 | cÕo [Tờ 7-b] IPhụ chép:…ở ngôi được 13 năm. ~ cÕo =>;IPhụ chép=>Phụ chép |  |
 24-039-B1 | Phụ: Trần Hiến Tông (憲宗) | BOV |  | (9U) Trần Hiến-Tông…{ (ch mm | Chú thích (90). |
-24-040-01 | Trần Dụ Tông (陳裕宗) | 1-n | 裕尊史記本紀…明尊第十子 | n Ê VŨUA TRẤN DỤ-TÔNG (gi)…vua Trần Minh-Tông. ~ n Ê VŨUA=>VUA;S ACH Sử. ký=>SÁCH Sử-ký | Ghép tiêu đề Việt. |
+24-040-01 | Trần Dụ Tông (陳裕宗) | 1-n | 裕尊史記本紀…明尊第十子 | n Ê VŨUA TRẤN DỤ-TÔNG (gi)…vua Trần Minh-Tông. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ n Ê VŨUA=>VUA, S ACH Sử. ký=>SÁCH Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-040-02 | Trần Dụ Tông (陳裕宗) | 1-1 | 初爲皇子溺水…療之愈 | Trước kia, khi đương còn…khỏi tật. |  |
 24-040-03 | Trần Dụ Tông (陳裕宗) | 1-1 | 在位二十八年 | Trần Dụ-Tông ở ngòi được 28 năm. |  |
 24-040-04 | Trần Dụ Tông (陳裕宗) | 1-n | 脫節荒滛…優者賞之 | Về những hăm sau…được bạn thưởng. |  |
@@ -59,7 +59,7 @@
 24-040-07 | Trần Dụ Tông (陳裕宗) | 1-1 | 臨崩以恭肅王…八纒統 | Đến lúc Trần Dụ-Tòng băng-hà…vào nối ngôi. |  |
 24-040-B2 | Trần Dụ Tông (陳裕宗) | BOV |  | Thơ vịnh Trần Dụu-Tông…cự chứng nguuÐ». | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-040-08 | Trần Dụ Tông (陳裕宗) | 1-1 | 賣蒜私耕…遽拯危 | Tạm dịch: Í)…chóng cửu nguụ. | Bài thơ (hai bản dịch thơ). |
-24-040-09 | Trần Dụ Tông (陳裕宗) | 1-1 | 穆陵明章陵名 | oÖo (92) Mục-Lăng…vua Trần Minh-Tòng. ~ oÖo => | Chú thích nhỏ về 穆陵 trong bản Hán; bản dịch để thành chú thích (92). |
+24-040-09 | Trần Dụ Tông (陳裕宗) | 1-1 | 穆陵明章陵名 | oÖo (92) Mục-Lăng…vua Trần Minh-Tòng. ~ oÖo => | Chú thích nhỏ về 穆陵 trong bản Hán; bản dịch để thành chú thích (92). Validator nhận nhầm Mục-Lăng là tiêu đề: đây là lời chú Hán 穆陵 và câu dịch tương ứng. Hán nói tên lăng, Việt nói tên vua: lệch nghĩa giữ nguyên. Hán 明章 có chữ hỏng, cần ảnh. | Có
 24-040-B3 | Trần Dụ Tông (陳裕宗) | BOV |  | (93) Tự di…con hát, | Chú thích (93), (94). |
 24-041-01 | Phụ: Hôn Đức công Dương Nhật Lễ (昏德公楊日禮) | 1-n | 昏德公楊日禮…楊姜子 | Phụ chép:…phường chèo Dương-Khương. |  |
 24-041-02 | Phụ: Hôn Đức công Dương Nhật Lễ (昏德公楊日禮) | 1-n | 其母方有娠…以爲巴子 | Trong khi mẹ…con của mình. |  |

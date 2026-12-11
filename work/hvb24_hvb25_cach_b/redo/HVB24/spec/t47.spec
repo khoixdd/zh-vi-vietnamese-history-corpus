@@ -5,7 +5,7 @@
 24-217-05 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 猷㤪愈深帝命奉御徵猷還 |  l)u sinh ra… dụ về Kinh. |  | 
 24-217-06 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 猷譖言於帝 |  Nhân dịp, D…ièm với vua. |  | 
 24-217-07 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 乃執秉彞及其子輔囚于水院殺之 |  Vua sai bắt…rồi giết đi. |  | 
-24-217-08 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 其將廓卜等聞之將兵皷噪斬…立皇子忱爲帝高尊遂如歸化 - 「以御車舁秉彝屍出」 |  Bộ tướng là…a (Phú 1họ). | Việt lược vế lấy xe ngự khiêng xác, cắt riêng Hán. | 
+24-217-08 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 其將廓卜等聞之將兵皷噪斬…立皇子忱爲帝高尊遂如歸化 | Bộ tướng là…a (Phú 1họ). | Hán khiêng xác Bỉnh Di ra bằng xe ngự, Việt lấy thây ra chôn; cùng sự kiện, khác cách diễn đạt nên giữ và ghi note. |
 24-217-09 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 太子旵行至海邑劉家村 |  Thái Tử Sam…hôn Lưu Gia. |  | 
 24-217-10 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 聞陳李女有晏色遂娶之李家…致富傍人歸之因有衆亦爲盗 |  Nghe nói Ở …ghề ăn cướp. |  | 
 24-217-11 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 太子既娶李氏女授李明字拜女舅蘇忠詞爲殿前指揮使 |  Thế Tử đã l…, Nam Định). | Giữ giải thích trong ngoặc về quê quán Tô Trung Từ, Trần Lý. | 
@@ -15,7 +15,7 @@
 24-217-15 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 太子立是爲惠尊 |  Thái Tử lên… là Huệ Tôn. |  | 
 24-217-16 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 惠尊卽位册陳氏爲順貞夫人…調爲太尉輔政嗣慶爲彰城侯 |  Huệ Tôn vừa…g Thành Hầu. |  | 
 24-217-17 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 三年嗣慶以兵犯闕請迎車駕帝疑之與太后奔諒山 |  Năm thứ Da,…ới Lạng Sơn. |  | 
-24-217-18 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 太后以嗣度及側欲殺陳夫人…慶爲太尉兄陳承爲内侍判首 |  Thải Hậu ch…hị Phán Thủ, | Giữ trọn các sự kiện cùng đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-217-18 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 太后以嗣度及側欲殺陳夫人…慶爲太尉兄陳承爲内侍判首 | Thải Hậu ch…hị Phán Thủ, | Giữ trọn các sự kiện cùng đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-217-19 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 惠尊得狂疾政事冫委之嗣慶 |  ¶ Huệ Tôn c…ần Tự Khánh. |  | 
 24-217-20 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 嗣慶卒承代之 |  Tự Khánh ch…ừa thay thế. |  | 
 24-217-21 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 承從兄守度亦爲殿前指揮使领諸軍扈術禁庭 |  Em họ Thừa …quân Cấm Vệ. |  | 
@@ -38,19 +38,18 @@
 24-218-08 | Đê Đỉnh Nhĩ (鼎耳隄) | 1-1 | 鼎耳隄陳太築自源頭至海曲…有隄非自陳巨費長防兹肇紀 |  Dịch nghĩa.…triều trước. - 「T tk { Ách mm@@Dòng đầu trang chen trong bài dịch.」 | Bài thơ dài; lỗi nghĩa 賈魯季馴迄于清 thành sông Giả Lỗ nhập sông Thanh; vế cuối Hán nói chi phí lớn phòng lâu bắt đầu được ghi, Việt diễn có đê từ trước. | 
 24-218-09 | Đê Đỉnh Nhĩ (鼎耳隄) | 1-1 | 源源本本層折不窮臣従善公綿審奉閱 |  |…không cùng ˆ ~ cùng ˆ=>cùng | Lời bình Tùng Thiện công; bỏ rác OCR cuối vế. | 
 24-219-01 | Tiệc Lan Đình (蘭亭宴) | 1-n | 蘭亭宴陳聖尊天性友愛嘗謂…此語傳之子孫則萬世之福也 |  ¶ ` LAN-ĐÌN…c muôn đời.— | Ghép tiêu đề; giữ trọn lời vua nói với tôn thất. | 
-24-219-02 | Tiệc Lan Đình (蘭亭宴) | 1-n | 紹隆十一年詔令諸尊室王侯…侯莫不和睦無狎魄驕矜之失 |  (Tờ 20b) Ni…ng, cậy thế, | Giữ trọn đoạn yến tiệc và nghi lễ; kết thúc dấu phẩy OCR cần ảnh. | Có
-24-219-03 | Tiệc Lan Đình (蘭亭宴) | 1-1 | 按陳家尊室如光啟國峻日燏國瓚等皆以賢能爲國立功 |  Xét tôn thấ…ng với nước. |  | 
+24-219-02 | Tiệc Lan Đình (蘭亭宴) | n-n | 紹隆十一年詔令諸尊室王侯…燏國瓚等皆以賢能爲國立功 | (Tờ 20b) Ni…ng với nước. | Gộp để không chia câu Việt tại dấu phẩy. Giữ trọn đoạn yến tiệc và nghi lễ; kết thúc dấu phẩy OCR cần ảnh. | Có
 24-219-04 | Tiệc Lan Đình (蘭亭宴) | n-1 | 終陳之世尊室和睦無他變故…諱晃太尊長子在位二十一年 |  Suốt đời Tr… ngôi 21 năm | Gộp vì Việt nối dấu phẩy sau nhận xét tôn thất hòa mục. | 
 24-219-B1 | Tiệc Lan Đình (蘭亭宴) | BOV |  |  Thơ uịnh— L…iêu cỗ tích. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-219-05 | Tiệc Lan Đình (蘭亭宴) | 1-1 | 蘭亭亭上開嘉筵籩豆有踐肴…風化固多慚惟有親勲超古昔 |  Dịch nghĩa.…hơn cỗ tích. | Bài thơ dài; giữ nguyên các lệch nghĩa trong Việt, ví dụ câu về Hoa Ngạc lầu bị diễn như lời khen. | 
-24-219-06 | Tiệc Lan Đình (蘭亭宴) | 1-n | 層次分明蜿蜓紆舒而八末二…廷評臣阮有立臣陳文係奉閱 |  ¶ Tờ 21b) T…ồ không sai, | Lời bình Phạm Phú Thứ và đồng duyệt. | 
+24-219-06 | Tiệc Lan Đình (蘭亭宴) | 1-n | 層次分明蜿蜓紆舒而八末二…廷評臣阮有立臣陳文係奉閱 | ¶ Tờ 21b) T…ồ không sai, | Lời bình Phạm Phú Thứ và đồng duyệt. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-220-01 | Một ngựa bình giặc (單騎平賊) | 1-n | 單騎平賊陳日燏太尊第六子…旣長聰明多智畧龙善於料敵 |  ¶ ĐAN KY BÌ…ớc mưu giặc. | Ghép tiêu đề Việt. Hán 昭文 hai chữ, Việt chỉ nêu Chiêu; khác tên hiệu giữ nguyên. | 
 24-220-02 | Một ngựa bình giặc (單騎平賊) | 1-1 | 仁尊紹寳年間泡江道鄭角密…燏爲鎮守領沱江道以招諭之 |  Đời vua Nhâ…đề chiêu dụ. |  | 
 24-220-03 | Một ngựa bình giặc (單騎平賊) | 1-n | 角密聞燏至使人詣營致款曰…彼若背我则朝廷猶有他王來 |  Giác Mật ng…ng khác tới. |  | 
 24-220-04 | Một ngựa bình giặc (單騎平賊) | 1-1 | 及至砦蠻人列圍数十重並持刀鎗 |  Khi Nhật Du…m gươm giáo. |  | 
 24-220-05 | Một ngựa bình giặc (單騎平賊) | 1-n | 日燏直八砦密延坐 |  Nhật Duật đ…ặt mời ngôi. |  | 
 24-220-06 | Một ngựa bình giặc (單騎平賊) | 1-n | 日燏通蠻語各諸其俗與密手…衆皆悦服不遺一镞而沱平江 |  Nhật Duật t…ợc Đà Giang. | Giữ trọn việc dụ hàng vì dấu phẩy nối. | 
-24-220-07 | Một ngựa bình giặc (單騎平賊) | 1-n | 及還闕以密及其婁子見仁尊嘉之許密還 |  Khi về Ninh… cho Mật về, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-220-07 | Một ngựa bình giặc (單騎平賊) | 1-n | 及還闕以密及其婁子見仁尊嘉之許密還 | Khi về Ninh… cho Mật về, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-220-08 | Một ngựa bình giặc (單騎平賊) | 1-n | 後重興間元人大舉八寇日燏與光啟國峻協謀拒敵 |  ¶ Ít lâu sa… chống giặc. |  | 
 24-220-09 | Một ngựa bình giặc (單騎平賊) | 1-n | 官軍與元人交戰于鹹子闗日…弓矢以戦元人疑有宋助騖潰 |  Quân ta cùn… sợ, tan vỡ. - 「Tông dã phục quốc, rỒi@@Vế Việt thêm: Hán chỉ nói quân Nguyên ngờ có quân Tống giúp, không nói Tống phục quốc.」 | Bản Việt thêm vế Tống phục quốc, cắt riêng. | 
 24-220-10 | Một ngựa bình giặc (單騎平賊) | 1-n | 二帝乘勝進拏遂擒唆都故敗元之功日燏居多 |  Hai vua Trầ… nhiều nhất. |  | 
@@ -59,7 +58,7 @@
 24-220-13 | Một ngựa bình giặc (單騎平賊) | 1-1 | 占人雜蜜及外國使至各以國俗接之 |  (Tờ 22b) Kh…họ đón tiếp. |  | 
 24-220-14 | Một ngựa bình giặc (單騎平賊) | 1-1 | 仁尊嘗稱爲蕃落後身 |  Nhân Tôn th…g phiến mán. |  | 
 24-220-15 | Một ngựa bình giặc (單騎平賊) | 1-n | 以親王之貴歷事四朝屡立大…不以爲滛或比之唐郭子儀云 |  Chức tước l…triều Đường. |  | 
-24-220-16 | Một ngựa bình giặc (單騎平賊) | 1-1 | 令従祀歷代帝王廟 |  ¶ Nay được …a đời trước, |  | 
+24-220-16 | Một ngựa bình giặc (單騎平賊) | 1-1 | 令従祀歷代帝王廟 | ¶ Nay được …a đời trước, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-220-B1 | Một ngựa bình giặc (單騎平賊) | BOV |  |  ¶ Jhơ uịnh …ệc phi thất. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-220-17 | Một ngựa bình giặc (單騎平賊) | 1-1 | 沱江叛昭文來沱江服昭文廻…蕃落之後身謂之汾陽亦非失 |  Dịch nghĩa.… có lẽ thật. | Bài thơ dài. | 
 24-220-18 | Một ngựa bình giặc (單騎平賊) | 1-1 | 宸翰篤論足以正東阿之謔語…廷評臣阮有立臣陳文孫奉閲 |  Thần: Phạm …ại cao siêu. | Lời bình Phạm Phú Thứ và đồng duyệt; chữ ký Hán 陳文孫 khác Việt Trần Văn Hệ, giữ nguyên. | 
@@ -80,11 +79,11 @@
 24-221-14 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 二帝駕回龍興府提献于招陵 |  Hai vua xa … Chiêu Lăng. |  | 
 24-221-15 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 初元人嘗發昭陵欲壊之一而梓宮不犯 |  ¶ Trước đó,… huyệt được. |  | 
 24-221-16 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 及賊敗石馬之足皆沾泥葢神靈黙相也 |  Nay giặc th…c đánh trận. |  | 
-24-221-17 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 帝進謁有詩云社稷两回勞石馬山河千古奠金甌 |  Vua khi tế …i giang sơn, | Giữ trọn thơ ngự dẫn trong truyện. | 
+24-221-17 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 帝進謁有詩云社稷两回勞石馬山河千古奠金甌 | Vua khi tế …i giang sơn, | Giữ trọn thơ ngự dẫn trong truyện. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-221-18 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 昭陵在今天長府上元縣 |  ¶ Chiêu Lăn…hiên Trường. |  | 
 24-221-B1 | Ngựa đá Chiêu Lăng (昭陵石馬) | BOV |  |  ¶ Thơ uịnh …ệc phí nhân, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-221-19 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 章陽渡鹹子闗白藤江止水潺…人力濟辰艱昭馬石馬亦非閔 |  ¶ Dịch nghĩ… chẳng nhàn, | Bài thơ dài; Hán 昭馬石馬 có chữ OCR sai, cần ảnh. | Có
-24-221-20 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 短兵犀利臣従善公綿審奉閲 |  (Tờ 24b) Th…i chắc chắn. | Lời phê Tùng Thiện công. | 
+24-221-19 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 章陽渡鹹子闗白藤江止水潺…人力濟辰艱昭馬石馬亦非閔 | ¶ Dịch nghĩ… chẳng nhàn, | Bài thơ dài; Hán 昭馬石馬 có chữ OCR sai, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-221-20 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 短兵犀利臣従善公綿審奉閲 | (Tờ 24b) Th…i chắc chắn. | Lời phê Tùng Thiện công. Hán 短兵犀利 nói binh khí ngắn sắc bén; Việt đoán bình/lợi chắc chắn diễn lệch, giữ nguyên. |
 24-221-B2 | Ngựa đá Chiêu Lăng (昭陵石馬) | BOV |  |  Thần: Phạm …Phụng duyệt: | Dòng ký tên nhóm duyệt chỉ có ở Việt, luồng Hán không có tên tại đây. | 
 24-221-21 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-n | 填寔寫出令觀者自能默會極有深意 |  Cứ thực tả,… rất sâu xa. | Lời bình nhóm duyệt. | 
 24-221-B3 | Ngựa đá Chiêu Lăng (昭陵石馬) | BOV |  |  Thần: Miên …Phụng duyệt. | Dòng ký Miên Trinh không có Hán tương ứng ở cuối mục. | 

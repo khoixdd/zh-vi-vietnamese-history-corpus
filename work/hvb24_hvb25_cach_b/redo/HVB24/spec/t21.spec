@@ -41,30 +41,27 @@
 24-098-07 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 察統罷復召爲御史 | Nhưng tới lúc Lê-Sát thất thế…giữ chức Ngự-Sử.. |  |
 24-098-08 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊以察奸縱欲斬以狥 | [Tờ 21-a] Khi Lê Thái-Tông nhận ra…làm án chém đầu. |  |
 24-098-09 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 擒虎奏察罪雖當死…恐遺譏後世 | Ông liền tâu rằng…lại hậu thế. |  |
-24-098-10 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊乃賜自盡 | Vua Thái-Tông nghe lời tân…được tự tận, |  |
+24-098-10 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊乃賜自盡 | Vua Thái-Tông nghe lời tân…được tự tận, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-098-11 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 宦豎鿄登有寵太尊命定雅樂 | [7ờ 21-b] Lai một lần khác, có tên hoạn thần…chế lại nhã nhạc. ~ [7ờ 21-b] => |  |
 24-098-12 | Bùi Cầm Hổ (裴擒虎) | 1-n | 擒虎諫曰陛下卽位以來…願陛下思之 | Cäm-Hồ can vua rằng…xin bệ-ha nghĩ lại. |  |
-24-098-13 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊又嘗欲充匠工十二人…擒虎言其不可 | Một lần khác, Lê Thái-Tông định chọn…khuyên can là không nên, | Hán 十二人, OCR Việt "20) người" (cần xem ảnh). | Có
-24-098-14 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊雖不用而憚其直 | Những sự can gián như vậy…người ngay thẳng. |  |
+24-098-13 | Bùi Cầm Hổ (裴擒虎) | n-n | 太尊又嘗欲充匠工十二人於…其不可太尊雖不用而憚其直 | ¶ Một lần k… ngay thẳng. | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. Hán 十二人, OCR Việt "20) người" (cần xem ảnh). | Có
 24-098-15 | Bùi Cầm Hổ (裴擒虎) | 1-n | 五年奏請储粮…帝従之 | Năm năm sau, ông lai tâu xin…Vua Thái-Tông làm theo. | Hán 五年 (năm thứ 5), Việt "Năm năm sau". |
 24-098-16 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 是年充如明使奏太平地方事 | Trong năm đó…vùng Thái-Bình (244). - 「(242) Lồ Bạc…trong nội cung.」 | Bỏ chú thích (242)(243) chen giữa câu. |
 24-098-X2 | Bùi Cầm Hổ (裴擒虎) | BO | 明人千府领平州…無得花事 |  | Chú thích nhỏ của nguyên tác về việc biên giới; bản dịch chỉ tóm lược ở chú thích (244) nằm sau phần Nguyên văn, không dóng được. |
 24-098-17 | Bùi Cầm Hổ (裴擒虎) | 1-n | 仁尊太和初遷参知政事尋卒 | [Vờ 22-a] Tới triều Lê Nhân-Tông…Sau đỏ ông mất. |  |
 24-098-18 | Bùi Cầm Hổ (裴擒虎) | 1-n | 世傳拾虎遊學日…被毒死 | Tương truyền rằng…chồng trúng độc chết. |  |
-24-098-19 | Bùi Cầm Hổ (裴擒虎) | 1-n | 有司抵婦罪…事聞得召用 | Quan Hữu-tư…được nhà vua triệu dụng. |  |
+24-098-19 | Bùi Cầm Hổ (裴擒虎) | 1-n | 有司抵婦罪…事聞得召用 | Quan Hữu-tư…được nhà vua triệu dụng. - 「đã gây một dư luận sỏi nồi@@Việt thêm sự kiện gây dư luận; Hán chỉ ghi việc đến tai vua.」 | Tự kiểm: cắt vế Việt thêm, đã lưu _bo. Việt thêm sự kiện gây dư luận; Hán chỉ ghi việc đến tai vua. |
 24-098-20 | Bùi Cầm Hổ (裴擒虎) | 1-n | 所居鴻嶺…鄉人徳之 | [Tờ 22-b] Ở vùng Hỏông-linh…của ông vô cùng. |  |
 24-098-21 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 後汶立祠于白阜山下 | Bởi vậy khi ông mất…đề thờ phụng ông. |  |
 24-098-B1 | Bùi Cầm Hổ (裴擒虎) | BOV |  | Thơ vịnh Bùi-Cầm-Hồ…giải oan hào. » # | Dòng dẫn, "Nguyên văn", chú thích (244)(245), phiên âm. |
 24-098-22 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 柏臺簪筆抑權豪…還同昔日解冤號 | Tạm dịch: «Búi trầm…giải oan hảo ». | Bài thơ. |
 24-098-B2 | Bùi Cầm Hổ (裴擒虎) | BOV |  | (248) (246) Câu nầy…| h Ấn | Chú thích (246)–(248). |
 24-098-X3 | Bùi Cầm Hổ (裴擒虎) | BO | 按浂書朱博爲榻火大夫…故名 |  | Chú thích nhỏ của bài thơ (điển 柏臺), bản dịch không dịch. |
-24-099-01 | Lê Niệm (黎念) | 1-n | 黎念史記…中流矢卒 | LÊ - NIỆM…bị một mũi tên bất ngờ bắn chết, | Ghép tiêu đề Việt. |
+24-099-01 | Lê Niệm (黎念) | 1-n | 黎念史記…中流矢卒 | LÊ - NIỆM…bị một mũi tên bất ngờ bắn chết, | Ghép tiêu đề Việt. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-099-02 | Lê Niệm (黎念) | 1-1 | 念少而聰敏有文武材 | Từ trẻ, Lê-Niệm…văn vÕ loàn Tài. |  |
-24-099-03 | Lê Niệm (黎念) | 1-1 | 太尊紹平初以廕授近侍局正掌 | Khoảng đâu niên hiệu…Cẩn-thi-Cục (219), |  |
+24-099-03 | Lê Niệm (黎念) | 1-1 | 太尊紹平初以廕授近侍局正掌 | Khoảng đâu niên hiệu…Cẩn-thi-Cục (219), | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-099-04 | Lê Niệm (黎念) | 1-1 | 仁尊太和四年除食知内密院事 | [Jờ25-a] Năm thử tư…Nội-Mật-Viện-Sự,. |  |
-24-099-05 | Lê Niệm (黎念) | 1-n | 従黎受征占城…安邦鎮宁慰大使 | Theo Lê-Thụ đi đánh Chiêm-Thành…Tuyêền-Uy Đại-Sử, |  |
-24-099-06 | Lê Niệm (黎念) | 1-1 | 數年召還爲車骑衛同知 | Sau hai năm lại được triệu hỏi…Vệ Đöng-lTri, | Hán 數年 (vài năm), Việt "Sau hai năm". |
-24-099-07 | Lê Niệm (黎念) | 1-1 | 延寕末與阮熾等预定策功 | Đến cuối đời Diên-Ninh…dự thưởng công trang. |  |
+24-099-05 | Lê Niệm (黎念) | n-n | 従黎受征占城有功還轉同知…知延寕末與阮熾等预定策功 | Theo Lê-Thụ… công trang. | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy.  Hán 數年 (vài năm), Việt "Sau hai năm". |
 24-099-B1 | Lê Niệm (黎念) | BOV |  | (249) Theo VIỆT-NAM…(Ác Ìn mm | Chú thích (249) của người dịch. |
 24-099-08 | Lê Niệm (黎念) | 1-1 | 聖尊封功臣八内司馬…亭上侯 | Tới khi Lê Thánh-Tông lên ngôi…Đình-Thượng Hầu. |  |
 24-099-09 | Lê Niệm (黎念) | 1-n | 制文有旦門忠義…必爾公爾侯之濟美 | Bài văn chế về việc này có câu…thưởng khanh cho mỹ mãn. - 「Nhữt môn (rung nghĩa…E2 f2 #).@@Phiên âm và chữ Hán chép lại (OCR hỏng) của câu dẫn trong bản dịch.」 | Bỏ phiên âm và chữ Hán chép lại (OCR hỏng) của câu dẫn, giữ phần "nghĩa là". |

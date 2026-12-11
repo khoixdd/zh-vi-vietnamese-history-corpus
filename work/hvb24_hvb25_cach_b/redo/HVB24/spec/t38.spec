@@ -16,7 +16,7 @@
 24-177-16 | Trịnh Kiểm (鄭檢) | 1-1 | 莫兵效敗遂棄昇隆移居菩提 |  Quản Mạc bị…y tới Bồ-đề. |  | 
 24-177-17 | Trịnh Kiểm (鄭檢) | 1-1 | 十二年以功進上相太國公 |  ¶ Năm thứ m…i-quốc-còng. |  | 
 24-177-18 | Trịnh Kiểm (鄭檢) | 1-1 | 次年病篤表其長子檜代領兵權 |  Năm tiếp th… binh-quyền. |  | 
-24-177-19 | Trịnh Kiểm (鄭檢) | 1-1 | 及卒檜襲次子松争立與檜相拒檜弗敵降于莫 |  Khi ỏng Trị… với họ Mạc, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. | Có
+24-177-19 | Trịnh Kiểm (鄭檢) | 1-1 | 及卒檜襲次子松争立與檜相拒檜弗敵降于莫 | Khi ỏng Trị… với họ Mạc, | Trọn đoạn tiểu truyện; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-177-B1 | Trịnh Kiểm (鄭檢) | BOV |  |  ¶ Thơ Vinh …tư dĩ hạ di. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-177-20 | Trịnh Kiểm (鄭檢) | 1-1 | 卵翼深恩竟不思忍忘盗馬盗…遺表愚兒襲權柄従兹巳下移 |  Tun dich : …dù khác xưa. | Bài thơ; Việt OCR hỏng nhiều, cần ảnh. | Có
 24-178-01 | Võ Văn Uyên, Võ Văn Mật (武文淵武文密) | 1-n | 武文淵武文密史記武文淵嘉禄巴東人少鷙勇遇人 |  ¶ VÕ-VĂN-UY…h quá người. | Ghép tiêu đề Việt. | 
@@ -44,13 +44,13 @@
 24-178-22 | Võ Văn Uyên, Võ Văn Mật (武文淵武文密) | 1-1 | 因亂攖城據上游同胞同氣復…河北勤王倡亦是河西向義流 |  Tạm dịch : …g nghĩa lưu. | Bài thơ. | 
 24-178-B2 | Võ Văn Uyên, Võ Văn Mật (武文淵武文密) | BOV |  |  ° 3 ¶ LŨ 20… TỒNG-VỊNH H | Rác cuối trang và dòng đầu trang trước tiêu đề. | 
 24-179-01 | Hoàng Đình Ái (黄廷愛) | n-n | 黄廷愛史記黄廷愛永祿人勇…尊世累従征伐有功封廣西侯 |  HOÀNG-ĐÌNH-…ng-tây-hiìu. | Ghép tiêu đề; gộp vì dấu phẩy. Việt nhầm triều 英尊 thành Trang Tông. | 
-24-179-02 | Hoàng Đình Ái (黄廷愛) | 1-n | 中尊順平中擊莫賊于馬江英…襲擊莫眾於人安皆先登有功 |  Giữa năm ni…ởu, có công, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-179-02 | Hoàng Đình Ái (黄廷愛) | 1-n | 中尊順平中擊莫賊于馬江英…襲擊莫眾於人安皆先登有功 | Giữa năm ni…ởu, có công, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-179-03 | Hoàng Đình Ái (黄廷愛) | 1-1 | 正治二年以功進榮郡公尋合…西所至賊皆破潰遂畱鎮諒山 |  ¶ Nam thứ h…ủ Lqang-sơn. |  | 
 24-179-04 | Hoàng Đình Ái (黄廷愛) | 1-n | 四年莫敬典越海八寇乃召還清化拒敵敬典尋退 |  ¶ Nám thứ t…ải lui quân. |  | 
 24-179-05 | Hoàng Đình Ái (黄廷愛) | 1-1 | 十三年鄭檢子檜作亂降賊引敵兵犯安場行在 |  ® ¶ Nim thử…i An-trường. |  | 
 24-179-06 | Hoàng Đình Ái (黄廷愛) | 1-1 | 廷愛駐兵金盃江率諸將八謁誓以討賊 |  Ông Đình-Ai…n giết giác. |  | 
 24-179-07 | Hoàng Đình Ái (黄廷愛) | 1-1 | 是辰鄭松爲都將出師廷愛與…訓出右路畧定玉山農貢而還 |  Lúc ấy, Trị…-cống mà về. |  | 
-24-179-08 | Hoàng Đình Ái (黄廷愛) | 1-1 | 世尊嘉㤗元年進位太傳 |  ¶ Năm thứ n…ức Thải-phó, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-179-08 | Hoàng Đình Ái (黄廷愛) | 1-1 | 世尊嘉㤗元年進位太傳 | ¶ Năm thứ n…ức Thải-phó, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-179-B1 | Hoàng Đình Ái (黄廷愛) | BOV |  |  ¶ . Ể 4 Lư,…(xACv | Rác/dòng đầu trang. | 
 24-179-09 | Hoàng Đình Ái (黄廷愛) | 1-1 | 光興四年賊將敦讓等大舉八寇越海八廣昌屯唐囊山 |  ¶ Năm thử t… Đường-nang. |  | 
 24-179-10 | Hoàng Đình Ái (黄廷愛) | 1-1 | 世尊命統領諸将禦之廷愛分…大戰斬六百餘級生擒二大将 |  Vua Thế-tôn…i Đại-tướng. |  | 
@@ -79,4 +79,4 @@
 24-180-11 | Lê Cập Đệ (黎及第) | 1-1 | 松覺之陽爲不知多以金遺之 |  Tên Tùng bi… òng Cập.Đệ. |  | 
 24-180-12 | Lê Cập Đệ (黎及第) | 1-n | 及第來謝因使刀手伏于幕下…驚怖於是部卒震懾無敢動者 |  Ông Cập-Đệ …m vọng động. | Gộp vì dấu phẩy nối các diễn biến giết Cập Đệ. | 
 24-180-B1 | Lê Cập Đệ (黎及第) | BOV |  |  Thơ Vịnh Lê…h thân danh, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-180-13 | Lê Cập Đệ (黎及第) | 1-1 | 安場引避假城成又使浮舟欲…鬩墙心曷定金川先已溺身名 |  Tạam-dịch :…tuồi và tên, | Bài thơ; dấu phẩy cuối trọn bài OCR. | 
+24-180-13 | Lê Cập Đệ (黎及第) | 1-1 | 安場引避假城成又使浮舟欲…鬩墙心曷定金川先已溺身名 | Tạam-dịch :…tuồi và tên, | Bài thơ; dấu phẩy cuối trọn bài OCR. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

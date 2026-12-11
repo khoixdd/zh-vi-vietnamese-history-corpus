@@ -1,4 +1,4 @@
-24-095-01 | Nguyễn Trãi (阮廌) | 1-n | 既薦音豸史記…葉溪人 | NGUYÊN - TRÃI…huyện Thượng-phúc. ~ Thn EO Sử-ký=>Theo Sử-ký | Ghép tiêu đề Việt. |
+24-095-01 | Nguyễn Trãi (阮廌) | 1-n | 既薦音豸史記…葉溪人 | NGUYÊN - TRÃI…huyện Thượng-phúc. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ Thn EO Sử-ký=>Theo Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-095-02 | Nguyễn Trãi (阮廌) | 1-n | 弱冠以义章名世…無不淹貫 | Từ lúc còn trẻ tuổi…quán triệt. |  |
 24-095-03 | Nguyễn Trãi (阮廌) | 1-1 | 年二十一登胡漢蒼…官御史堂 | [Tờ 11-a] Năm hai mươi mốt tuổi…Ngụ-sủ-đài. |  |
 24-095-04 | Nguyễn Trãi (阮廌) | 1-n | 父飛卿亦仕胡…爲所虜 | Cha là Phi-Khanh…bắt luôn. |  |

@@ -10,16 +10,16 @@
 24-226-10 | Tứ phụ đồ (四輔圖) | 1-n | 尊室陳日章謀誅季犛藝皇亦以爲懷異殺之 |  ¶ Một người… mà giết đi. |  | 
 24-226-11 | Tứ phụ đồ (四輔圖) | 1-1 | 至是合畫四輔圖賜之 |  ¶ Đến bây g… cho Quý Ly. |  | 
 24-226-12 | Tứ phụ đồ (四輔圖) | 1-1 | 後上皇夢見睿宗領軍來且誦…已定興七事不在前頭在後頭 |  Sau Thượng …òn đẳng sau. - 「qTrung gian duy hữu Xích Chủy Hầu…Tạm dịch (nghĩa đen):@@Phiên âm và chữ Hán OCR hỏng bài thơ trong mộng.」 | Giữ trọn bốn câu thơ trong mộng. | 
-24-226-13 | Tứ phụ đồ (四輔圖) | 1-1 | 藝尊自析其字赤髯季犛也白…也口王國也其興亡在後見之 |  ¶ Nghệ Tông…nầy sẽ thấy, |  | 
-24-226-14 | Tứ phụ đồ (四輔圖) | 1-n | 藝尊深思之而勢巳不可爲因…季犛免冠謝誓以不敢有異圖 |  ¶ Suy diển … đồ gì khác, - 「QUYÊN 10 iu@@Dòng đầu trang.」 | Giữ trọn lời vua và lời thề; trọn đoạn kết dấu phẩy OCR cần ảnh. | Có
+24-226-13 | Tứ phụ đồ (四輔圖) | 1-1 | 藝尊自析其字赤髯季犛也白…也口王國也其興亡在後見之 | ¶ Nghệ Tông…nầy sẽ thấy, | Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đã đối chiếu toàn bộ hai vế trên luồng chữ; sự kiện, lời nói hoặc toàn bài thơ cùng phạm vi; không phát hiện vế thêm/lược hay ghép sai. Cần ảnh: tên riêng Hán OCR hỏng hoặc dấu phẩy cuối đoạn. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-226-14 | Tứ phụ đồ (四輔圖) | 1-n | 藝尊深思之而勢巳不可爲因…季犛免冠謝誓以不敢有異圖 | ¶ Suy diển … đồ gì khác, - 「QUYÊN 10 iu@@Dòng đầu trang.」 | Giữ trọn lời vua và lời thề; trọn đoạn kết dấu phẩy OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-226-15 | Tứ phụ đồ (四輔圖) | 1-1 | 未幾藝尊崩季犛自爲八内輔…平章軍國重事宣忠衛國大王 |  ¶ Sau đó ch…c Đại Vương. |  | 
-24-226-16 | Tứ phụ đồ (四輔圖) | 1-1 | 季犛有簒奪之心乃逼順尊禅…帝太子年甫三嵗受禅不能拜 |  ¶ Quỷ Ly rắ…ng biết lạy, | Trọn đoạn cuối OCR, cần ảnh. | Có
+24-226-16 | Tứ phụ đồ (四輔圖) | 1-1 | 季犛有簒奪之心乃逼順尊禅…帝太子年甫三嵗受禅不能拜 | ¶ Quỷ Ly rắ…ng biết lạy, | Trọn đoạn cuối OCR, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-226-17 | Tứ phụ đồ (四輔圖) | 1-1 | 季犛自稱輔政太師國祖章皇興烈大王 |  ¶ Quý Lytự …t Đại Yương. |  | 
 24-226-18 | Tứ phụ đồ (四輔圖) | 1-1 | 二年弑順尊尋廢少帝爲保寧王簒位白立國號大虞改姓胡 |  ¶ Năm sau Q…làm họ IHIồ. |  | 
-24-226-19 | Tứ phụ đồ (四輔圖) | 1-1 | 未渝年山皆〇成〇語以城洪…蒼又六年父子皆爲明人所虜 |  Trị vì chưa…ải sang Tàu, | Đoạn Hán hỏng "山皆〇成〇語以城洪位冶", giữ nguyên, cần ảnh. | Có
+24-226-19 | Tứ phụ đồ (四輔圖) | 1-1 | 未渝年山皆〇成〇語以城洪…蒼又六年父子皆爲明人所虜 | Trị vì chưa…ải sang Tàu, | Đoạn Hán hỏng "山皆〇成〇語以城洪位冶", giữ nguyên, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-226-B1 | Tứ phụ đồ (四輔圖) | BOV |  |  ¶ Vịnh Tử P…ng quyến ưu, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-226-20 | Tứ phụ đồ (四輔圖) | 1-1 | 周公輔成王霍光輔漢昭武侯…深籌巧合四輔圖足答寵眷優 |  Tạm dịch: ¶…n bù ơn sâu. | Bài thơ dài giữ trọn. | 
-24-226-21 | Tứ phụ đồ (四輔圖) | 1-1 | 獨摘出霍光武侯意自簡括末…廷評臣阮有立臣陳文係奉閱 |  ¶ Phê binh:…phụng duyệt, | Lời bình Phạm Phú Thứ và đồng duyệt. | 
+24-226-21 | Tứ phụ đồ (四輔圖) | 1-1 | 獨摘出霍光武侯意自簡括末…廷評臣阮有立臣陳文係奉閱 | ¶ Phê binh:…phụng duyệt, | Lời bình Phạm Phú Thứ và đồng duyệt. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-227-01 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 逋姑捷胡氏簒位八年明遣張…王爵胡氏戰敗被擒槛送京燕 |  ¶ CHIẾN THẮ…ng Yên Kinh. | Ghép tiêu đề Việt. | 
 24-227-02 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 明人至我國遂擄掠女子玉帛…收陳氏宗室及舊臣頭目以歸 |  ¶ Quân Minh… về qui phụ. |  | 
 24-227-03 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 是年冬十月陳藝宗次子簡定…建元興慶與明人戰敗奔乂安 |  Vào khoảng …ào Nghệ .Xn. |  | 
@@ -28,8 +28,8 @@
 24-227-06 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 鄧悉今諸軍植樁及両岸築壘晟亦分水步相持 |  Đặng Tất sa…ộ ra cầm cự. |  | 
 24-227-07 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 帝援桴鼓之令諸軍乘機縱拏…軍十萬餘獨沐晟脱走古弄城 |  Vua thân hà…ành Cô Lộng. |  | 
 24-227-08 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 帝謂諸軍曰乘破竹之勢席卷…不及掩耳進攻束開破之必矣 |  ¶ Giản-Định…ả giác vậy.» |  | 
-24-227-09 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 悉日且收餘衆毋致後患猶豫…分軍圖各城檄諸路行軍討賊 |  ¶ Đáng Tất …n dánh giặc, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
-24-227-10 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 次年内人阮簣密奏悉與將軍…景真專權宜早圖之帝遂殺悉 |  ¶ Qua năm s…ết Đặng Tất, | Trọn đoạn; dấu câu cuối OCR cần ảnh. | Có
+24-227-09 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 悉日且收餘衆毋致後患猶豫…分軍圖各城檄諸路行軍討賊 | ¶ Đáng Tất …n dánh giặc, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
+24-227-10 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 次年内人阮簣密奏悉與將軍…景真專權宜早圖之帝遂殺悉 | ¶ Qua năm s…ết Đặng Tất, | Trọn đoạn; dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-227-11 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 悉子鄧容憤父死非其辜領軍…是爲重光帝尊簡定爲太上皇 |  ¶ Con Tất l…hượng Hoàng. |  | 
 24-227-12 | Chiến thắng Bô Cô (逋姑捷) | 1-n | 後重光與簡定有隙會明張輔至簡趸爲輔所獲送金陵被害 |  Về sau, Trù…ại ở bên ấy. |  | 
 24-227-13 | Chiến thắng Bô Cô (逋姑捷) | 1-1 | 長安今安慶府 |  ¶ Trường Áu…hủ An Khánh. |  | 
@@ -66,12 +66,12 @@
 24-229-13 | Diệt Chiêm Thành (滅占城) | 1-1 | 占城之先自漢煩帝世日南郡…連殺其令自立爲王號林邑國 |  ¶ Nói về sự…u là Lâm Áp. |  | 
 24-229-14 | Diệt Chiêm Thành (滅占城) | 1-n | 至東普其王范文告交州剌史…北境横山爲界自是屡侵驩愛 |  ¶ Đến đời Đ…ùng Hoan Ái. |  | 
 24-229-15 | Diệt Chiêm Thành (滅占城) | 1-1 | 唐世亦称壤王 |  ¶ Nhà Đường… Hoàn Yương. |  | 
-24-229-16 | Diệt Chiêm Thành (滅占城) | 1-1 | 元和初安南都護張舟拏破之徙國於占因號占城國 |  Khoảng đầu …Chiêm Thành, |  | 
+24-229-16 | Diệt Chiêm Thành (滅占城) | 1-1 | 元和初安南都護張舟拏破之徙國於占因號占城國 | Khoảng đầu …Chiêm Thành, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-229-B1 | Diệt Chiêm Thành (滅占城) | BOV |  |  ¶ Chủ ihích…dễ viết lầm, | Chú thích (1) của người dịch về chữ châu/dan. | 
 24-229-17 | Diệt Chiêm Thành (滅占城) | 1-1 | 歷丁李陳黎屡爲邉患 |  ¶ Trải qua …iởi nước tá. |  | 
 24-229-18 | Diệt Chiêm Thành (滅占城) | 1-1 | 黎大行嘗破其國夷其城池毁其尊廟 |  Vua Lê Đại …iên) của họ. |  | 
 24-229-19 | Diệt Chiêm Thành (滅占城) | 1-1 | 李太宗獲其主乍斗李仁尊擒…渴真所獲黎仁宗拾其主賁該 |  Lý Thái Tòn…m là Bí Cai. | Vài tên vua/chúa trong Hán bị lược âm OCR, giữ nguyên và cần ảnh. | Có
-24-229-20 | Diệt Chiêm Thành (滅占城) | 1-1 | 然乍貢乍叛至聖尊始盡平其…國始減蓝京令在清化瑞原縣 |  Họ chịu nạp…h Uhanh-Hóa, | Gộp vì dấu phẩy nối sau diệt quốc; Việt nhầm Thánh Tông thành Thái Tông, giữ note. | 
+24-229-20 | Diệt Chiêm Thành (滅占城) | 1-1 | 然乍貢乍叛至聖尊始盡平其…國始減蓝京令在清化瑞原縣 | Họ chịu nạp…h Uhanh-Hóa, | Gộp vì dấu phẩy nối sau diệt quốc; Việt nhầm Thánh Tông thành Thái Tông, giữ note. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-229-B2 | Diệt Chiêm Thành (滅占城) | BOV |  |  Diệt Chiêm …n đảo trách, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-229-21 | Diệt Chiêm Thành (滅占城) | 1-1 | 蠢爾占城蠻逖居林邑地簒奪…疾惡亦已甚興廢継絶焉逃責 |  Tạm dịch : …hòng bỏ qua. | Bài thơ dài giữ trọn. | 
 24-229-B3 | Diệt Chiêm Thành (滅占城) | BOV |  |  ¶ (2) Đưởng…i thải binh. | Chú thích (2)(3) của người dịch sau bài thơ. | 
