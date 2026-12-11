@@ -26,10 +26,10 @@
 24-163-B2 | Lý Thường Kiệt (李常傑) | BOV |  |  (13) Cung :…là thiểu dải | Chú thích (13) của người dịch. | 
 24-164-01 | Dương Tự Minh (楊嗣明) | 1-n | 楊嗣明史記楊嗣明太原人初爲富良府首領 |  ¶ DƯƠNG-TỰ.…ủ Phú-lương. | Ghép tiêu đề Việt. | 
 24-164-02 | Dương Tự Minh (楊嗣明) | 1-1 | 李英宗大定三年命如廣淵州招集流民 |  ¶ Nam thử b…tập lưu dân. |  | 
-24-164-03 | Dương Tự Minh (楊嗣明) | 1-n | 四年詔勾管陸路諸沿邊溪峒公事尋答主妻之拜駙馬郎 |  Nam thử tư,…Phò-ma Lang. | Chữ Hán 答主 có thể OCR sai, cần xem ảnh. | Có
+24-164-03 | Dương Tự Minh (楊嗣明) | 1-n | 四年詔勾管陸路諸沿邊溪峒公事尋答主妻之拜駙馬郎 ~ 尋答主=>尋以公主 | Nam thử tư,…Phò-ma Lang. ~ Nam thử=>Năm thứ;dường=>đường;động Sau=>động. Sau | Ảnh ghi 尋以公主妻之; khôi phục OCR Hán. Lỗi dịch: Hán 沿邊溪峒 là các khê động ven biên, bản dịch in các đường gần khe, gần động; giữ nguyên. OCR Việt Nam thử→Năm thứ (ảnh PDF trung tr.166). OCR Việt dường→đường (ảnh PDF trung tr.166). OCR Việt động Sau→động. Sau (ảnh PDF trung tr.166). OCR Hán 尋答主→尋以公主 (ảnh PDF Hán trung tr.160). Đã xem ảnh PDF Việt trung tr.166; Hán cùng tập tr.160. |
 24-164-04 | Dương Tự Minh (楊嗣明) | 1-1 | 六年宋妖人譚友諒寇廣淵州 |  Nám thứ sâu… Quang-uyên. |  | 
 24-164-05 | Dương Tự Minh (楊嗣明) | 1-1 | 命嗣明與阮汝梅等討之 |  Vua sai ông…Mai di đánh. |  | 
-24-164-06 | Dương Tự Minh (楊嗣明) | 1-1 | 拔通農卅隴堵隘擒其黨伯大等二十一人還于宋呆 |  Các ông đan…ho nhà Tống. | Chữ 呆 dính cuối vế Hán, cần ảnh. | Có
+24-164-06 | Dương Tự Minh (楊嗣明) | 1-1 | 拔通農卅隴堵隘擒其黨伯大等二十一人還于宋呆 ~ 卅=>州;宋呆=>宋 | Các ông đan…ho nhà Tống. ~ đanh=>đánh;Thỏng-nông=>Thông-nông;dược=>được;Bà-Dại=>Bà-Đại;đông dáng=>đồng đảng | Ảnh ghi 通農州、伯大、二十一人還于宋; bản Việt in Bà-Đại và hai mươi mốt, giữ chữ bản dịch. OCR Việt đanh→đánh (ảnh PDF trung tr.166). OCR Việt Thỏng-nông→Thông-nông (ảnh PDF trung tr.166). OCR Việt dược→được (ảnh PDF trung tr.166). OCR Việt Bà-Dại→Bà-Đại (ảnh PDF trung tr.166). OCR Việt đông dáng→đồng đảng (ảnh PDF trung tr.166). OCR Hán 卅→州 (ảnh PDF Hán trung tr.160,161). OCR Hán 宋呆→宋 (ảnh PDF Hán trung tr.160,161). Đã xem ảnh PDF Việt trung tr.166; Hán cùng tập tr.160,161. |
 24-164-07 | Dương Tự Minh (楊嗣明) | 1-1 | 邕卅守趙愿詐爲誥勅以邀灰諒 |  Người trấn …g Hữu-Lượng. |  | 
 24-164-08 | Dương Tự Minh (楊嗣明) | 1-1 | 遂奉錮章地圖以献 |  Hưu-Lượng b…ho Vua Tống. |  | 
 24-164-09 | Dương Tự Minh (楊嗣明) | 1-1 | 至楊山寨愿执送廣西経畧帥司斬之 |  Lúc đến trạ…tây chém di. |  | 
@@ -47,8 +47,8 @@
 24-165-07 | Võ Đới (武帶) | 1-1 | 黎太后以金賂帶及监守者 |  Bà Lẻ Thải-…ời giam giữ. |  | 
 24-165-08 | Võ Đới (武帶) | 1-1 | 阮楊諫之帶不従 |  Ông Nguyễn-… không chịu. |  | 
 24-165-09 | Võ Đới (武帶) | 1-n | 英武卒免死坐配尋赦出復官…八闕庭其罪莫大不如早除之 |  Tên Anh-Võ …hử cho sớm». | Gộp lời nói; không cắt tại dấu phẩy. | 
-24-165-10 | Võ Đới (武帶) | 1-1 | 蠡莫之覺可其奏 |  Vua Anh-TLô…tâu là phải. | OCR Hán đầu câu hỏng, cần ảnh. | Có
-24-165-11 | Võ Đới (武帶) | 1-1 | 英武命捕帶等下獄治之遂遇害精切操縱自既 |  Tên Anh-Võ …đều ngộ hại. | Chữ nhỏ 精切操縱自既 chép liền; vị trí/ý nghĩa cần ảnh. | Có
+24-165-10 | Võ Đới (武帶) | 1-1 | 蠡莫之覺可其奏 ~ 蠡=>英尊 | Vua Anh-TLô…tâu là phải. ~ Anh-TLông=>Anh-Tông | Ảnh ghi 英尊莫之覺可其奏; sửa chữ đầu bị OCR sai, không thay nghĩa bản dịch. OCR Việt Anh-TLông→Anh-Tông (ảnh PDF trung tr.168). OCR Hán 蠡→英尊 (ảnh PDF Hán trung tr.163). Đã xem ảnh PDF Việt trung tr.168; Hán cùng tập tr.163. |
+24-165-11 | Võ Đới (武帶) | 1-1 | 英武命捕帶等下獄治之遂遇害精切操縱自既 - 「用典精切操縱自如」 ~ 精切操縱自既=>用典精切操縱自如 | Tên Anh-Võ …đều ngộ hại. ~ bó vào=>bỏ vào;trị tôi=>trị tội;các Ông=>các ông | Ảnh chữ nhỏ là 用典精切操縱自如, lời bình bài thơ; bản dịch lược nên cắt riêng khỏi câu văn. Chữ hỏng 既 sửa theo ảnh 如 trước khi cắt. OCR Việt bó vào→bỏ vào (ảnh PDF trung tr.168). OCR Việt trị tôi→trị tội (ảnh PDF trung tr.168). OCR Việt các Ông→các ông (ảnh PDF trung tr.168). OCR Hán 精切操縱自既→用典精切操縱自如 (ảnh PDF Hán trung tr.164). Đã xem ảnh PDF Việt trung tr.168; Hán cùng tập tr.164. |
 24-165-B1 | Võ Đới (武帶) | BOV |  |  Thơ Vịnh Vo…ạn thủy qui. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-165-12 | Võ Đới (武帶) | 1-1 | 憂嫪毒亂宮闈大蹇朋來壬指…焚身由自取不思養虎患誰歸 | Tạm dịch : …ọa đến mình, | Bài thơ. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-165-B2 | Võ Đới (武帶) | BOV |  |  \ (14) Tên … bị (ru-di.. | Chú thích (14) của người dịch. | 

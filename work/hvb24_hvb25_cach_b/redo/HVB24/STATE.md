@@ -28,3 +28,7 @@ Không có ảnh/PDF trong repo. Tự kiểm đọc trên hai luồng chữ, kh�
 ## Soát ảnh ưu tiên — cập nhật 11/12/2026 20:58
 
 Đã soát ảnh 20/80 cặp trong can_xem_anh_uu_tien.tsv. Tổng cặp 3177; tổng cờ Có 397; cờ ưu tiên còn 59; cờ ngoài 80 giữ nguyên 338. Rebuild --ha-from 40 và validate: LỖI: không có. Các số 417 cờ ở phần bàn giao phía trên là trước lượt kiểm ảnh này. Chỉ sửa 20 id đầu; PDF đọc từ Data, không sửa Data hoặc commit PDF/ảnh.
+
+## Soát ảnh ưu tiên — mốc 40/80
+
+Số liệu export24.py: đã xem 40/80; tổng cặp 3177; tổng cờ Có 377; cờ ưu tiên còn 39; cờ ngoài 80 giữ nguyên 338. Cặp sửa OCR Hán 32, Việt 32, MASK 0. Rebuild --ha-from 40; validate LỖI: không có, CẢNH BÁO: không có. Log anh_21_40_*.log.

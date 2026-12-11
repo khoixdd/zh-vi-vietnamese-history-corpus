@@ -15,7 +15,7 @@
 24-156-14 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 謙益因與其副作詩頌其事 |  Ông Khiêm-Í…i khen tụng. |  | 
 24-156-15 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 毓珣以聞雍正帝嘉之 |  Ông Dục-Tuâ…ợc vua khen. |  | 
 24-156-16 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 至漢口清帝遣道官宣㫖凢貢使所經之他增加供給 |  Lúc ông Khi…a cung-cấp». |  | 
-24-156-17 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 旣至燕八見清帝慰問備至賜御書日南世祚世禄四字 |  Lúc ông đến…am thế tộ ». | Chữ nhỏ 世禄 chép liền trong file; có thể là dị bản giải nghĩa, cần ảnh. | Có
+24-156-17 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 旣至燕八見清帝慰問備至賜御書日南世祚世禄四字 ~ 八見=>入見;世禄=> | Lúc ông đến…am thế tộ ». ~ bốnchữ:e‹g g x 3=>bốn chữ: « 日 南 世 祚 | Ảnh ghi 日南世祚四字, không có 世禄; loại ký tự OCR chen. Bản Việt in đủ bốn chữ. OCR Việt bốnchữ:e‹g g x 3→bốn chữ: « 日 南 世 祚 (ảnh PDF trung tr.143). OCR Hán 八見→入見 (ảnh PDF Hán trung tr.133). OCR Hán 世禄→ (ảnh PDF Hán trung tr.133). Đã xem ảnh PDF Việt trung tr.143; Hán cùng tập tr.133. |
 24-156-18 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 又諭以國王好書崇儒增賞書三部 |  Vua Thanh l…bộ sách quí. |  | 
 24-156-19 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 還遷都御史進兵部尚書参従 |  Khi về nước…thư Bộ Binh. |  | 
 24-156-20 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 居政府終一年尋出爲清化畱守卒于鎮 |  Làm việc ở …t ở trấn ấy. |  | 
@@ -25,7 +25,7 @@
 24-156-24 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 物論惜之 |  Dư luận khi…ấy đều tiếc. |  | 
 24-156-B2 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | BOV |  |  -| …-nghĩa-Thân. | Dòng đầu trang, dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-156-25 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 專對馳名國有人能廻主眷倍…恰與聯珠似猶譲南昌大義伸 |  Tạm dịch: Đ…ỏ nghĩa đời. | Bài thơ; lời giải thích tên ngắn trong ngoặc giữ nguyên. | 
-24-156-26 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-n | 陳建琛也琛南昌人一云東潮人 |  Chú-thích :…đông-triều). | Chú thích có Hán tương ứng; chữ Hán tên nhân vật OCR hỏng 陳建琛, cần ảnh. | Có
+24-156-26 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-n | 陳建琛也琛南昌人一云東潮人 ~ 陳建琛=>陳廷琛 | Chú-thích :…đông-triều). ~ nghïa=>nghĩa | Ảnh ghi 陳廷琛. Lỗi dịch: Hán 一云東潮人 (một thuyết nói người Đông Triều), bản dịch in người ở Nhứt-vân-đông-triều; giữ lời dịch. OCR Việt nghïa→nghĩa (ảnh PDF trung tr.144). OCR Hán 陳建琛→陳廷琛 (ảnh PDF Hán trung tr.134). Đã xem ảnh PDF Việt trung tr.144; Hán cùng tập tr.134. |
 24-156-27 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 黎睿尊探花官中書侍郎 |  Dưới triều …hơ Thị-lang. |  | 
 24-156-28 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-n | 睿尊征占不返廢帝丘遣廷墚訃于明言睿尊巡邊溺死 |  Vua Duệ-Tôn…ị chết đuối. |  | 
 24-156-29 | Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益) | 1-1 | 明人辭以三不予廷琛争辨 |  Người Minh … tranh biện. |  | 

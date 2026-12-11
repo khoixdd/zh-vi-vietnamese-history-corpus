@@ -1,4 +1,4 @@
-24-159-01 | Đoàn Nguyễn Thục (段院俶) | 1-n | 段院俶史記段院俶瓊琼瑰人 |  ¶ ĐOAN.NGUY… Quỳnh-Khỏi. | Ghép tiêu đề; tên 段院俶 trong luồng có chữ OCR sai, giữ nguyên. | Có
+24-159-01 | Đoàn Nguyễn Thục (段院俶) | 1-n | 段院俶史記段院俶瓊琼瑰人 ~ 院=>阮;院=>阮;瓊琼瑰=>瓊瑰 | ¶ ĐOAN.NGUY… Quỳnh-Khỏi. ~ ĐOAN.NGUYEN.THUGC=>ĐOÀN-NGUYỄN-THÚC;Đoàn-nguguyễn-Thúc=>Đoàn-nguyễn-Thúc;Quỳnh-Khỏi=>Quỳnh-Khôi | Ảnh tên mục và sử chép ghi 段阮俶、瓊瑰; sửa chữ OCR theo ảnh. OCR Việt ĐOAN.NGUYEN.THUGC→ĐOÀN-NGUYỄN-THÚC (ảnh PDF trung tr.150). OCR Việt Đoàn-nguguyễn-Thúc→Đoàn-nguyễn-Thúc (ảnh PDF trung tr.150). OCR Việt Quỳnh-Khỏi→Quỳnh-Khôi (ảnh PDF trung tr.150). OCR Hán 院→阮 (ảnh PDF Hán trung tr.141). OCR Hán 院→阮 (ảnh PDF Hán trung tr.141). OCR Hán 瓊琼瑰→瓊瑰 (ảnh PDF Hán trung tr.141). Đã xem ảnh PDF Việt trung tr.150; Hán cùng tập tr.141. |
 24-159-02 | Đoàn Nguyễn Thục (段院俶) | 1-1 | 黎顯尊景興中進士 |  Năm niên-hi…đậu Tiến-sĩ. |  | 
 24-159-03 | Đoàn Nguyễn Thục (段院俶) | 1-n | 性耿介剛道累官僉都御史 |  Tính ông cả…m-đỏ-ngự-sử. |  | 
 24-159-04 | Đoàn Nguyễn Thục (段院俶) | n-n | 以母憂去職两起復皆固辞㑹…詳音義爲黨援朝廷方議攻討 |  (tờ 26b) Vì…ề đánh giẹp. | Gộp do câu Việt nối dấu phẩy. Lỗi nghĩa: 母憂 (tang mẹ), Việt "bà cụ ... lo cho ông"; chú nghĩa tên Lê Duy Mật chép liền trong file. | 
@@ -54,7 +54,7 @@
 24-161-06 | Phạm Cự Lượng (范巨倆) | 1-1 | 軍士皆呼萬崴 |  Lúc ấy quân… hô vạn tuế. |  | 
 24-161-07 | Phạm Cự Lượng (范巨倆) | 1-1 | 太后聞之卽以龍衮加桓身 |  Bà Thái-hậu…Lè-Hoàn mặc. |  | 
 24-161-08 | Phạm Cự Lượng (范巨倆) | 1-1 | 桓遂卽位是爲黎大行 |  Ông Lê-Hoàn…ành (tờ 2a). |  | 
-24-161-09 | Phạm Cự Lượng (范巨倆) | 1-1 | 天福六年進太保尉尋卒纠 |  Năm thứ sáu…ủy, rồi mất. | Chữ 纠 dính cuối truyện trong luồng, cần xem ảnh. | Có
+24-161-09 | Phạm Cự Lượng (范巨倆) | 1-1 | 天福六年進太保尉尋卒纠 ~ 太保尉=>太尉;纠=> | Năm thứ sáu…ủy, rồi mất. | Ảnh ghi 天福六年進太尉尋卒; 保 và 纠 là ký tự OCR thừa; bản dịch phù hợp. OCR Hán 太保尉→太尉 (ảnh PDF Hán trung tr.151). OCR Hán 纠→ (ảnh PDF Hán trung tr.151). Đã xem ảnh PDF Việt trung tr.158; Hán cùng tập tr.151. |
 24-161-B1 | Phạm Cự Lượng (范巨倆) | BOV |  |  (1) Tức áo …họ tân huân, | Chú thích (1), dòng dẫn và phiên âm. | 
 24-161-10 | Phạm Cự Lượng (范巨倆) | 1-1 | 丁朝膴仕大將軍奉命興師禦…國疑圖報日遽尊十道樹新勲 |  Tạm dịch : …đế quân (4). | Bài thơ. | 
 24-161-B2 | Phạm Cự Lượng (范巨倆) | BOV |  |  (2) Quản ; … Quân : vua. | Chú thích (2)(3)(4). | 

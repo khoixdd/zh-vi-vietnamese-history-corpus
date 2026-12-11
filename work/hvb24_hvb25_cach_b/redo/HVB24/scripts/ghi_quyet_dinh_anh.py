@@ -32,12 +32,17 @@ for p in paths:
   id=parse(ln)[0]
   if id not in dec:out.append(ln);continue
   d=dec[id];r=old[id]['row'].copy();assert old[id]['spec']==p.name
+  for raw in d.get('go_bo_han',[]):
+   assert (' - 「'+raw+'」') in r[3]
+   r[3]=r[3].replace(' - 「'+raw+'」','',1)
   if d.get('go_bo_viet'):
    for anchor in d['go_bo_viet']:
     pat=r' - 「[^」]*」';matches=[m for m in re.finditer(pat,r[4]) if anchor in m.group()];assert len(matches)==1,(id,anchor)
     r[4]=r[4][:matches[0].start()]+r[4][matches[0].end():]
   for raw in d.get('han_cat',[]):
    a,*tail=r[3].split(' ~ ',1);r[3]=a+' - 「'+raw+'」'+(' ~ '+tail[0] if tail else '')
+  for raw in d.get('viet_cat',[]):
+   a,*tail=r[4].split(' ~ ',1);r[4]=a+' - 「'+raw+'」'+(' ~ '+tail[0] if tail else '')
   r[3]=add_rep(r[3],d.get('han_sua',[]));r[4]=add_rep(r[4],d.get('viet_sua',[]))
   note=d['note'];tap=allowed[id]['tap_viet'];vp=','.join(map(str,d['viet_pdf']));hp=','.join(map(str,d['han_pdf']))
   for a,z in d.get('viet_sua',[]):note+=f' OCR Việt {a}→{z} (ảnh PDF {tap} tr.{vp}).'

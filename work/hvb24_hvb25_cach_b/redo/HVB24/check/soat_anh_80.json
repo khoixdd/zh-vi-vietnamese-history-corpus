@@ -468,5 +468,683 @@
     ],
     "note": "Ảnh ghi 未識虞庭有是無; 2四 là rác nhận dạng, sửa bằng phép thay theo ảnh. Việt tr.141 in minh-quân.",
     "can_kiem_anh": ""
+  },
+  "24-156-17": {
+    "han_pdf": [
+      133
+    ],
+    "viet_pdf": [
+      143
+    ],
+    "note": "Ảnh ghi 日南世祚四字, không có 世禄; loại ký tự OCR chen. Bản Việt in đủ bốn chữ.",
+    "han_sua": [
+      [
+        "八見",
+        "入見"
+      ],
+      [
+        "世禄",
+        ""
+      ]
+    ],
+    "viet_sua": [
+      [
+        "bốnchữ:e‹g g x 3",
+        "bốn chữ: « 日 南 世 祚"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-156-26": {
+    "han_pdf": [
+      134
+    ],
+    "viet_pdf": [
+      144
+    ],
+    "note": "Ảnh ghi 陳廷琛. Lỗi dịch: Hán 一云東潮人 (một thuyết nói người Đông Triều), bản dịch in người ở Nhứt-vân-đông-triều; giữ lời dịch.",
+    "han_sua": [
+      [
+        "陳建琛",
+        "陳廷琛"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "nghïa",
+        "nghĩa"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-159-01": {
+    "han_pdf": [
+      141
+    ],
+    "viet_pdf": [
+      150
+    ],
+    "note": "Ảnh tên mục và sử chép ghi 段阮俶、瓊瑰; sửa chữ OCR theo ảnh.",
+    "han_sua": [
+      [
+        "院",
+        "阮"
+      ],
+      [
+        "院",
+        "阮"
+      ],
+      [
+        "瓊琼瑰",
+        "瓊瑰"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "ĐOAN.NGUYEN.THUGC",
+        "ĐOÀN-NGUYỄN-THÚC"
+      ],
+      [
+        "Đoàn-nguguyễn-Thúc",
+        "Đoàn-nguyễn-Thúc"
+      ],
+      [
+        "Quỳnh-Khỏi",
+        "Quỳnh-Khôi"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-161-09": {
+    "han_pdf": [
+      151
+    ],
+    "viet_pdf": [
+      158
+    ],
+    "note": "Ảnh ghi 天福六年進太尉尋卒; 保 và 纠 là ký tự OCR thừa; bản dịch phù hợp.",
+    "han_sua": [
+      [
+        "太保尉",
+        "太尉"
+      ],
+      [
+        "纠",
+        ""
+      ]
+    ],
+    "viet_sua": [],
+    "can_kiem_anh": ""
+  },
+  "24-164-03": {
+    "han_pdf": [
+      160
+    ],
+    "viet_pdf": [
+      166
+    ],
+    "note": "Ảnh ghi 尋以公主妻之; khôi phục OCR Hán. Lỗi dịch: Hán 沿邊溪峒 là các khê động ven biên, bản dịch in các đường gần khe, gần động; giữ nguyên.",
+    "han_sua": [
+      [
+        "尋答主",
+        "尋以公主"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Nam thử",
+        "Năm thứ"
+      ],
+      [
+        "dường",
+        "đường"
+      ],
+      [
+        "động Sau",
+        "động. Sau"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-164-06": {
+    "han_pdf": [
+      160,
+      161
+    ],
+    "viet_pdf": [
+      166
+    ],
+    "note": "Ảnh ghi 通農州、伯大、二十一人還于宋; bản Việt in Bà-Đại và hai mươi mốt, giữ chữ bản dịch.",
+    "han_sua": [
+      [
+        "卅",
+        "州"
+      ],
+      [
+        "宋呆",
+        "宋"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "đanh",
+        "đánh"
+      ],
+      [
+        "Thỏng-nông",
+        "Thông-nông"
+      ],
+      [
+        "dược",
+        "được"
+      ],
+      [
+        "Bà-Dại",
+        "Bà-Đại"
+      ],
+      [
+        "đông dáng",
+        "đồng đảng"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-165-10": {
+    "han_pdf": [
+      163
+    ],
+    "viet_pdf": [
+      168
+    ],
+    "note": "Ảnh ghi 英尊莫之覺可其奏; sửa chữ đầu bị OCR sai, không thay nghĩa bản dịch.",
+    "han_sua": [
+      [
+        "蠡",
+        "英尊"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Anh-TLông",
+        "Anh-Tông"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-165-11": {
+    "han_pdf": [
+      164
+    ],
+    "viet_pdf": [
+      168
+    ],
+    "note": "Ảnh chữ nhỏ là 用典精切操縱自如, lời bình bài thơ; bản dịch lược nên cắt riêng khỏi câu văn. Chữ hỏng 既 sửa theo ảnh 如 trước khi cắt.",
+    "han_sua": [
+      [
+        "精切操縱自既",
+        "用典精切操縱自如"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "bó vào",
+        "bỏ vào"
+      ],
+      [
+        "trị tôi",
+        "trị tội"
+      ],
+      [
+        "các Ông",
+        "các ông"
+      ]
+    ],
+    "can_kiem_anh": "",
+    "han_cat": [
+      "用典精切操縱自如"
+    ]
+  },
+  "24-167-10": {
+    "han_pdf": [
+      170,
+      171
+    ],
+    "viet_pdf": [
+      174
+    ],
+    "note": "Ảnh ghi 吞牛, chữ nhỏ 一作聽 là dị bản của 向; bản dịch lược chú dị bản nên cắt riêng. Giữ 恰 theo hình chữ ảnh, không thay theo bài thơ thông dụng.",
+    "han_sua": [
+      [
+        "吞斗",
+        "吞牛"
+      ],
+      [
+        "作咱",
+        "一作聽"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "vịnh. ' thường",
+        "vịnh. thường"
+      ],
+      [
+        "bài thì",
+        "bài thi"
+      ],
+      [
+        "Dinh,",
+        "Binh,"
+      ],
+      [
+        "bùm",
+        "hùm"
+      ],
+      [
+        "nhâản-gian",
+        "nhân-gian"
+      ],
+      [
+        "Võö-hầu",
+        "Võ-hầu"
+      ]
+    ],
+    "can_kiem_anh": "",
+    "han_cat": [
+      "一作聽"
+    ]
+  },
+  "24-168-04": {
+    "han_pdf": [
+      172
+    ],
+    "viet_pdf": [
+      177
+    ],
+    "note": "Ảnh ghi 天知其冤韶公得官; bản dịch được quan đúng, OCR Hán nhận sai 冤 và 得.",
+    "han_sua": [
+      [
+        "其冕",
+        "其冤"
+      ],
+      [
+        "失官",
+        "得官"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Tụm dịch",
+        "Tạm dịch"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-169-05": {
+    "han_pdf": [
+      173,
+      174
+    ],
+    "viet_pdf": [
+      179
+    ],
+    "note": "Ảnh không có 3乡 trong 吾郎. Lỗi dịch: Hán 不知 (không biết), bản dịch in chẳng may; giữ chữ bản dịch Ngô-Lan và chẳng may.",
+    "han_sua": [
+      [
+        "吾3乡郎",
+        "吾郎"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Cung-dinh",
+        "Cung-định"
+      ],
+      [
+        "Dương-nhựt-l.ễ",
+        "Dương-nhựt-Lễ"
+      ],
+      [
+        "Cung-dịnh",
+        "Cung-định"
+      ],
+      [
+        "về dã",
+        "về, đã"
+      ],
+      [
+        "quần sĩ",
+        "quân sĩ"
+      ],
+      [
+        "không cỏ",
+        "không có"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-169-13": {
+    "han_pdf": [
+      174,
+      175
+    ],
+    "viet_pdf": [
+      180
+    ],
+    "note": "Ảnh ghi 宮中金甕終遭詒、明哲伊誰善保身; chữ nhỏ 大哉一言 là lời bình, bản dịch lược, cắt riêng. Giữ lời thơ dịch theo bản in.",
+    "han_sua": [
+      [
+        "宮中遭金甕",
+        "宮中金甕"
+      ],
+      [
+        "明大哲哉",
+        "明哲大哉一言"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "đề ca.nhi",
+        "để ca-nhi"
+      ],
+      [
+        "kế đẻ",
+        "kế để"
+      ],
+      [
+        "bảo thản",
+        "bảo thân"
+      ]
+    ],
+    "can_kiem_anh": "",
+    "han_cat": [
+      "大哉一言"
+    ]
+  },
+  "24-170-05": {
+    "han_pdf": [
+      176
+    ],
+    "viet_pdf": [
+      181
+    ],
+    "note": "Ảnh Hán ghi 隴崖、七十二人、左奉宸衛將軍、大智字; giữ những chữ rõ trong ảnh, chỉ sửa 術 thành 衛. Bản Việt in bảy mươi hai người và Đại-trí-tự.",
+    "han_sua": [
+      [
+        "宸術",
+        "宸衛"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "thử nhứt",
+        "thứ nhứt"
+      ],
+      [
+        "dễ tùy",
+        "để tùy"
+      ],
+      [
+        "đòi sang",
+        "đổi sang"
+      ],
+      [
+        "Iê-l3ð",
+        "Lê-Bồ"
+      ],
+      [
+        "Lẻ-Liệt",
+        "Lê-Liệt"
+      ],
+      [
+        "toàn thẻ",
+        "toàn thể"
+      ],
+      [
+        "còng thần còng",
+        "công thần cộng"
+      ],
+      [
+        "phụng-thäun",
+        "phụng-thần"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-172-15": {
+    "han_pdf": [
+      188
+    ],
+    "viet_pdf": [
+      189
+    ],
+    "note": "Ảnh ghi 元扞憤怒祝天大風覆舟. Lỗi dịch: Hán nói cầu trời gió lớn, bản dịch in cầu trời cho mưa to gió lớn; giữ nguyên.",
+    "han_sua": [
+      [
+        "元扦憤幾天",
+        "元扞憤怒祝天"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Nguyên.Hãn",
+        "Nguyên-Hãn"
+      ],
+      [
+        "giận quả",
+        "giận quá"
+      ],
+      [
+        "đề chìm",
+        "để chìm"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-172-17": {
+    "han_pdf": [
+      188
+    ],
+    "viet_pdf": [
+      189
+    ],
+    "note": "Ảnh Việt có dòng thờ để thờ ông, bị OCR mất; khôi phục đúng dòng nhìn thấy, hoàn trả 祀之 vào cặp. Không phải bản dịch lược.",
+    "han_sua": [
+      [
+        "允扦",
+        "元扞"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "nhắn dân",
+        "nhân dân"
+      ],
+      [
+        "làm nhà",
+        "làm nhà thờ để thờ ông,"
+      ]
+    ],
+    "can_kiem_anh": "",
+    "go_bo_han": [
+      "祀之"
+    ]
+  },
+  "24-173-05": {
+    "han_pdf": [
+      190
+    ],
+    "viet_pdf": [
+      191
+    ],
+    "note": "Ảnh ghi 至伏處縱兵大起斬昇于馬鞍山; không có 一. Ký hiệu (27) là số chú thích, ký tự *„. là nhiễu OCR trước Mã-an.",
+    "han_sua": [
+      [
+        "處一縱",
+        "處縱"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "(27,",
+        "(27),"
+      ],
+      [
+        "ỏng",
+        "ông"
+      ],
+      [
+        "Liêu-Thăng",
+        "Liễu-Thăng"
+      ],
+      [
+        "núi *„. Mã-an",
+        "núi Mã-an"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-175-01": {
+    "han_pdf": [
+      195
+    ],
+    "viet_pdf": [
+      195
+    ],
+    "note": "Ảnh Việt in đủ tỉnh Thanh-hóa; OCR mất dòng. Giữ 宋山 và Tống sơn đúng ảnh, không chuẩn hóa địa danh.",
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "NGUYEN-VAN.LANG",
+        "NGUYỄN-VĂN-LANG"
+      ],
+      [
+        "Tổng sơp, thuộc",
+        "Tống sơn, thuộc tỉnh Thanh-hóa."
+      ],
+      [
+        "thản-thich",
+        "thân-thích"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-175-08": {
+    "han_pdf": [
+      196,
+      197
+    ],
+    "viet_pdf": [
+      196
+    ],
+    "note": "Ảnh Việt kết câu ở ông. ; dấu phẩy và hai chấm là OCR sai.",
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "ông, :",
+        "ông."
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-177-20": {
+    "han_pdf": [
+      205,
+      206
+    ],
+    "viet_pdf": [
+      202
+    ],
+    "note": "Ảnh Hán là 卵翼深恩竟不思…臨終遺表愚兒襲權柄從兹已下移; khôi phục chữ OCR Việt rời nét theo đúng bản in, giữ nguyên thơ dịch.",
+    "han_sua": [
+      [
+        "従兹巳",
+        "從兹已"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Tun dich",
+        "Tạm dịch"
+      ],
+      [
+        "lrom pủ",
+        "Trộm gà"
+      ],
+      [
+        "cấp ngựa",
+        "cắp ngựa"
+      ],
+      [
+        "lụ bao piờ",
+        "tự bao giờ"
+      ],
+      [
+        "lạ chung",
+        "Lâm chung"
+      ],
+      [
+        "dáng biểu",
+        "dâng biểu"
+      ],
+      [
+        "con ngu nổi",
+        "con ngu nối"
+      ],
+      [
+        "Quycu biuh",
+        "Quyền binh"
+      ],
+      [
+        "tư day dù",
+        "từ đây đã"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-178-19": {
+    "han_pdf": [
+      208,
+      209
+    ],
+    "viet_pdf": [
+      204
+    ],
+    "note": "Lỗi dịch: Hán 黎克慎, bản dịch in Lê-khắc-Thuận; giữ Thuận. Cắt riêng ý bản dịch thêm dò xét địch tình, Hán chỉ ghi 助兵輸餉.",
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "bính",
+        "binh"
+      ],
+      [
+        "ỏóng",
+        "ông"
+      ],
+      [
+        "Hoàng-dinh-A¡",
+        "Hoàng-đình-Ái"
+      ],
+      [
+        "Thải-Nguyên",
+        "Thái-Nguyên"
+      ],
+      [
+        "Lẻ.khác-Thuận",
+        "Lê-khắc-Thuận"
+      ],
+      [
+        "ÿ-dốc",
+        "ỷ-dốc"
+      ],
+      [
+        "tiến thủ:",
+        "tiến thủ."
+      ]
+    ],
+    "can_kiem_anh": "",
+    "viet_cat": [
+      "đề dò xét địch tình và@@Bản dịch thêm ý dò xét địch tình; Hán chỉ ghi 助兵輸餉."
+    ]
   }
 }
