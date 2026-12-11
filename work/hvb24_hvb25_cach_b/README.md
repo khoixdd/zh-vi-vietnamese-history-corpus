@@ -1,5 +1,8 @@
 # Bàn giao CV01: HVB24 (đang dóng) và HVB25 (đã xong)
 
+
+> **Windows/không có Bash:** dùng `python scripts/rebuild.py` (chạy từ `redo/HVB24`; tập Hạ thêm `--ha-from NN`) thay cho `rebuild.sh`, và gọi `python` hoặc `py` thay cho `python3`. Nếu terminal in lỗi mã hóa, đặt `set PYTHONUTF8=1` (cmd) hoặc `$env:PYTHONUTF8=1` (PowerShell).
+
 Thư mục này (nhánh `hvb24-cach-b`) chỉ chứa văn bản (script, đặc tả, lô dóng, OCR thô dạng text). Không có ảnh, PDF hay file zip nộp bài; các thứ đó vẫn nằm trên máy làm việc.
 
 Cấu trúc thư mục giống `midterm/work/recheck_HVB24_25_30_20261210/` trên máy, nên script chạy được ngay trong repo.
@@ -12,7 +15,7 @@ Cấu trúc thư mục giống `midterm/work/recheck_HVB24_25_30_20261210/` trê
 ## Chạy thử HVB24
 
 ```bash
-bash redo/HVB24/scripts/rebuild.sh        # dựng lại t01–t31, phải ra đúng 1.808 cặp
+python redo/HVB24/scripts/rebuild.py        # dựng lại t01–t31, phải ra đúng 1.808 cặp
 cd redo/HVB24 && python3 -I scripts/s24.py view trung 3000 15000
 ```
 

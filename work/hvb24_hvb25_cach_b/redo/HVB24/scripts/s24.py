@@ -10,6 +10,9 @@ SPEC: id | section | kieu | han_spec | viet_spec | note | can_kiem_anh
 Mỗi phía phải liền mạch: cặp sau bắt đầu đúng chỗ cặp trước kết thúc (con trỏ lo/cur_han.txt, lo/cur_viet_TAP.txt)."""
 import sys, re, csv, json
 from pathlib import Path
+for _s in (sys.stdout, sys.stderr):
+    try: _s.reconfigure(encoding='utf-8')
+    except Exception: pass
 B = Path(__file__).resolve().parents[1]
 I = B.parents[1] / 'inputs/CV01_HVB_24/02_ocr_tho'
 HAN_FIRST = 1

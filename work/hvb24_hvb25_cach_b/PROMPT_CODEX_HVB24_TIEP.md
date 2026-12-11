@@ -1,5 +1,8 @@
 # Prompt cho Codex: làm tiếp HVB24 (Ngự chế Việt sử tổng vịnh), dóng hàng theo "cách B"
 
+
+> **Windows/không có Bash:** dùng `python scripts/rebuild.py` (chạy từ `redo/HVB24`; tập Hạ thêm `--ha-from NN`) thay cho `rebuild.sh`, và gọi `python` hoặc `py` thay cho `python3`. Nếu terminal in lỗi mã hóa, đặt `set PYTHONUTF8=1` (cmd) hoặc `$env:PYTHONUTF8=1` (PowerShell).
+
 Bạn nhận lại việc dóng hàng HVB24 đang dở. Hãy làm tiếp theo **đúng cách đang làm**: cùng công cụ, cùng định dạng đặc tả, cùng chuẩn chấm. Không làm lại từ đầu và không đổi phương pháp.
 
 ## 0. Đọc trước khi làm (theo thứ tự)
@@ -66,7 +69,7 @@ cd "R/redo/HVB24"
 python3 -I scripts/s24.py view trung 3000 15000          # in luồng Hán/Việt từ con trỏ hiện tại
 python3 -I scripts/s24.py make trung spec/t32.spec lo/t32.tsv --dry   # thử, không ghi con trỏ
 python3 -I scripts/s24.py make trung spec/t32.spec lo/t32.tsv         # ghi lô + dời con trỏ
-bash scripts/rebuild.sh                                   # dựng lại t01→tNN theo thứ tự (xóa con trỏ)
+python scripts/rebuild.py                                   # dựng lại t01→tNN theo thứ tự (xóa con trỏ)
 ```
 
 - **Cú pháp spec:** mỗi dòng có 7 cột, ngăn bằng `" | "`:
@@ -91,8 +94,8 @@ bash scripts/rebuild.sh                                   # dựng lại t01→t
     - Lỗi "không thấy mốc cuối": in đoạn đó ra (`V.find(...)`) rồi chép lại mốc.
     - Chữ Hán dị thể (歴/歷): chép theo luồng.
   - Trang quét bị lặp (một trang in hai lần) thì đưa vào BOV, ghi rõ "trang quét lặp".
-  - `--dry` chạy thành công rồi mới chạy thật. Chạy thật mà lỗi giữa chừng thì con trỏ không đổi. Nếu đã ghi một lô sai, phải `bash scripts/rebuild.sh` (khi đó lô sai được dựng lại từ spec đã sửa).
-  - Từ lô đầu tiên của tập Hạ, mở `scripts/rebuild.sh` và đặt `TAP_HA_FROM=<số lô đầu tập Hạ>`. Nếu không, rebuild sẽ chạy nhầm tập.
+  - `--dry` chạy thành công rồi mới chạy thật. Chạy thật mà lỗi giữa chừng thì con trỏ không đổi. Nếu đã ghi một lô sai, phải `python scripts/rebuild.py` (khi đó lô sai được dựng lại từ spec đã sửa).
+  - Từ lô đầu tiên của tập Hạ, chạy rebuild với `--ha-from <số lô đầu tập Hạ>` (bản shell: biến `TAP_HA_FROM`). Nếu không, rebuild sẽ chạy nhầm tập.
   - Nếu sửa `clean_v` hay lstrip trong `s24.py`, phải `rebuild.sh` rồi so lại toàn bộ: số cặp phải giữ nguyên, chỉ vế Việt được sạch hơn. Xem cách so ở mục 4.
 
 ## 4. Quy trình mỗi lô (khoảng 70–100 cặp, 4–7 nhân vật)

@@ -1,5 +1,8 @@
 Bạn đang làm trong repo `zh-vi-vietnamese-history-corpus`, nhánh `hvb24-cach-b`, thư mục `work/hvb24_hvb25_cach_b/`: ngữ liệu song song Hán–Việt CV01, cuốn HVB24 (御製越史總詠集, Ngự chế Việt sử tổng vịnh). Nhiệm vụ: dóng hàng tiếp HVB24 từ chỗ đang dừng cho đến hết sách, rồi xuất gói nộp.
 
+
+> **Windows/không có Bash:** dùng `python scripts/rebuild.py` (chạy từ `redo/HVB24`; tập Hạ thêm `--ha-from NN`) thay cho `rebuild.sh`, và gọi `python` hoặc `py` thay cho `python3`. Nếu terminal in lỗi mã hóa, đặt `set PYTHONUTF8=1` (cmd) hoặc `$env:PYTHONUTF8=1` (PowerShell).
+
 **1. Đọc trước** `PROMPT_CODEX_HVB24_TIEP.md` (quy tắc, cú pháp đặc tả, quy trình), `redo/HVB24/STATE.md` (dòng "Tiếp theo"), ba đặc tả mẫu `redo/HVB24/spec/t29.spec`, `t30.spec`, `t31.spec`, và `redo/HVB24/scripts/s24.py`.
 
 **2. Khi làm trên repo,** các đường dẫn khác với prompt như sau:
@@ -11,7 +14,7 @@ Bạn đang làm trong repo `zh-vi-vietnamese-history-corpus`, nhánh `hvb24-cac
 
 **3. Kiểm tra môi trường trước khi viết lô mới:**
 ```bash
-bash redo/HVB24/scripts/rebuild.sh
+python redo/HVB24/scripts/rebuild.py
 ```
 Lệnh phải chạy đến t31 và ra đúng 1.808 cặp. Nếu số khác, dừng lại và báo.
 
@@ -21,7 +24,7 @@ Lệnh phải chạy đến t31 và ra đúng 1.808 cặp. Nếu số khác, d�
 - soát vài cặp khó;
 - cập nhật STATE.
 
-Sang tập Hạ thì dùng `make ha …` và đặt `TAP_HA_FROM` trong `rebuild.sh`.
+Sang tập Hạ thì dùng `make ha …` và chạy rebuild với `--ha-from <số lô đầu tập Hạ>`.
 
 **5. Commit và push lên nhánh `hvb24-cach-b` sau mỗi 2–3 lô** (không push lên `main`), thông điệp dạng "HVB24: tNN–tMM (+X cặp, tổng Y)". Không commit token hay thông tin cá nhân.
 
