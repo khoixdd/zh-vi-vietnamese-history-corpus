@@ -1,13 +1,13 @@
 24-196-X1 | Đỗ Thích (杜釋) | BO | 姦臣十首 |  | Tiêu đề mục gian thần. | 
 24-196-B1 | Đỗ Thích (杜釋) | BOV |  |  ¶ GIAN THẦN — 10 BÀI Z | Tiêu đề mục và rác OCR. | 
 24-196-01 | Đỗ Thích (杜釋) | 1-n | 杜釋史記杜釋天本人今務本大堤 - 「今務本大堤」 |  ĐÔ-THÍCH (t…ứ Thiên Bản. | Ghép tiêu đề; chú địa danh nay thuộc Vụ Bản Đại Đê không có dịch tương ứng, cắt riêng. | 
-24-196-02 | Đỗ Thích (杜釋) | 1-1 | 初爲潼闗吏夜卧橋上忽流星八以爲休祥遂隂圖依異圖 |  Xưa, khi cò…ởng làm vua. | Hán 依異圖 có chữ hỏng, cần ảnh. | Có
+24-196-02 | Đỗ Thích (杜釋) | 1-1 | 初爲潼闗吏夜卧橋上忽流星八以爲休祥遂隂圖依異圖 ~ 流星八=>流星入口;隂圖依異圖=>陰懷異圖 | Xưa, khi cò…ởng làm vua. ~ lưu tỉnh=>lưu tinh;vao mồm=>vào mồm | Ảnh ghi 忽流星入口…遂陰懷異圖; khôi phục chữ OCR, không thay lời dịch. OCR Việt lưu tỉnh→lưu tinh (ảnh PDF ha tr.36). OCR Việt vao mồm→vào mồm (ảnh PDF ha tr.36). OCR Hán 流星八→流星入口 (ảnh PDF Hán ha tr.33). OCR Hán 隂圖依異圖→陰懷異圖 (ảnh PDF Hán ha tr.33). Đã xem ảnh PDF Việt ha tr.36; Hán cùng tập tr.33. |
 24-196-03 | Đỗ Thích (杜釋) | 1-1 | 丁先皇太平十年爲祗候内人…庭中遂弑之及長子南越王璉 |  Đời vua Đin… Vương Liễn. |  | 
 24-196-04 | Đỗ Thích (杜釋) | 1-n | 事發捕賊益急釋潛伏宮霤力救切音治屋水流也 |  Việc phát g…i máng nước. | Chú âm nghĩa 霤 chép liền trong Hán. | 
 24-196-05 | Đỗ Thích (杜釋) | 1-1 | 踰三日渴甚遇雨引手承水飲 |  Qua (17b ) …g nước uống. |  | 
 24-196-06 | Đỗ Thích (杜釋) | 1-1 | 宮女見之以告定國公阮匐 |  Cung nữ trô… Nguyễn Dặc. |  | 
 24-196-07 | Đỗ Thích (杜釋) | 1-1 | 遂收捕斬之臠慮轉切音妾割也其肉國人争啖音淡之 |  Thích bị bắ…anh nhau ăn. | Chú âm nghĩa 臠 啖 chép liền trong Hán. | 
-24-196-08 | Đỗ Thích (杜釋) | 1-1 | 按太平立年得誠文曰社釋弑…路絶人行人以爲天数自定云 |  ¶ Xét: Niên…iời đã định. | Giữ trọn sấm bốn câu; khác số năm trong Hán 太平立年 (OCR) và Việt năm thứ 5. | Có
+24-196-08 | Đỗ Thích (杜釋) | 1-1 | 按太平立年得誠文曰社釋弑…路絶人行人以爲天数自定云 ~ 太平立年=>太平五年;得誠文=>得讖文;曰社釋=>曰杜釋;丁貉家=>丁黎家;競苑多=>競頭多 | ¶ Xét: Niên…iời đã định. ~ «ÐĐỗ=>«Đỗ;Đinh Đính=>Đinh Đinh;Thánh mỉnh=>Thánh minh | Ảnh Hán ghi 太平五年, bản Việt năm thứ 5 phù hợp. Lỗi dịch: Hán 競頭多横兒, bản dịch Sao nhiều trẻ ngang ngược; giữ lời dịch. OCR Việt «ÐĐỗ→«Đỗ (ảnh PDF ha tr.36). OCR Việt Đinh Đính→Đinh Đinh (ảnh PDF ha tr.36). OCR Việt Thánh mỉnh→Thánh minh (ảnh PDF ha tr.36). OCR Hán 太平立年→太平五年 (ảnh PDF Hán ha tr.34). OCR Hán 得誠文→得讖文 (ảnh PDF Hán ha tr.34). OCR Hán 曰社釋→曰杜釋 (ảnh PDF Hán ha tr.34). OCR Hán 丁貉家→丁黎家 (ảnh PDF Hán ha tr.34). OCR Hán 競苑多→競頭多 (ảnh PDF Hán ha tr.34). Đã xem ảnh PDF Việt ha tr.36; Hán cùng tập tr.34. |
 24-196-B2 | Đỗ Thích (杜釋) | BOV |  |  ¶ Thơ uịnh …ỉ khát phầu. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-196-09 | Đỗ Thích (杜釋) | 1-1 | 逆弑丁丁䜟語浮徒然希覬速…簷霤承飛雨八口流星正渴不 | “Tạm dịch.—…t khát liền, | Bài thơ; chữ cuối Hán 不 nghi OCR sai, cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-197-01 | Lê Văn Thịnh (黎文盛) | 1-n | 黎文盛史記黎文盛嘉定東究…預選進侍帝學累遷兵部侍郎 |  ¶ LH LÊ-VĂN…Bộ Thị Lang. ~ LH LÊ=>LÊ | Ghép tiêu đề; bỏ rác trước tiêu đề. | 
@@ -52,7 +52,7 @@
 24-199-11 | Trần Thủ Độ (陳守度) | 1-1 | 太尊后昭聖無子 |  ¶ Vợ Thái T…hông có con. |  | 
 24-199-12 | Trần Thủ Độ (陳守度) | 1-n | 其兄懷王桞妻李公主惠尊女…度勢孤潛乘木舟詣御舶乞䧏 |  Anh ruột Th…gự xin hàng. |  | 
 24-199-13 | Trần Thủ Độ (陳守度) | 1-1 | 守度聞之拔一劔厲聲曰殺賊桞 |  Thủ Độ được… "giặc Liễu. |  | 
-24-199-14 | Trần Thủ Độ (陳守度) | 1-1 | 杏尊匿柳于舶 |  Thái Đô dấu…oang thuyền. | Hán 杏尊 và Việt Thái Đô đều OCR hỏng, cần ảnh. | Có
+24-199-14 | Trần Thủ Độ (陳守度) | 1-1 | 杏尊匿柳于舶 ~ 杏尊=>太尊 | Thái Đô dấu…oang thuyền. | Ảnh Hán ghi 太尊匿柳于舶. Lỗi dịch: Hán 太尊 chỉ vua Thái Tông, bản Việt thật sự in Thái Đô; giữ Thái Đô. OCR Hán 杏尊→太尊 (ảnh PDF Hán ha tr.43). Đã xem ảnh PDF Việt ha tr.43; Hán cùng tập tr.43. |
 24-199-15 | Trần Thủ Độ (陳守度) | 1-n | 守度大怒投劍于江晟是走狗耳安知爾父兄之順逆乎 |  Thủ Độ giận…ười như thế. |  | 
 24-199-16 | Trần Thủ Độ (陳守度) | 1-n | 太宗和觧之乃止 | Thải lòng d…c thành yên, | Trọn đoạn, dấu câu cuối OCR cần ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-199-17 | Trần Thủ Độ (陳守度) | 1-n | 守度無學問而才畧遇一人 |  ¶ Thủ Đỏ vố…ì hơn người. |  | 
@@ -75,7 +75,7 @@
 24-200-11 | Trần Ích Tắc (陳益稷) | n-1 | 益家降元封爲安南國王重興…兵來侵假送益稷還國封爲王 |  Ích Tắc đem…ước làm vua. | Gộp vì không có dấu câu sau An Nam Quốc Vương. | 
 24-200-12 | Trần Ích Tắc (陳益稷) | 1-n | 及元兵敗隨北歸鄂州元人遥授湖廣行省平章 |  Đến khi (qu…h Hồ, Quảng. | Lỗi nghĩa: Hán ban chức Hồ Quảng hành tỉnh Bình chương, Việt "giao cho các quan". | 
 24-200-13 | Trần Ích Tắc (陳益稷) | 1-1 | 後陳復通好于元 |  ¶ Về sau, T… với Nguyên. |  | 
-24-200-14 | Trần Ích Tắc (陳益稷) | 1-1 | 阮代乏使至鄠州見益稷與諸…稷曰汝無乃昭道王家書兒乎 |  Nguyễn Đại …Vương không. | OCR Việt đứt/hỏng lời đối thoại qua trang, giữ nguyên và cần ảnh. | Có
+24-200-14 | Trần Ích Tắc (陳益稷) | 1-1 | 阮代乏使至鄠州見益稷與諸…稷曰汝無乃昭道王家書兒乎 ~ 阮代乏=>阮代之;鄠州=>鄂州 | Nguyễn Đại …Vương không. ~ đi sử=>đi sứ;Hình Chương=>Binh Chương;(quan (ø)=>(quan to);Dại Phạp=>Đại Phạp;không vhào=>không chào;Người øở phải=>Người có phải | Ảnh Hán ghi 阮代之、鄂州、平章. Lỗi dịch: Hán tên 阮代之, bản dịch in Nguyễn Đại Phạp; giữ tên bản dịch. Ảnh chữ Việt cuối trang 45 hơi nhòe nhưng các chữ sửa dưới đây còn nhận rõ. Tên Ích-Tắc/Ích-Tác cuối trang Việt 45 nhòe, chưa đọc chắc dấu nguyên âm nên giữ OCR tên đó, giữ Có. OCR Việt đi sử→đi sứ (ảnh PDF ha tr.45,46). OCR Việt Hình Chương→Binh Chương (ảnh PDF ha tr.45,46). OCR Việt (quan (ø)→(quan to) (ảnh PDF ha tr.45,46). OCR Việt Dại Phạp→Đại Phạp (ảnh PDF ha tr.45,46). OCR Việt không vhào→không chào (ảnh PDF ha tr.45,46). OCR Việt Người øở phải→Người có phải (ảnh PDF ha tr.45,46). OCR Hán 阮代乏→阮代之 (ảnh PDF Hán ha tr.47). OCR Hán 鄠州→鄂州 (ảnh PDF Hán ha tr.47). Đã xem ảnh PDF Việt ha tr.45,46; Hán cùng tập tr.47. đã xem ảnh, chưa chắc. | Có
 24-200-15 | Trần Ích Tắc (陳益稷) | 1-n | 代之曰世異事遷代乏素爲昭…平章初爲帝子今反爲降虜也 - 「世異事遷」 | Đại Phạp tr…à hàng giặc. | Giữ lời dẫn Đại Phạp đáp vì câu Việt là lời đáp; Việt lược trọn vế thế đổi việc dời (世異事遷), cắt riêng vế này. |
 24-200-16 | Trần Ích Tắc (陳益稷) | 1-1 | 益稷有慚色 |  Ích Tắc có …) dáng thẹn. |  | 
 24-200-17 | Trần Ích Tắc (陳益稷) | 1-1 | 元成尊世賜漢陽田五百項旣而奪之 |  ¶ Nguyên Th…sau thu lại. |  | 

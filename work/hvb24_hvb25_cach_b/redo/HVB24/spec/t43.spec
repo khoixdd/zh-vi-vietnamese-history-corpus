@@ -5,7 +5,7 @@
 24-201-05 | Trần Khắc Chung (陳克終) | 1-1 | 帝善之曰安識鹽車有此騏骥 |  Vua ban khe… ngựa kỳ ký. |  | 
 24-201-06 | Trần Khắc Chung (陳克終) | 1-1 | 乃遣奉書行成 |  Mới giao ch…ịch cầu hòa. |  | 
 24-201-07 | Trần Khắc Chung (陳克終) | 1-n | 烏馬兒問曰國王無禮令人墨…非其主也忠憤之心彼自剌耳 |  ¶ Ô Mã Nhi …ự thích chữ. | Giữ hỏi đáp vì câu hỏi kết thúc dấu phẩy; chú giải Đát trong Hán chép liền. | 
-24-201-08 | Trần Khắc Chung (陳克終) | 1-1 | 烏馬兒又問曰烏馬兒文問百…逺來何不倒戈相見却乃拒命 |  ¶ „ Ô Mã Nh…ám chống cự. | Hán lặp lời dẫn 烏馬兒文問百, giữ và cần ảnh. | Có
+24-201-08 | Trần Khắc Chung (陳克終) | 1-1 | 烏馬兒又問曰烏馬兒文問百…逺來何不倒戈相見却乃拒命 ~ 烏馬兒又問曰烏馬兒文問百=>烏馬兒又問曰 | ¶ „ Ô Mã Nh…ám chống cự. | Ảnh chỉ có 烏馬兒又問曰大軍逺來, không có lời dẫn lặp 烏馬兒文問百; bỏ OCR lặp. OCR Hán 烏馬兒又問曰烏馬兒文問百→烏馬兒又問曰 (ảnh PDF Hán ha tr.49,50). Đã xem ảnh PDF Việt ha tr.47; Hán cùng tập tr.49,50. |
 24-201-09 | Trần Khắc Chung (陳克終) | 1-1 | 克終隨問折辨比還 |  Khắc Chung …rồi được về. |  | 
 24-201-10 | Trần Khắc Chung (陳克終) | 1-1 | 烏馬兒謂諸將昆人善於應對…不辱君命彼國有人未易圗也 |  ¶ Ô Mã Nhi … thắng được. |  | 
 24-201-11 | Trần Khắc Chung (陳克終) | 1-1 | 及元敗以功遷行遣賜國姓 |  Đến khi quâ…ính họ Trần. |  | 
@@ -46,8 +46,8 @@
 24-202-21 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 引至萬刼舘殺之 |  Giặc dẫn tớ…rồi uiết đi. |  | 
 24-202-B1 | Trịnh Duy Sản (鄭惟㦃) | BOV |  |  ¶ Thơ pịnh …ết tiền oan, | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-202-22 | Trịnh Duy Sản (鄭惟㦃) | 1-1 | 徒聞受走一偏言倒指旌旗犯…池邊南澗上巧逢假手雪前冤 |  ¶ Tạm dịch,…ết tiền oan. | Bài thơ. | 
-24-203-01 | Trịnh Tùng (鄭松) | 1-n | 鄭松火記鄭松鄭檢次子初封福良侯 |  ¶ TRỊNH-TÙN…c Lương Hầu. | Ghép tiêu đề; Hán 火記 là OCR của 史記, giữ nguyên và cần ảnh. | Có
-24-203-02 | Trịnh Tùng (鄭松) | 1-1 | 黎英尊正治十二年檢卒委長…領其眾檜日縱酒色軍士離心 | Đời Lê Anh …sĩ chán nắn. | Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng việc Trịnh Kiểm giao quân cho con trưởng, nhưng Hán ghi con trưởng 檢 thay vì 檜; giữ nguyên và cần ảnh. | Có
+24-203-01 | Trịnh Tùng (鄭松) | 1-n | 鄭松火記鄭松鄭檢次子初封福良侯 ~ 火記=>史記 | ¶ TRỊNH-TÙN…c Lương Hầu. ~ con thử=>con thứ;Trịnh Riềm=>Trịnh Kiểm | Ảnh ghi 史記; sửa 火 thành 史. Tên Trịnh Kiểm được đối chiếu trực tiếp ảnh Việt. OCR Việt con thử→con thứ (ảnh PDF ha tr.52). OCR Việt Trịnh Riềm→Trịnh Kiểm (ảnh PDF ha tr.52). OCR Hán 火記→史記 (ảnh PDF Hán ha tr.56). Đã xem ảnh PDF Việt ha tr.52; Hán cùng tập tr.56. |
+24-203-02 | Trịnh Tùng (鄭松) | 1-1 | 黎英尊正治十二年檢卒委長…領其眾檜日縱酒色軍士離心 ~ 委長子檢=>委長子檜 | Đời Lê Anh …sĩ chán nắn. ~ Anh Tỏng=>Anh Tông;Kiềm chết=>Kiểm chết;chán nắn=>chán nản | Ảnh ghi 委長子檜代領其眾: tên Cối, không phải 檢; sửa OCR Hán. Bản Việt thực sự thiếu tiếng con trước nhớn; giữ lời bản in. OCR Việt Anh Tỏng→Anh Tông (ảnh PDF ha tr.52). OCR Việt Kiềm chết→Kiểm chết (ảnh PDF ha tr.52). OCR Việt chán nắn→chán nản (ảnh PDF ha tr.52). OCR Hán 委長子檢→委長子檜 (ảnh PDF Hán ha tr.56). Đã xem ảnh PDF Việt ha tr.52; Hán cùng tập tr.56. |
 24-203-03 | Trịnh Tùng (鄭松) | 1-1 | 松與黎及第等率兵象夜奔安場行在謁帝 |  Tùng cùng v…ết kiến vua. |  | 
 24-203-04 | Trịnh Tùng (鄭松) | 1-1 | 因請移行在于萬賴 |  Nhân xin rờ…tới Vạn Lại. |  | 
 24-203-05 | Trịnh Tùng (鄭松) | 1-1 | 分兵據守檜聞之引兵還攻之 |  rồi chia qu…uay về đánh. |  | 
@@ -56,9 +56,9 @@
 24-203-08 | Trịnh Tùng (鄭松) | 1-1 | 松分兵擊破之 |  Tùng chia q…nh phá được. |  | 
 24-203-09 | Trịnh Tùng (鄭松) | 1-1 | 還加左相進太尉長國公 |  Khi về được…g Quốc Công. |  | 
 24-203-10 | Trịnh Tùng (鄭松) | 1-1 | 黎及第謀誅松反爲所殺 |  Lê Cập Đệ m…ị Tùng giết. |  | 
-24-203-11 | Trịnh Tùng (鄭松) | 1-1 | 潘廷彦言於帝曰左相兵權芳…難與竝立莫尊惶恐出幸乂安 |  ¶ Phan đình…vào Nghệ An. | Hán 莫尊 nghi OCR sai của 英尊, cần ảnh. | Có
+24-203-11 | Trịnh Tùng (鄭松) | 1-1 | 潘廷彦言於帝曰左相兵權芳…難與竝立莫尊惶恐出幸乂安 ~ 兵權芳大=>兵權勢大;莫尊=>英尊 | ¶ Phan đình…vào Nghệ An. | Ảnh ghi 兵權勢大、英尊惶恐; sửa OCR Hán, bản Việt Anh Tông phù hợp. OCR Hán 兵權芳大→兵權勢大 (ảnh PDF Hán ha tr.57,58). OCR Hán 莫尊→英尊 (ảnh PDF Hán ha tr.57,58). Đã xem ảnh PDF Việt ha tr.52; Hán cùng tập tr.57,58. |
 24-203-12 | Trịnh Tùng (鄭松) | 1-1 | 松乃與諸將迎其第五子潭卽…尋遣宋德位逼弑英尊于雷陽 |  Tùng đem ng…i Lôi Dương. |  | 
-24-203-13 | Trịnh Tùng (鄭松) | n-1 | 嘉泰元年加6〇松都將平章…軍討莫屡破之移行在于萬賴 |  Niên hiệu G…tới Vạn Lại. | Gộp do dấu phẩy sau mọi việc tự quyết; Hán gia phong có rác 6〇, cần ảnh. | Có
+24-203-13 | Trịnh Tùng (鄭松) | n-1 | 嘉泰元年加6〇松都將平章…軍討莫屡破之移行在于萬賴 ~ 加6〇松=>加松 | Niên hiệu G…tới Vạn Lại. ~ hăm đầu=>năm đầu;Quán Quốc Trong=>Quân Quốc Trọng;rÖi=>rồi;tàu vua=>tâu vua;đề đánh=>để đánh | Ảnh ghi 嘉泰元年加松都將…; 6〇 là OCR thừa. Chữ Việt hăm đầu là OCR sai của năm đầu. OCR Việt hăm đầu→năm đầu (ảnh PDF ha tr.52,53). OCR Việt Quán Quốc Trong→Quân Quốc Trọng (ảnh PDF ha tr.52,53). OCR Việt rÖi→rồi (ảnh PDF ha tr.52,53). OCR Việt tàu vua→tâu vua (ảnh PDF ha tr.52,53). OCR Việt đề đánh→để đánh (ảnh PDF ha tr.52,53). OCR Hán 加6〇松→加松 (ảnh PDF Hán ha tr.58). Đã xem ảnh PDF Việt ha tr.52,53; Hán cùng tập tr.58. |
 24-203-14 | Trịnh Tùng (鄭松) | 1-1 | 光興十四年松又議舉兵親督…之於鳳眼莫黨敬止退據青林 |  Niên hiệu Q…ữ Thanh Lâm. |  | 
 24-203-15 | Trịnh Tùng (鄭松) | 1-1 | 復攻獲之迎世尊還昇龍 |  Rồi bị đánh… Thăng Long. |  | 
 24-203-16 | Trịnh Tùng (鄭松) | 1-1 | 尋進元帥尚父平安王 |  Tự phong là…nh An Vương. |  | 

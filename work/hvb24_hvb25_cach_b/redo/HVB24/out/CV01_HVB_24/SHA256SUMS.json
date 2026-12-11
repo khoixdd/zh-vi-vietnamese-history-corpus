@@ -31,33 +31,33 @@
   },
   {
     "path": "03_text_sach/han.txt",
-    "bytes": 217045,
-    "sha256": "d18d5a22bcef3f888242e815d530c28eebd12ba42c66601fb69e72cf137f317d"
+    "bytes": 217008,
+    "sha256": "018b101bffe6bb02eced577c8ab5844218da06a6e2edfc52c3fa895938bb56d6"
   },
   {
     "path": "03_text_sach/viet.txt",
-    "bytes": 639194,
-    "sha256": "5c12d764e140c98307dac269bf4e5515f0fbe14e82446f9ed61458bd0928acbf"
+    "bytes": 639154,
+    "sha256": "90711518d4deb89a402a66ecedb337d85be7e7a91c9a3f09471754eb2c3935cf"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.tsv",
-    "bytes": 856239,
-    "sha256": "707769a3510633b14bf989c524b32a415764f4d9b5fc58089d4c9824acdfbc34"
+    "bytes": 856162,
+    "sha256": "6d8bd6066b462a044f7cdb398a8790c951bdeb3203e1ebf6fdfbddc6040319dd"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.xlsx",
-    "bytes": 677848,
-    "sha256": "622abcee66843f92958ef0fc7008f30ff6ef8ca54d235c6c04f809dcf2846750"
+    "bytes": 681169,
+    "sha256": "b695a20a3fe2be593bc2df79c6cbb0471d476da60ee5b097204fc0a1209bee69"
   },
   {
     "path": "README.md",
     "bytes": 6846,
-    "sha256": "b91804ac847f744d0fa95f07ab781c7625da5a6284a8fa81bd51865147412637"
+    "sha256": "7ed5502364d55e8b9a83b081d169f49dd89cbe037b3c6b6e74fb09e0b44735e0"
   },
   {
     "path": "doan_khong_dong.tsv",
-    "bytes": 286845,
-    "sha256": "f258a5ce0d4edc7b6a354a3e3c44ae3a6aba17ffc49a7c46e99f7b7a692129d8"
+    "bytes": 286999,
+    "sha256": "11afdc29ec066a6adadb813b73b21d8b913cdf27dbe67c015c652d6017ead70c"
   },
   {
     "path": "kiem_tra/README.md",
@@ -156,17 +156,17 @@
   },
   {
     "path": "notes.xlsx",
-    "bytes": 571229,
-    "sha256": "016c514281c8cee8230cc65a687de6215fbe841ac74f5fc08e39961bf3424d03"
+    "bytes": 570020,
+    "sha256": "bf6d2a04a15c1ba0361d97c5f68bdb40763ab90456a8bf9644c92e204253af68"
   },
   {
     "path": "thong_ke.json",
     "bytes": 2303,
-    "sha256": "eef969ecbfb6b780e1c238faa465d70daa849e1620b09f87e3ac1a0f12ac4ea8"
+    "sha256": "dd15a427494130ed4df8050d2cd682a04513b8b6b1bd126fcdfcbae05561fe64"
   },
   {
     "path": "tu_kiem_tra_10pct.tsv",
-    "bytes": 200485,
-    "sha256": "4c5257e960b03d291b4be81881e8337b10aca18fd66ce2a542ccd03331808afc"
+    "bytes": 200476,
+    "sha256": "740ffdd436a47d9be5c22b00246ef4594be27dfa0138fc874e249a7138fa43d9"
   }
 ]
