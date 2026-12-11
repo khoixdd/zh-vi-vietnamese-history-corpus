@@ -10,6 +10,6 @@
 
 ## Tiến độ (cập nhật mỗi lô)
 - Lô xong (spec/tNN*.spec → lo/tNN*.tsv, chạy lần lượt t01→t06 với tập thuong): t01 tựa 32, t02 biểu 32, t03 phàm lệ + Hùng Vương 23, t04 An Dương–Triệu Vũ–Sĩ Vương 69, t05 Lý Nam Đế→Ngô Tiên Chúa 93, t06 Ngô Hậu Chúa→Lý Thái Tổ 66. Tổng 315 cặp. Hán → 8.467/73.634 (tr.24); Việt Thượng → PDF 90.
-- Tiếp theo: 姦臣十首杜釋史記杜釋天本人今務本大堤初爲潼闗吏夜卧橋上忽流星八以爲休祥 ↔ Việt ha PDF 35 (TAP=ha). Đã xong t01–t41, 2519 cặp.
+- Tiếp theo: 阮公沆史記阮公沆東岸扶軫人號静齋黎僖尊正和進士裕宗永盛初官提刑以直言受 ↔ Việt ha PDF 54 (TAP=ha). Đã xong t01–t43, 2677 cặp.
 - Mẹo: gộp theo đoạn khi câu Việt nối bằng dấu phẩy; chú thích chen giữa đoạn dùng " - 「X…Y」"; chữ Hán ghi lề lệch chỗ dùng " + 「…」" / " - 「…」"; tránh chuỗi " | " trong mốc (là dấu tách cột).
 - Nếu đổi cách làm sạch luồng Việt (s24.py) thì dựng lại toàn bộ lô từ t01 (xóa lo/cur_*.txt rồi chạy lần lượt).
