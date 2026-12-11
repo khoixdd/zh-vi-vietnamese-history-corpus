@@ -32,7 +32,7 @@
 24-102-01 | Phùng Khắc Khoan (馮克寬) | 1-n | 馮克寬史記…不肯仕莫 | PHÙNG KHẮC-KHOAN…làm quan với triều Mạc. | Ghép tiêu đề Việt. |
 24-102-02 | Phùng Khắc Khoan (馮克寬) | 1-1 | 黎中尊初隨黎伯驥…知肆衛軍 | Buôi đầu đời ILệẻ…Tri Tứ-Vệ Quân. |  |
 24-102-03 | Phùng Khắc Khoan (馮克寬) | 1-1 | 正治中奉往諸縣…禮科給事中 | Trong khoảng năm hiệu Chính-Trị…IÊ-Khoa Cấp-Sự Trung. |  |
-24-102-04 | Phùng Khắc Khoan (馮克寬) | 1-1 | 世尊光興四年…薩都給事中 | [lờ 27.b] Tới niên hiệu Quang-Hưng…Đò-Cấp-Sựư- Trung. | Hán 光興四年, OCR Việt "năm thứ ba" (cần xem ảnh). | Có
+24-102-04 | Phùng Khắc Khoan (馮克寬) | 1-1 | 世尊光興四年…薩都給事中 ~ 光興四年=>光興三年;薩都給事中=>陞都給事中 | [lờ 27.b] Tới niên hiệu Quang-Hưng…Đò-Cấp-Sựư- Trung. | Ảnh ghi 光興三年, 陞都給事中. Bản Việt in năm thứ ba đúng với ảnh Hán; lỗi nằm ở luồng Hán 四, không sửa số bản dịch. OCR Hán 光興四年→光興三年 (ảnh PDF Hán thuong tr.294). OCR Hán 薩都給事中→陞都給事中 (ảnh PDF Hán thuong tr.294). Đã xem ảnh PDF Việt thuong tr.300; Hán cùng tập tr.294. |
 24-102-05 | Phùng Khắc Khoan (馮克寬) | 1-1 | 五年以事罷職 | Nhưng được năm năm…ông bị bãi chức. | Hán 五年 (năm thứ 5), Việt "được năm năm". |
 24-102-06 | Phùng Khắc Khoan (馮克寬) | 1-1 | 六年復召爲鸿臚寺鄉…工部侍郎 | Sáu năm sau mới được…Thi-Lang Bộ-Công. | Hán 六年 (năm thứ 6), Việt "Sáu năm sau". |
 24-102-07 | Phùng Khắc Khoan (馮克寬) | 1-1 | 二十年奉使如明上表求封 | [Tờ 28:a] Hai mươi năm sau…dâng biều cầu phong. | Hán 二十年 (năm thứ 20), Việt "Hai mươi năm sau". |

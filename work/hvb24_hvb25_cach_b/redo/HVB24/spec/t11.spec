@@ -43,7 +43,7 @@
 24-052-B1 | Lê Thánh Tông (黎聖宗) | BOV |  | (134) Lê Thánh-Tông…P. liệu. L r | Chú thích (134), (135) và chữ rác. |
 24-052-05 | Lê Thánh Tông (黎聖宗) | n-n | 於是因朝廷閔暇…命諸大臣賡和 | [Jờ 16-b] Nhân những lúc…họa thơ ngự chế. - 「M H L ïi…%」 - 「1 lui…H ˆ " .」 ~ [Jờ 16-b] => |  |
 24-052-B2 | Lê Thánh Tông (黎聖宗) | BOV |  | T “ . n .Ỹ…L s kì - | Chữ rác OCR. |
-24-052-06 | Lê Thánh Tông (黎聖宗) | 1-1 | 貌二十八宿 | Ngài chọn 38 vị…hội Tao-dàn ấy. | File ghi 貌 (văn cảnh: 號); OCR Việt "38 vị" (Hán 二十八). | Có
+24-052-06 | Lê Thánh Tông (黎聖宗) | 1-1 | 貌二十八宿 ~ 貌二十八宿=>號二十八宿 | Ngài chọn 38 vị…hội Tao-dàn ấy. ~ 38 vị=>28 vị | Ảnh ghi 號二十八宿; số Việt in 28, không phải 38. OCR Việt 38 vị→28 vị (ảnh PDF thuong tr.159). OCR Hán 貌二十八宿→號二十八宿 (ảnh PDF Hán thuong tr.158). Đã xem ảnh PDF Việt thuong tr.159; Hán cùng tập tr.158. |
 24-052-07 | Lê Thánh Tông (黎聖宗) | 1-1 | 帝又作古令宮調…等奉評 | Lê Thánh-Tòng lại làm…bình giải. |  |
 24-052-08 | Lê Thánh Tông (黎聖宗) | 1-1 | 初恭王克昌…如書生 | (,ung-vương IXKhắc-xương…thành-thảt. |  |
 24-052-09 | Lê Thánh Tông (黎聖宗) | 1-1 | 大寳二年封新平王 | Năm thứ 3 niền-hiệu…Tân-binh-vương. | Hán 二年, Việt "Năm thứ 3". |
@@ -58,7 +58,7 @@
 24-052-16 | Lê Thánh Tông (黎聖宗) | n-n | 推見至隐…范有儀奉閲 | oÖDo…Phạm-hữu-Nghi phụng duyệt. | Lời bình và danh sách người duyệt. |
 24-053-01 | Lê Hiến Tông (黎憲宗) | 1-n | 憲尊史記本紀…聖尊長子 | LÊ HIẾN.TÔNG (141)…của Lê Thánh-Tông. ~ [rờ 18-a} => | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ Ni Sử-ký=>Sách Sử-ký; giữ chữ trong luồng, cần ảnh. | Có
 24-053-02 | Lê Hiến Tông (黎憲宗) | 1-1 | 在東宫三十餘年…聞於天下 | Nguyên ở ngôi Đông-cung…nghe biết tiếng cả. |  |
-24-053-03 | Lê Hiến Tông (黎憲宗) | 1-n | 及登大位動遵成憲 | Kip đến khi lên ngói…Đế Vương ngày trước. |  Đã kiểm cặp nghi vấn độ dài: thành ngữ 動遵成憲 được bản Việt diễn giải thành nhiều vế cùng nghĩa theo khuôn phép cũ; giữ nguyên cả phần nghĩa là. Cụm thánh hiển OCR/nghĩa chưa chắc, cần ảnh. | Có
+24-053-03 | Lê Hiến Tông (黎憲宗) | 1-n | 及登大位動遵成憲 | Kip đến khi lên ngói…Đế Vương ngày trước. ~ thánh hiển củ=>thánh hiền cũ | Lỗi dịch: Hán 成憲 là khuôn phép có sẵn; bản dịch in thánh hiền cũ rồi giải thích theo khuôn phép các Đế Vương. Giữ nguyên cách dịch/diễn giải; chỉ sửa chữ OCR nhìn rõ. OCR Việt thánh hiển củ→thánh hiền cũ (ảnh PDF thuong tr.162). Đã xem ảnh PDF Việt thuong tr.162; Hán cùng tập tr.161. |
 24-053-04 | Lê Hiến Tông (黎憲宗) | 1-1 | 減賦役…進賢才 | Nhà vua giáng chiếu…bậc hiền tài... |  |
 24-053-05 | Lê Hiến Tông (黎憲宗) | 1-1 | 初政藹然可覩 | Trong những năm đầu…khoan hòa vậy. |  |
 24-053-B1 | Lê Hiến Tông (黎憲宗) | BOV |  | (141) Lê Hiến-Tông…bangshi. | Chú thích (141). |

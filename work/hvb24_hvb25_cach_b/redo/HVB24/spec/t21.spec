@@ -9,7 +9,7 @@
 24-097-09 | Phan Thiên Tước (潘天爵) | 1-n | 宸妃惠妃…其不可三也 | « Thần-phi và Huệ-phi…thứ ba bệ-ha không đúng. |  |
 24-097-10 | Phan Thiên Tước (潘天爵) | 1-n | 陛衛管嶺見陛下…其不可四也 | « Quan Bệ-Về…thứ tư hệ-ha không đúng. |  |
 24-097-11 | Phan Thiên Tước (潘天爵) | 1-n | 先帝選取功臣子弟…其不可五也 | « Đức tiên-đế dã từng…thứ năm bệ-ha không đúng. |  |
-24-097-12 | Phan Thiên Tước (潘天爵) | 1-n | 公人启必釋贤才…其不可六也 | [Tờ 18-a] « Là một vị nhân-quân…thứ sáu bè.ha không đúng. - 「Ngược lại, bệ-ha không làm thế…ban thưởng cho chúng.@@Câu bản dịch thêm, luồng Hán không có vế tương ứng (cần xem ảnh).」 | Bỏ câu Việt "Ngược lại… ban thưởng cho chúng" vì luồng Hán không có vế tương ứng (cần xem ảnh xem bản Hán có câu này không). | Có
+24-097-12 | Phan Thiên Tước (潘天爵) | 1-n | 公人启必釋贤才…其不可六也 ~ 公人启必釋贤=>凡人君必擇賢;而賞之其不可六也=>而賞之今反與宦官戲而賞之其不可六也 | [Tờ 18-a] « Là một vị nhân-quân…thứ sáu bè.ha không đúng. | Ảnh ghi 凡人君必擇賢…今反與宦官戲而賞之其不可六也. Luồng chữ Hán bị thiếu trọn vế, không phải Việt thêm. Khôi phục vế Hán theo ảnh, gỡ loại vế Việt Ngược lại…ban thưởng cho chúng để giữ nguyên lời dịch. OCR Hán 公人启必釋贤→凡人君必擇賢 (ảnh PDF Hán thuong tr.275). OCR Hán 而賞之其不可六也→而賞之今反與宦官戲而賞之其不可六也 (ảnh PDF Hán thuong tr.275). Đã xem ảnh PDF Việt thuong tr.282; Hán cùng tập tr.275. |
 24-097-13 | Phan Thiên Tước (潘天爵) | 1-n | 願陛下臨朝之際…不専美於甲成矣 | « Chúng tôi muốn rằng…nào có khác gì.» |  |
 24-097-14 | Phan Thiên Tước (潘天爵) | 1-1 | 太尊見疏大怒令人讓之 | (Tờ 18-b] Lê Thái-Tông xem Sở…quở trách mấy ông. |  |
 24-097-15 | Phan Thiên Tước (潘天爵) | 1-n | 天爵曰臣重在愛君…帝意乃觧 | Nhưng Thiên-Tước nói…cũng thông qua câu chuyện. |  |
@@ -44,7 +44,7 @@
 24-098-10 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 太尊乃賜自盡 | Vua Thái-Tông nghe lời tân…được tự tận, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-098-11 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 宦豎鿄登有寵太尊命定雅樂 | [7ờ 21-b] Lai một lần khác, có tên hoạn thần…chế lại nhã nhạc. ~ [7ờ 21-b] => |  |
 24-098-12 | Bùi Cầm Hổ (裴擒虎) | 1-n | 擒虎諫曰陛下卽位以來…願陛下思之 | Cäm-Hồ can vua rằng…xin bệ-ha nghĩ lại. |  |
-24-098-13 | Bùi Cầm Hổ (裴擒虎) | n-n | 太尊又嘗欲充匠工十二人於…其不可太尊雖不用而憚其直 | ¶ Một lần k… ngay thẳng. | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. Hán 十二人, OCR Việt "20) người" (cần xem ảnh). | Có
+24-098-13 | Bùi Cầm Hổ (裴擒虎) | n-n | 太尊又嘗欲充匠工十二人於…其不可太尊雖不用而憚其直 | ¶ Một lần k… ngay thẳng. ~ 20) người=>20 người | Sai số: 十二人 (12 người) dịch thành 20 người. Ảnh Việt tr.289 in 20 rõ, chỉ bỏ dấu ) do OCR đọc thừa; giữ số 20. OCR Việt 20) người→20 người (ảnh PDF thuong tr.289). Đã xem ảnh PDF Việt thuong tr.289; Hán cùng tập tr.282. |
 24-098-15 | Bùi Cầm Hổ (裴擒虎) | 1-n | 五年奏請储粮…帝従之 | Năm năm sau, ông lai tâu xin…Vua Thái-Tông làm theo. | Hán 五年 (năm thứ 5), Việt "Năm năm sau". |
 24-098-16 | Bùi Cầm Hổ (裴擒虎) | 1-1 | 是年充如明使奏太平地方事 | Trong năm đó…vùng Thái-Bình (244). - 「(242) Lồ Bạc…trong nội cung.」 | Bỏ chú thích (242)(243) chen giữa câu. |
 24-098-X2 | Bùi Cầm Hổ (裴擒虎) | BO | 明人千府领平州…無得花事 |  | Chú thích nhỏ của nguyên tác về việc biên giới; bản dịch chỉ tóm lược ở chú thích (244) nằm sau phần Nguyên văn, không dóng được. |

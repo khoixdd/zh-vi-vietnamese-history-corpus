@@ -9,7 +9,7 @@
 24-026-08 | Lý Thái Tông (李太宗) | 1-1 | 内難芟夷…不自哀 | Tạm dịch:…tự mình thương ! » | Bài thơ. |
 24-026-B2 | Lý Thái Tông (李太宗) | BOV |  | - (53) Khúc hát…Chiêm-thành, ~¬ | Chú thích (53). |
 24-027-01 | Lý Thánh Tông (李聖宗) | 1-n | 聖尊史記本紀…太尊長子 | VUA LÝ THÁNH.TÔNG (54)…vua Lý Thái-Lông. ~ [Tờ 26-b] => | Ghép tiêu đề Việt. |
-24-027-02 | Lý Thánh Tông (李聖宗) | 1-1 | 在位十七年 | Đế trị vì được 27 năm. | Hán 十七年, Việt "27 năm" (cần xem ảnh). | Có
+24-027-02 | Lý Thánh Tông (李聖宗) | 1-1 | 在位十七年 | Đế trị vì được 27 năm. | Sai số: 十七年 (17 năm) dịch thành 27 năm. Ảnh PDF Việt thuong tr.94 đúng là in 27; giữ nguyên chữ. Đã xem ảnh PDF Việt thuong tr.94; Hán cùng tập tr.106. |
 24-027-03 | Lý Thánh Tông (李聖宗) | 1-1 | 帝誠心愛民 | Vua Lý-Thánh-Tông thật lòng yêu-thương nhân-dân. |  |
 24-027-04 | Lý Thánh Tông (李聖宗) | 1-n | 一日大寒…日二次給之 | Một hôm, nhân gặp ngày đại-hàn…mỗi ngày hai lần. |  |
 24-027-05 | Lý Thánh Tông (李聖宗) | 1-n | 李氏荣尚浮屠…高數十大 | Họ Iý vốn sùng-thượng…cao mấy mươi lrượng. - 「xi “…Lễ! n」 | Rà nguyên văn: bỏ phép sửa OCR cũ 12 Na s tầng=>12 tầng; giữ chữ trong luồng, cần ảnh. | Có

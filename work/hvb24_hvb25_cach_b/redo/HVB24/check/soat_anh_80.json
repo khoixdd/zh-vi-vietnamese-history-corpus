@@ -1,0 +1,472 @@
+{
+  "24-001-16": {
+    "han_pdf": [
+      7
+    ],
+    "viet_pdf": [
+      11,
+      12
+    ],
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "55 bài",
+        "35 bài"
+      ]
+    ],
+    "note": "Ảnh Hán ghi 忠義得三十五首, phù hợp bản Việt in 35 bài; sửa số OCR, không sửa bản dịch.",
+    "can_kiem_anh": ""
+  },
+  "24-016-04": {
+    "han_pdf": [
+      84
+    ],
+    "viet_pdf": [
+      68
+    ],
+    "han_sua": [
+      [
+        "長與二年",
+        "長興二年"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Năm thứ 32",
+        "Năm thứ 2"
+      ]
+    ],
+    "note": "Ảnh ghi 長興二年. Lỗi dịch: Hán 李進, bản dịch in Lý khắc-Tiến; giữ tên bản dịch.",
+    "can_kiem_anh": ""
+  },
+  "24-027-02": {
+    "han_pdf": [
+      106
+    ],
+    "viet_pdf": [
+      94
+    ],
+    "han_sua": [],
+    "viet_sua": [],
+    "note": "Sai số: 十七年 (17 năm) dịch thành 27 năm. Ảnh PDF Việt thuong tr.94 đúng là in 27; giữ nguyên chữ.",
+    "can_kiem_anh": ""
+  },
+  "24-040-09": {
+    "han_pdf": [
+      141
+    ],
+    "viet_pdf": [
+      134
+    ],
+    "han_sua": [
+      [
+        "明章陵名",
+        "明尊陵名"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh ghi 穆陵明尊陵名. Lỗi dịch: Hán nói tên lăng vua Minh Tông, bản dịch in Mục-Lăng là tên của vua Trần Minh-Tòng; giữ nguyên lời dịch. Đây là chú thích, không phải tiêu đề.",
+    "can_kiem_anh": ""
+  },
+  "24-052-06": {
+    "han_pdf": [
+      158
+    ],
+    "viet_pdf": [
+      159
+    ],
+    "han_sua": [
+      [
+        "貌二十八宿",
+        "號二十八宿"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "38 vị",
+        "28 vị"
+      ]
+    ],
+    "note": "Ảnh ghi 號二十八宿; số Việt in 28, không phải 38.",
+    "can_kiem_anh": ""
+  },
+  "24-053-03": {
+    "han_pdf": [
+      161
+    ],
+    "viet_pdf": [
+      162
+    ],
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "thánh hiển củ",
+        "thánh hiền cũ"
+      ]
+    ],
+    "note": "Lỗi dịch: Hán 成憲 là khuôn phép có sẵn; bản dịch in thánh hiền cũ rồi giải thích theo khuôn phép các Đế Vương. Giữ nguyên cách dịch/diễn giải; chỉ sửa chữ OCR nhìn rõ.",
+    "can_kiem_anh": ""
+  },
+  "24-061-10": {
+    "han_pdf": [
+      174
+    ],
+    "viet_pdf": [
+      179
+    ],
+    "han_sua": [
+      [
+        "在位化十六年",
+        "在位凡十六年"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "10 năm",
+        "16 năm"
+      ]
+    ],
+    "note": "Ảnh ghi 在位凡十六年; ảnh Việt in 16 năm.",
+    "can_kiem_anh": ""
+  },
+  "24-067-06": {
+    "han_pdf": [
+      182
+    ],
+    "viet_pdf": [
+      191,
+      192
+    ],
+    "han_sua": [
+      [
+        "教尊大子維稀务",
+        "顯尊太子維禕為"
+      ],
+      [
+        "所忘诬以菜收抻維祥日",
+        "所忌誣以罪收捕維禕曰"
+      ],
+      [
+        "以立杭承尔家故事我乘美须有之有千狄青史在",
+        "廢立弑逆爾家故事我罪莫須有已有千秋青史在"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Thái-lử",
+        "Thái-tử"
+      ],
+      [
+        "Duvy-V%",
+        "Duy-Vỹ"
+      ]
+    ],
+    "note": "Ảnh ghi 顯尊太子維禕 và lời 廢立弑逆…我罪莫須有已有千秋青史在. Lỗi dịch: Hán 顯尊, bản dịch in Hiến-Tông; giữ Hiến-Tông. Không đổi Trịnh-Sum vì ảnh Việt đúng là in Sum.",
+    "can_kiem_anh": ""
+  },
+  "24-070-05": {
+    "han_pdf": [
+      184
+    ],
+    "viet_pdf": [
+      194
+    ],
+    "han_sua": [
+      [
+        "爲灸秋",
+        "爲名入殺"
+      ],
+      [
+        "尊音献",
+        "音尊獻"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh ghi 為名入殺鄭樽 và chú âm 音尊, tiếp đến 獻兵民圖籍; sửa chữ hỏng, giữ chú âm chép liền.",
+    "can_kiem_anh": ""
+  },
+  "24-081-07": {
+    "han_pdf": [
+      212,
+      213
+    ],
+    "viet_pdf": [
+      221
+    ],
+    "han_sua": [
+      [
+        "不協百興道王",
+        "不協一日興道王"
+      ],
+      [
+        "萬葫",
+        "萬劫"
+      ],
+      [
+        "下船下船",
+        "下船"
+      ],
+      [
+        "公公爲称首",
+        "二公爲稱首"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh chỉ có một 下船; ảnh ghi 一日, 萬劫, 二公. Lỗi dịch: Hán 光啓亦曰今日得洗國公, bản Việt in được Quốc-công tắm cho, đảo người tắm; giữ nguyên bản dịch.",
+    "can_kiem_anh": ""
+  },
+  "24-090-05": {
+    "han_pdf": [
+      246
+    ],
+    "viet_pdf": [
+      253
+    ],
+    "han_sua": [
+      [
+        "尋遷八内",
+        "尋遷入內"
+      ],
+      [
+        "有有御製铭日",
+        "有御製銘曰"
+      ],
+      [
+        "靈虢席同廌角",
+        "靈豸同廌廌音豸角"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "cao nhi",
+        "cao vút"
+      ],
+      [
+        "trình liệt",
+        "trinh liệt"
+      ],
+      [
+        "gấu.",
+        "gẫy."
+      ]
+    ],
+    "note": "Ảnh ghi 泰山貞高象笏貞烈靈豸廌角為笏難折; chú nhỏ 同廌 và 音豸 chép liền, giữ đủ. Bản Việt in cao vút, trinh liệt, gẫy.",
+    "can_kiem_anh": ""
+  },
+  "24-091-10": {
+    "han_pdf": [
+      249,
+      250
+    ],
+    "viet_pdf": [
+      258,
+      259
+    ],
+    "han_sua": [
+      [
+        "各牛志",
+        "吞牛志"
+      ],
+      [
+        "二十有四八諫官",
+        "二十有四入諫官"
+      ],
+      [
+        "公十有六燕京使",
+        "二十有六燕京使"
+      ],
+      [
+        "歷事四钻朝",
+        "歷事四朝"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Iướơng-thi",
+        "Hương-thi"
+      ],
+      [
+        "Muười-sáun",
+        "Mười-sáu"
+      ],
+      [
+        "Haim-bốn",
+        "Hăm-bốn"
+      ],
+      [
+        "Hàm sản sử=thân",
+        "Hăm sáu sứ-thần"
+      ]
+    ],
+    "note": "Ảnh ghi tuổi 12, 16, 24, 26; sửa các chữ/số OCR hỏng. Lỗi dịch: Hán 太學生, bản Việt đúng là in khoa Hương-thi; giữ Hương-thi.",
+    "can_kiem_anh": ""
+  },
+  "24-092-01": {
+    "han_pdf": [],
+    "viet_pdf": [
+      261
+    ],
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "mình ,",
+        "mình."
+      ],
+      [
+        "sang Tâu",
+        "sang Tàu"
+      ]
+    ],
+    "note": "Đã xem ảnh Việt tr.261: sau (216) là dấu chấm và xuống đoạn trước Thi đậu Trang-nguyên. Giữ phạm vi cặp đã gộp, sửa dấu OCR và bỏ cờ nghi ranh giới; không cần suy đoán dấu câu.",
+    "can_kiem_anh": ""
+  },
+  "24-097-12": {
+    "han_pdf": [
+      275
+    ],
+    "viet_pdf": [
+      282
+    ],
+    "han_sua": [
+      [
+        "公人启必釋贤",
+        "凡人君必擇賢"
+      ],
+      [
+        "而賞之其不可六也",
+        "而賞之今反與宦官戲而賞之其不可六也"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh ghi 凡人君必擇賢…今反與宦官戲而賞之其不可六也. Luồng chữ Hán bị thiếu trọn vế, không phải Việt thêm. Khôi phục vế Hán theo ảnh, gỡ loại vế Việt Ngược lại…ban thưởng cho chúng để giữ nguyên lời dịch.",
+    "can_kiem_anh": "",
+    "go_bo_viet": [
+      "Ngược lại, bệ-ha không làm thế"
+    ]
+  },
+  "24-098-13": {
+    "han_pdf": [
+      282
+    ],
+    "viet_pdf": [
+      289
+    ],
+    "han_sua": [],
+    "viet_sua": [
+      [
+        "20) người",
+        "20 người"
+      ]
+    ],
+    "note": "Sai số: 十二人 (12 người) dịch thành 20 người. Ảnh Việt tr.289 in 20 rõ, chỉ bỏ dấu ) do OCR đọc thừa; giữ số 20.",
+    "can_kiem_anh": ""
+  },
+  "24-102-04": {
+    "han_pdf": [
+      294
+    ],
+    "viet_pdf": [
+      300
+    ],
+    "han_sua": [
+      [
+        "光興四年",
+        "光興三年"
+      ],
+      [
+        "薩都給事中",
+        "陞都給事中"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh ghi 光興三年, 陞都給事中. Bản Việt in năm thứ ba đúng với ảnh Hán; lỗi nằm ở luồng Hán 四, không sửa số bản dịch.",
+    "can_kiem_anh": ""
+  },
+  "24-115-16": {
+    "han_pdf": [
+      15
+    ],
+    "viet_pdf": [
+      26
+    ],
+    "han_sua": [
+      [
+        "剌客",
+        "刺客"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Điệt-Tôồ-Thâu",
+        "Điệt-Tổ-Thâu"
+      ]
+    ],
+    "note": "Ảnh ghi 范可永姪祖收及刺客范牛膝. Lỗi dịch: 姪 là người cháu Tổ Thu của Phạm Khả Vĩnh; bản dịch đúng là in Điệt-Tổ-Thâu như tên người, giữ nguyên. Chỉ sửa chữ OCR Tôồ→Tổ.",
+    "can_kiem_anh": ""
+  },
+  "24-139-04": {
+    "han_pdf": [
+      79
+    ],
+    "viet_pdf": [
+      95
+    ],
+    "han_sua": [
+      [
+        "音榱清八旗軍号看正黄黄旗褒黄旗",
+        "音穰清八旗軍號有正黃旗鑲黃旗"
+      ],
+      [
+        "黄旗都統",
+        "黃旗都統"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "KRim-Giản",
+        "Kim-Giản"
+      ]
+    ],
+    "note": "Ảnh ghi 鑲 (chú 音穰), chú nhỏ 清八旗軍號有正黃旗鑲黃旗; giữ chú liền theo nguồn. Lỗi dịch/in: 金簡 lần hai bản Việt in Kim-Gia- không tiếp; giữ chữ in, không tự bổ sung n.",
+    "can_kiem_anh": ""
+  },
+  "24-150-12": {
+    "han_pdf": [
+      113
+    ],
+    "viet_pdf": [
+      127
+    ],
+    "han_sua": [
+      [
+        "輙暴吾以書",
+        "輒暴吾以書"
+      ]
+    ],
+    "viet_sua": [],
+    "note": "Ảnh ghi 輒暴吾以書, không tự đổi chữ 吾 theo văn cảnh. Lỗi dịch: Hán kết bài văn bia bằng 以書, bản dịch đúng là in dám có bài thơ như trên; giữ nguyên bản dịch.",
+    "can_kiem_anh": ""
+  },
+  "24-155-17": {
+    "han_pdf": [
+      129
+    ],
+    "viet_pdf": [
+      141
+    ],
+    "han_sua": [
+      [
+        "虞2四庭",
+        "虞庭"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "mình-quân",
+        "minh-quân"
+      ]
+    ],
+    "note": "Ảnh ghi 未識虞庭有是無; 2四 là rác nhận dạng, sửa bằng phép thay theo ảnh. Việt tr.141 in minh-quân.",
+    "can_kiem_anh": ""
+  }
+}

@@ -10,7 +10,7 @@
 24-061-B1 | Lê Anh Tông (黎英宗) | BOV |  | (163) Vua Lẻ Anh-Tông…Hồng-phúc, | Chú thích (163). |
 24-061-08 | Lê Anh Tông (黎英宗) | 1-1 | 松誘殺之…出幸于外 | Trịnh-Tùng biết được…nơi ngoài (165). |  |
 24-061-09 | Lê Anh Tông (黎英宗) | 1-1 | 夜還至雷陽爲松所弑 | „ QSau về đến đất Lôi-dương…giết chết. ~ „ QSau=>Sau |  |
-24-061-10 | Lê Anh Tông (黎英宗) | 1-1 | 在位化十六年 | Nhà vua ở ngôi được 10 năm. | Hán 十六年, Việt "10 năm". | Có
+24-061-10 | Lê Anh Tông (黎英宗) | 1-1 | 在位化十六年 ~ 在位化十六年=>在位凡十六年 | Nhà vua ở ngôi được 10 năm. ~ 10 năm=>16 năm | Ảnh ghi 在位凡十六年; ảnh Việt in 16 năm. OCR Việt 10 năm→16 năm (ảnh PDF thuong tr.179). OCR Hán 在位化十六年→在位凡十六年 (ảnh PDF Hán thuong tr.174). Đã xem ảnh PDF Việt thuong tr.179; Hán cùng tập tr.174. |
 24-061-B2 | Lê Anh Tông (黎英宗) | BOV |  | Thơ vinh Lê Anh-Tông…cánh móng trần ». | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-061-11 | Lê Anh Tông (黎英宗) | 1-1 | 旁支嗣器…更蒙塵 | Tạm dịch: 1)…chuuên trần pnùi ! - 「(163) Lê-cập-Đệ…mới là chỉ chính,」 | Bài thơ (hai bản dịch thơ). |
 24-061-B3 | Lê Anh Tông (黎英宗) | BOV |  | (167) Huých-tường…ở Lôi-dương. | Chú thích (167). |
@@ -65,6 +65,6 @@
 24-067-04 | Lê Dụ Tông (黎裕宗) | 1-n | 林尊太子維祥…而立維枋 | Thái-tử của vua Dụ-lòn…(hay Duy-Phương ) |  |
 24-067-B1 | Lê Dụ Tông (黎裕宗) | BOV |  | Thơ vinh Lê lDDụ-Tông…ngôn bỉ s. | Dòng dẫn, chú thích (184), "Nguyên văn", phiên âm. |
 24-067-05 | Lê Dụ Tông (黎裕宗) | 1-1 | 萬方多難…一言悲 | Tạm dịch:…một lời (hirơng 3 5 | Bài thơ. |
-24-067-06 | Lê Dụ Tông (黎裕宗) | n-n | 教尊大子…有千狄青史在 | Thái-lử của vua lẻ Hiến-Tông…ngàn năm lưu lại›. - 「(185) Giúp Niệt…T va { Ác mm」 | Lời chú của bản Hán (chuyện thái tử Duy Vĩ); file ghi 教尊大子維稀 (văn cảnh: 顯尊太子維禕). | Có
+24-067-06 | Lê Dụ Tông (黎裕宗) | n-n | 教尊大子…有千狄青史在 ~ 教尊大子維稀务=>顯尊太子維禕為;所忘诬以菜收抻維祥日=>所忌誣以罪收捕維禕曰;以立杭承尔家故事我乘美须有之有千狄青史在=>廢立弑逆爾家故事我罪莫須有已有千秋青史在 | Thái-lử của vua lẻ Hiến-Tông…ngàn năm lưu lại›. - 「(185) Giúp Niệt…T va { Ác mm」 ~ Thái-lử=>Thái-tử;Duvy-V%=>Duy-Vỹ | Ảnh ghi 顯尊太子維禕 và lời 廢立弑逆…我罪莫須有已有千秋青史在. Lỗi dịch: Hán 顯尊, bản dịch in Hiến-Tông; giữ Hiến-Tông. Không đổi Trịnh-Sum vì ảnh Việt đúng là in Sum. OCR Việt Thái-lử→Thái-tử (ảnh PDF thuong tr.191,192). OCR Việt Duvy-V%→Duy-Vỹ (ảnh PDF thuong tr.191,192). OCR Hán 教尊大子維稀务→顯尊太子維禕為 (ảnh PDF Hán thuong tr.182). OCR Hán 所忘诬以菜收抻維祥日→所忌誣以罪收捕維禕曰 (ảnh PDF Hán thuong tr.182). OCR Hán 以立杭承尔家故事我乘美须有之有千狄青史在→廢立弑逆爾家故事我罪莫須有已有千秋青史在 (ảnh PDF Hán thuong tr.182). Đã xem ảnh PDF Việt thuong tr.191,192; Hán cùng tập tr.182. |
 24-068-01 | Phụ: Lê Phế Đế, Thuần Tông | 1-n | 廢帝帝諦維枋…尋害遇 | oÖo…Trinh-Giang sát-hai. | Phụ chép Lê Phế Đế. |
 24-068-02 | Phụ: Lê Phế Đế, Thuần Tông | 1-n | 附純尊…在位四年 | oÖDo ¶ Phụ chép: ¶ LẺ THUẦN-TÔNG (189)…ở ngôi được 4 năm. | Phụ chép Lê Thuần Tông. |

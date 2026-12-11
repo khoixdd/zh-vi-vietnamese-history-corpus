@@ -64,5 +64,5 @@
 24-155-15 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 聖尊批其詩云…一蟻獨行 | Vua lThánh-tỏng phê bài thơ…kiến nhỏ dám hầu đi qua. - 「R: ÝŸzA…Nhứt nghị độc hành.@@Chữ Hán OCR hỏng và phiên âm.」 | Thơ trích trong truyện. |
 24-155-16 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-n | 當辰與仁忠齊名…仕終尚書 | Lúc 'ấy ông Đỗ-Nhuận.…đến Thượng-thơ. | |
 24-155-B1 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | BOV |  | Thơ uịnh 3Èề/07E…T ty [Ác | Dòng dẫn và phiên âm, dòng đầu trang. |
-24-155-17 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 遭際熙朝意氣孚…未識虞2四庭有是無 | Tạm dịch May gặp…triều Ngu chuyện hữu vô. | Bài thơ; chữ Hán "虞2四庭" có rác OCR, giữ nguyên và cần ảnh. | Có
+24-155-17 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-1 | 遭際熙朝意氣孚…未識虞2四庭有是無 ~ 虞2四庭=>虞庭 | Tạm dịch May gặp…triều Ngu chuyện hữu vô. ~ mình-quân=>minh-quân | Ảnh ghi 未識虞庭有是無; 2四 là rác nhận dạng, sửa bằng phép thay theo ảnh. Việt tr.141 in minh-quân. OCR Việt mình-quân→minh-quân (ảnh PDF trung tr.141). OCR Hán 虞2四庭→虞庭 (ảnh PDF Hán trung tr.129). Đã xem ảnh PDF Việt trung tr.141; Hán cùng tập tr.129. |
 24-155-18 | Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤) | 1-n | 雋冷之極臣従善公綿審奉閲 | Phê Phiên âm…Miên-Thầm phụng duyệt. - 「Phê Phiên âm Tuấn lạnh chỉ cực.@@Tiêu đề và phiên âm lời phê.」 | Lời phê Tùng Thiện công; Việt "ngọt ngào" lệch sắc thái 冷, giữ nguyên. |

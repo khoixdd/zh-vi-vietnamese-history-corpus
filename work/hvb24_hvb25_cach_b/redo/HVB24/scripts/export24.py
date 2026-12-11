@@ -173,6 +173,20 @@ st={'so_cap':len(rows),'so_dong_han':len(rows),'so_dong_viet':len(rows),'kieu_do
                    cap_loi_da_xu_ly=k,kiem_tren='Hai luồng chữ; không có ảnh, không phải kiểm định độc lập; không đo lại tỷ lệ sau sửa'),
     'nguon_anh_pdf':'Chưa có trong repo; chỉ có README tình trạng trong 01_nguon, chủ dự án bổ sung',
     'sha256_parallel_tsv':hashlib.sha256((OUT/'04_dong_hang/HVB_24_parallel.tsv').read_bytes()).hexdigest()}
+photo_path=CHECK/'soat_anh_80.json'
+photo=json.loads(photo_path.read_text()) if photo_path.exists() else {}
+if photo:
+    priority=read(CHECK/'can_xem_anh_uu_tien.tsv');pr_ids={r['id'] for r in priority}
+    st['soat_anh_uu_tien']={'pham_vi':len(pr_ids),'da_xem':len(photo),'chua_xem':len(pr_ids)-len(photo),
+        'da_xem_van_Co':sum(bool(d.get('can_kiem_anh')) for d in photo.values()),
+        'con_Co_uu_tien':sum(bool(r['can_kiem_anh']) for r in rows if r['id'] in pr_ids),
+        'ngoai_80_khong_soat':sum(bool(r['can_kiem_anh']) for r in rows if r['id'] not in pr_ids),
+        'cap_sua_OCR_Han':sum(bool(d.get('han_sua')) for d in photo.values()),
+        'cap_sua_OCR_Viet':sum(bool(d.get('viet_sua')) for d in photo.values()),
+        'cap_co_MASK':sum('[MASK]' in r['han'] for r in rows if r['id'] in pr_ids)}
+    st['nguon_anh_pdf']='Đọc PDF Hán/Việt có sẵn trong Data/CV01_HVB_24/01_nguon; không sửa Data, không chép PDF/ảnh vào gói hay commit.'
+    for side in ['han','viet']:
+        (OUT/f'01_nguon/{side}/README.md').write_text('# Nguồn ảnh/PDF không đóng kèm\n\n'+st['nguon_anh_pdf']+'\nLog soat_anh_80.json ghi số trang PDF thực tế đã xem; trang_han(page_NNN) là chỉ số luồng OCR, không phải trang PDF.\n',encoding='utf-8')
 for target in [OUT/'thong_ke.json',B/'out/thong_ke.json']:dump(target,st)
 lo,hi=st['tu_kiem']['wilson95_pct'];types='; '.join(f'{t}: {st["kieu_dong"].get(t,0):,}' for t in ['1-1','1-n','n-1','n-n'])
 readme=f'''# CV01_HVB_24 — Ngự chế Việt sử tổng vịnh (御製越史總詠集)
@@ -231,5 +245,20 @@ Codex đọc hai luồng chữ, chọn mốc và viết đặc tả theo phạm 
 
 Bổ sung ảnh/PDF thật vào 01_nguon; đối chiếu các cờ Có và nhờ kiểm chuyên môn độc lập nếu cần. Sau đó tự thay bản nộp cũ trong Data/Submission trên máy gốc. Tác vụ này không ghi đè các thư mục đó.
 '''
+if photo:
+    ps=st['soat_anh_uu_tien']
+    replacements={
+        'Đây là gói text trong repo; ảnh/PDF cần chủ dự án bổ sung trên máy gốc.':'Đây là gói text; đã đọc PDF nguồn trong Data để soát các cặp ưu tiên. PDF/ảnh không đóng kèm theo yêu cầu.',
+        '`01_nguon/han` và `01_nguon/viet` hiện chỉ có README báo thiếu ảnh/PDF, không có tệp nguồn thật. Theo prompt bàn giao, chủ dự án bổ sung chúng; validator cấu trúc không chứng minh nguồn ảnh đã đầy đủ.':'Trong gói, 01_nguon chỉ có ghi chú. PDF nguồn đã có tại Data/CV01_HVB_24/01_nguon và được đọc trực tiếp, không sửa Data, không commit PDF/ảnh. Chỉ số trang Hán của luồng OCR khác số trang PDF; log ghi số trang PDF sau khi tìm đúng mục.',
+        'Chỉ xóa rác hai đầu khi xuất, mỗi thay đổi có log':'Đợt soát 80 cặp cho phép sửa OCR nhìn rõ trong ảnh bằng ~ X=>Y, vẫn cắt từ luồng và không gõ lại câu dịch. Chỉ xóa rác hai đầu khi xuất, mỗi thay đổi có log',
+        'Giới hạn: không có ảnh, không có người kiểm độc lập;':'Giới hạn của mẫu tự kiểm 10% gốc: lúc chấm chưa có ảnh, không có người kiểm độc lập;',
+        'Không có bước xem ảnh hoặc phục dựng chữ dựa trên ảnh;':'Giai đoạn dóng ban đầu chưa xem ảnh; đợt bổ sung đọc ảnh đúng danh sách 80 cặp và chỉ sửa chữ nhìn rõ;',
+        'Bổ sung ảnh/PDF thật vào 01_nguon; đối chiếu các cờ Có và nhờ kiểm chuyên môn độc lập nếu cần.':'Khi nộp chính thức, chủ dự án tự gắn PDF thật vào 01_nguon. Chỉ cờ ưu tiên còn chưa chắc sau đọc ảnh cần xem tiếp; 247 cờ dấu phẩy và 90 cờ bỏ sửa OCR cũ nằm ngoài phạm vi, giữ nguyên.'}
+    for a,z in replacements.items():
+        assert a in readme,a;readme=readme.replace(a,z)
+    readme+=f"\n## Đợt soát ảnh 80 cặp ưu tiên\n\nĐã xem {ps['da_xem']}/80; còn {ps['chua_xem']} chưa xem; trong phần đã xem còn {ps['da_xem_van_Co']} cờ Có. Tổng cờ ưu tiên hiện còn {ps['con_Co_uu_tien']}; {ps['ngoai_80_khong_soat']} cờ ngoài danh sách giữ nguyên. Có {ps['cap_sua_OCR_Han']} cặp sửa OCR Hán và {ps['cap_sua_OCR_Viet']} cặp sửa OCR Việt theo ảnh, {ps['cap_co_MASK']} cặp có [MASK]. Các nhóm có thể giao nhau. Đây là lượt kiểm có mục tiêu, không phải mẫu ngẫu nhiên/tỷ lệ lỗi mới.\n\nQuyết định chi tiết ở check/soat_anh_80.json, check/can_xem_anh_uu_tien.tsv và đúng dòng id trong đặc tả. Sai số/nghĩa có sẵn trong bản dịch giữ nguyên; không đọc chắc thì mỗi chữ một [MASK], giữ Có và ghi đã xem ảnh, chưa chắc.\n"
 (OUT/'README.md').write_text(readme,encoding='utf-8')
+manifest=[{'path':str(p.relative_to(OUT)),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+          for p in sorted(OUT.rglob('*')) if p.is_file() and p.name!='SHA256SUMS.json']
+dump(OUT/'SHA256SUMS.json',manifest)
 print(json.dumps(st,ensure_ascii=False,indent=2))

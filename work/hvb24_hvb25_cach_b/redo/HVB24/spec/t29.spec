@@ -83,7 +83,7 @@
 24-139-01 | Nguyễn Văn Quyên (阮文涓) | 1-n | 阮文涓史記…爲黎出帝馬僮 | NGUYÊN-VĂN QUYỀN…vua Lê-Chiêu-Thống. | Ghép tiêu đề Việt. |
 24-139-02 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 出帝北幸文涓執靮以従 | Ông cầm cương ngựa…sang Tàu. |  |
 24-139-03 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 旣至燕京出帝與従亡諸臣具表請兵 | Khi đến Yên-Kinh…quân cứu-viện. |  |
-24-139-04 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 就清鑲音榱…金簡知㑹簡不納 | Tất cả đến gặp…không tiếp. | Chú thích nhỏ (八旗) chép liền trong file. Đã kiểm cặp nghi vấn độ dài: phần chú âm/giải thích Bát kỳ chép liền trong Hán, theo quy tắc mặc định giữ, không lược chú âm. Tên/chữ chú Hán có lỗi OCR, cần ảnh. | Có
+24-139-04 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 就清鑲音榱…金簡知㑹簡不納 ~ 音榱清八旗軍号看正黄黄旗褒黄旗=>音穰清八旗軍號有正黃旗鑲黃旗;黄旗都統=>黃旗都統 | Tất cả đến gặp…không tiếp. ~ KRim-Giản=>Kim-Giản | Ảnh ghi 鑲 (chú 音穰), chú nhỏ 清八旗軍號有正黃旗鑲黃旗; giữ chú liền theo nguồn. Lỗi dịch/in: 金簡 lần hai bản Việt in Kim-Gia- không tiếp; giữ chữ in, không tự bổ sung n. OCR Việt KRim-Giản→Kim-Giản (ảnh PDF trung tr.95). OCR Hán 音榱清八旗軍号看正黄黄旗褒黄旗→音穰清八旗軍號有正黃旗鑲黃旗 (ảnh PDF Hán trung tr.79). OCR Hán 黄旗都統→黃旗都統 (ảnh PDF Hán trung tr.79). Đã xem ảnh PDF Việt trung tr.95; Hán cùng tập tr.79. |
 24-139-05 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 且以詭計鎖住諸臣送三百里外安置 | Kim-Giảng còn dùng…ba trăm dặm. |  |
 24-139-06 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 出帝由是憂憤薫灼 | Vua Lê do đó…phừng-phực trong lòng |  |
 24-139-07 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 太早馳八簡第欷爲諸臣訴之 | Sáng sớm ngày san…các quan tùy-tùng. |  |

@@ -24,3 +24,7 @@ Từ `work/hvb24_hvb25_cach_b/`: `TAP_HA_FROM=40 bash redo/HVB24/scripts/rebuild
 Hai vế lấy từ luồng bằng đặc tả, không gõ lại lời dịch. Lỗi nghĩa giữ cặp và ghi note; vế thêm/lược cắt riêng, đủ nội dung/lý do trong `_bo` và `notes.xlsx`. Không chia câu kể ở dấu phẩy; đoạn/bài thơ kết dấu phẩy OCR trước đơn vị mới gắn Có cần ảnh, không đoán dấu chấm. Đã khôi phục 95 phép sửa OCR cũ đổi chữ/tác động thân vế, giữ nguyên văn và cờ ảnh. Log chi tiết ở `check/`; mẫu gốc giữ nguyên, không rút lại sau gộp.
 
 Không có ảnh/PDF trong repo. Tự kiểm đọc trên hai luồng chữ, không phải kiểm định độc lập và không đo lại tỷ lệ sau sửa. Chủ dự án cần bổ sung `01_nguon` thật, kiểm các cờ Có rồi tự thay bản nộp cũ trên máy gốc.
+
+## Soát ảnh ưu tiên — cập nhật 11/12/2026 20:58
+
+Đã soát ảnh 20/80 cặp trong can_xem_anh_uu_tien.tsv. Tổng cặp 3177; tổng cờ Có 397; cờ ưu tiên còn 59; cờ ngoài 80 giữ nguyên 338. Rebuild --ha-from 40 và validate: LỖI: không có. Các số 417 cờ ở phần bàn giao phía trên là trước lượt kiểm ảnh này. Chỉ sửa 20 id đầu; PDF đọc từ Data, không sửa Data hoặc commit PDF/ảnh.

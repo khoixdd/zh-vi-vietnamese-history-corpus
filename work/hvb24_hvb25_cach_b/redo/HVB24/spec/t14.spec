@@ -5,7 +5,7 @@
 24-070-03 | Lê Hiển Tông (黎顯宗) | 1-1 | 鄭楹乃請…以悦國人 | Trịnh-Doanh mới…nhân.dân (192) |  |
 24-070-04 | Lê Hiển Tông (黎顯宗) | 1-1 | 顯深沈淵黙…隱忍含蓄 | Vua Lê Hiền-Tòng tính-tình…ôm lòng chiu đựng. |  |
 24-070-B1 | Lê Hiển Tông (黎顯宗) | BOV |  | (191) Lê Hiện-Tông…về Thuận-hóa. | Chú thích (191)–(193). |
-24-070-05 | Lê Hiển Tông (黎顯宗) | 1-1 | 末年西山賊…兵民圖籍 | Vào năm cuối cùng…dâng cho nhà vua. | Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Cùng chuyện Nguyễn Huệ diệt Trịnh và nộp sổ sách. Hán cụm 爲灸秋鄭樽 hỏng chữ, cần ảnh. | Có
+24-070-05 | Lê Hiển Tông (黎顯宗) | 1-1 | 末年西山賊…兵民圖籍 ~ 爲灸秋=>爲名入殺;尊音献=>音尊獻 | Vào năm cuối cùng…dâng cho nhà vua. | Ảnh ghi 為名入殺鄭樽 và chú âm 音尊, tiếp đến 獻兵民圖籍; sửa chữ hỏng, giữ chú âm chép liền. OCR Hán 爲灸秋→爲名入殺 (ảnh PDF Hán thuong tr.184). OCR Hán 尊音献→音尊獻 (ảnh PDF Hán thuong tr.184). Đã xem ảnh PDF Việt thuong tr.194; Hán cùng tập tr.184. |
 24-070-06 | Lê Hiển Tông (黎顯宗) | 1-1 | 未幾帝崩…潛師而歸 | Chẳng được bao lâu…rút quân về. (193). |  |
 24-070-B2 | Lê Hiển Tông (黎顯宗) | BOV |  | Thơ vịnh Lẻ Hiến-Tông…phó quần tình » | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-070-07 | Lê Hiển Tông (黎顯宗) | n-n | 家譽國耳…燉食也 | Tạm dịch:…bị bỏ qua). [:zở 50-a]. ~ bị bỏ qua). .=>bị bỏ qua). | Bài thơ và lời chú của bản Hán (chuyện Nguyễn Bỉnh Khiêm); trong file lời chú chen giữa chữ cuối bài thơ. |

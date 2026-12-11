@@ -14,7 +14,7 @@
 24-001-12 | Bài tựa (御製越史總詠集序) | n-n | 却乃不操南音動徵北史雖事…原伯落殖其能免乎遺譏也耶 | Nhưng người…tránh khỏi ? | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. |
 24-001-14 | Bài tựa (御製越史總詠集序) | 1-1 | 故予謂…非高論也 | Cho nên la nói…lập luận cao kỳ vậy. |  |
 24-001-15 | Bài tựa (御製越史總詠集序) | 1-1 | 苟非會通…更大可惜㢤 | Lại như việc chép…lắm sao ? |  |
-24-001-16 | Bài tựa (御製越史總詠集序) | n-n | 予於初年…曰補詠得三十首 | Năm lrước đây…— Bồ vinh 30 bài | Hán 忠義得三十五首, OCR Việt ghi "Trung nghĩa 55 bài" (cần xem ảnh). | Có
+24-001-16 | Bài tựa (御製越史總詠集序) | n-n | 予於初年…曰補詠得三十首 | Năm lrước đây…— Bồ vinh 30 bài ~ 55 bài=>35 bài | Ảnh Hán ghi 忠義得三十五首, phù hợp bản Việt in 35 bài; sửa số OCR, không sửa bản dịch. OCR Việt 55 bài→35 bài (ảnh PDF thuong tr.11,12). Đã xem ảnh PDF Việt thuong tr.11,12; Hán cùng tập tr.7. |
 24-001-17 | Bài tựa (御製越史總詠集序) | 1-1 | 上自貉龍…二百十二首 | Tất cả 11 mục…nhà Hậảu-Lê, | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-001-18 | Bài tựa (御製越史總詠集序) | n-n | 葢由暇日…傳以記其詳 | Bởi ngày rôi…lruyện giải rổ lời thơ. |  |
 24-001-19 | Bài tựa (御製越史總詠集序) | n-n | 姑因舊文…全鼎之味 | Chỉ nhân những thi văn cũ…mùi vị cả nồi vậy. |  |

@@ -1,4 +1,4 @@
-24-092-01 | Mạc Đĩnh Chi (莫挺之) | n-n | 莫挺之史記…陳英尊狀元充内書家奉使如元 | MẠC ĐỈNH-CHI…(nhà Nguyên). - 「lờ 6-b]@@Mốc tờ OCR chen giữa đoạn qua trang, không thuộc lời dịch.」 | Ghép tiêu đề; gộp đoạn kể qua trang vì bản Việt nối dấu phẩy, bỏ riêng mốc tờ OCR, cần ảnh dấu câu. | Có
+24-092-01 | Mạc Đĩnh Chi (莫挺之) | n-n | 莫挺之史記…陳英尊狀元充内書家奉使如元 | MẠC ĐỈNH-CHI…(nhà Nguyên). - 「lờ 6-b]@@Mốc tờ OCR chen giữa đoạn qua trang, không thuộc lời dịch.」 ~ mình ,=>mình.;sang Tâu=>sang Tàu | Đã xem ảnh Việt tr.261: sau (216) là dấu chấm và xuống đoạn trước Thi đậu Trang-nguyên. Giữ phạm vi cặp đã gộp, sửa dấu OCR và bỏ cờ nghi ranh giới; không cần suy đoán dấu câu. OCR Việt mình ,→mình. (ảnh PDF thuong tr.261). OCR Việt sang Tâu→sang Tàu (ảnh PDF thuong tr.261). Đã xem ảnh PDF Việt thuong tr.261. |
 24-092-03 | Mạc Đĩnh Chi (莫挺之) | 1-1 | 元人以貌陋鄙之 | Vua tôi nhà Nguyên…xem thường. |  |
 24-092-04 | Mạc Đĩnh Chi (莫挺之) | 1-n | 一日宰臣召八府…我爲聖朝除之 | Một hôm, quan Tê-tướng…trừ khử đi (217). - 「(216) Bài phú…ý chí của mình.」 |  |
 24-092-05 | Mạc Đĩnh Chi (莫挺之) | n-n | 眾其服共能…命爲銘 | Mọi người phải phục…vào chiếc quạt. |  |

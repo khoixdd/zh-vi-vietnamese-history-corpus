@@ -1,13 +1,13 @@
 [
   {
     "path": "01_nguon/han/README.md",
-    "bytes": 404,
-    "sha256": "d75e0e9693017c6a2a1890f9db84103397567e0465237824b5a01c8c80d04e18"
+    "bytes": 305,
+    "sha256": "84ece153fadca5bc6ab86455c970540b99b55b9711e39746d8bb625f681d2ee8"
   },
   {
     "path": "01_nguon/viet/README.md",
-    "bytes": 404,
-    "sha256": "d75e0e9693017c6a2a1890f9db84103397567e0465237824b5a01c8c80d04e18"
+    "bytes": 305,
+    "sha256": "84ece153fadca5bc6ab86455c970540b99b55b9711e39746d8bb625f681d2ee8"
   },
   {
     "path": "02_ocr_tho/han/han_ocr_tho_theo_trang.txt",
@@ -31,33 +31,33 @@
   },
   {
     "path": "03_text_sach/han.txt",
-    "bytes": 217068,
-    "sha256": "66fcd4110df3e97380ae423d4d2d8a6884f4d51886c937c202e6829c152e530b"
+    "bytes": 217088,
+    "sha256": "b5a5eb1b558d017ee10791d93b1d6368be3887e9cb52c5c44b2ec6c5f414d385"
   },
   {
     "path": "03_text_sach/viet.txt",
-    "bytes": 639037,
-    "sha256": "16230259482776ad6bd8e74b31f94c25eefffc851e7c31cd3c7a47661f8b6024"
+    "bytes": 639167,
+    "sha256": "c22486a5808d0acf7e11381810191601f0ef9618dfb10ad6d99176e415f1c3c9"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.tsv",
-    "bytes": 856105,
-    "sha256": "562550d59101c3fc847e8bae06159f0467eccc2a0705828e5f4f31425c2744b5"
+    "bytes": 856255,
+    "sha256": "72552c490f26cf0d5ce2a9752813f7031d620ecd5a4db1253cf82815141c5a10"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.xlsx",
-    "bytes": 612325,
-    "sha256": "12b74471d826d2261094a7dedd185fac201a284a0f1c985a46de2d12c584157b"
+    "bytes": 674748,
+    "sha256": "e9ba26f5dafe9284dc8aec9daa36bc2d0dd99b787dfc7015bec50cdec3e62a34"
   },
   {
     "path": "README.md",
-    "bytes": 5699,
-    "sha256": "8e18e23c58c3865ca7dbb62165e7db126640992cd4c703abc67c2242c9baab26"
+    "bytes": 6846,
+    "sha256": "ae65956380a6ec8369ad52b8e3678a588359c31f83b71b992ef6d79cd5d393ca"
   },
   {
     "path": "doan_khong_dong.tsv",
-    "bytes": 286561,
-    "sha256": "ed18e6da212d767b7add24516376b9940cf8a755977a2f7ce40774a5d5a89614"
+    "bytes": 286274,
+    "sha256": "01b460418e156e8bf1478e7440ab86f0d72134fa9e83286eb767ffef3fd6ef66"
   },
   {
     "path": "kiem_tra/README.md",
@@ -156,17 +156,17 @@
   },
   {
     "path": "notes.xlsx",
-    "bytes": 524451,
-    "sha256": "38ac0f24f2d4d3b37576a835ddccbcd54878052c113005b7494d7c6927ee4527"
+    "bytes": 573202,
+    "sha256": "6e7838960f2ca0be1b37927d6c242dbb8111ab2ebda99dc0ab1a30bb8fa7dfa0"
   },
   {
     "path": "thong_ke.json",
-    "bytes": 2023,
-    "sha256": "ecce417861590fe63e11974c440986381129fcaf5d8bd003259b57dcdd396423"
+    "bytes": 2303,
+    "sha256": "f2d15fe861a9ba93cfa9313fbaed8960b65aec234300d00b3acbf5412a086bd1"
   },
   {
     "path": "tu_kiem_tra_10pct.tsv",
-    "bytes": 200521,
-    "sha256": "c0c56127310efdd0daf710324ef8274dd45292e3d36d3ba5a32a5b0614344483"
+    "bytes": 200494,
+    "sha256": "43ea569ffbda2e064062334a3116f8126d21a9ced5235281742cb3d7a98969cb"
   }
 ]

@@ -64,7 +64,7 @@
 24-150-09 | Lê Quát (黎括) | 1-1 | 其興甚易而尊荣甚大也 | Sự hưng thịnh rất dễ…rất lớn vậy. |  |
 24-150-10 | Lê Quát (黎括) | 1-1 | 余少讀書志於古今…而卒未能信於一鄉 | Tôi lúc nhỏ đọc sách…một lòng được tin; - 「T tvx Í Ách」 | Bỏ dòng đầu trang chen giữa câu. |
 24-150-11 | Lê Quát (黎括) | 1-1 | 嘗遊覽山川…未嘗一見 | tôi thường đi du lãm…chưa từng được thấy. |  |
-24-150-12 | Lê Quát (黎括) | n-1 | 此吾所以深有愧於佛氏之徒也輙暴吾以書 | Vì thế tôi lấy làm xấu hồ…bài thơ như trên». | Câu cuối OCR Hán hỏng (輙暴吾以書); Việt "dám có bài thơ như trên" (dịch lệch, nguyên văn là viết bài văn bia). | Có
+24-150-12 | Lê Quát (黎括) | n-1 | 此吾所以深有愧於佛氏之徒也輙暴吾以書 ~ 輙暴吾以書=>輒暴吾以書 | Vì thế tôi lấy làm xấu hồ…bài thơ như trên». | Ảnh ghi 輒暴吾以書, không tự đổi chữ 吾 theo văn cảnh. Lỗi dịch: Hán kết bài văn bia bằng 以書, bản dịch đúng là in dám có bài thơ như trên; giữ nguyên bản dịch. OCR Hán 輙暴吾以書→輒暴吾以書 (ảnh PDF Hán trung tr.113). Đã xem ảnh PDF Việt trung tr.127; Hán cùng tập tr.113. |
 24-150-13 | Lê Quát (黎括) | 1-1 | 捨有文學與范師孟齊名世稱黎范 | Ông Quát là con người…gọi cặp đôi là Lê-Phạm. | OCR 捨 (đúng là 括, tên Lê Quát). |
 24-150-B1 | Lê Quát (黎括) | BOV |  | Thơ utịnh Lê-Quát…xí Xương, Lê. | Dòng dẫn, "Nguyên văn" (OCR hỏng), phiên âm. |
 24-150-14 | Lê Quát (黎括) | 1-1 | 各都僻巷半招提…朱門高第企昌黎 | Tụm dịch…sảnh Xương, Lê, | Bài thơ; OCR Hán câu 3 lẫn chữ lạ (幸准郁一雅碑卓明一爾正〇不道群), cần xem ảnh. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có

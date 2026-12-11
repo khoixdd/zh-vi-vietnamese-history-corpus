@@ -77,7 +77,7 @@
 24-016-02 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 初爲曲颢牙將 | Nguyên trước kia…cho Khúc Thừa-Hao. |  |
 24-016-03 | Phụ: Dương Đình Nghệ (楊廷藝) | n-n | 漢主龑遣…同謀舉事 | Đến khi chúa Nam.Hán…làm việc to lớn. |  |
 24-016-B1 | Phụ: Dương Đình Nghệ (楊廷藝) | BOV |  | (32) Trong bản Việt-sử…Trương-Lương, Trần-Bình. | Chú thích (32), (33) của bản dịch. |
-24-016-04 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 唐莊尊長與二年…棄城遯 | Năm thứ 32 niên-hiệu…bỏ thành chạy trốn. | Hán 二年; OCR Việt "Năm thứ 32". | Có
+24-016-04 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 唐莊尊長與二年…棄城遯 ~ 長與二年=>長興二年 | Năm thứ 32 niên-hiệu…bỏ thành chạy trốn. ~ Năm thứ 32=>Năm thứ 2 | Ảnh ghi 長興二年. Lỗi dịch: Hán 李進, bản dịch in Lý khắc-Tiến; giữ tên bản dịch. OCR Việt Năm thứ 32→Năm thứ 2 (ảnh PDF thuong tr.68). OCR Hán 長與二年→長興二年 (ảnh PDF Hán thuong tr.84). Đã xem ảnh PDF Việt thuong tr.68; Hán cùng tập tr.84. |
 24-016-05 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 漢主遣承旨陳寳來攻 | (Chúa Nam-Hắán sai…Dương dđình-Nghệ. |  |
 24-016-06 | Phụ: Dương Đình Nghệ (楊廷藝) | 1-1 | 辰廷藝養假子…圖恹復 | Lúc bấy giờ, Dương dình-Nghệ…khôi.phục đất nước. |  |
 24-016-07 | Phụ: Dương Đình Nghệ (楊廷藝) | n-n | 寳至圍城…領州事 | Trần-Báu đến vậy thành…công việc của Giao-châu. |  |

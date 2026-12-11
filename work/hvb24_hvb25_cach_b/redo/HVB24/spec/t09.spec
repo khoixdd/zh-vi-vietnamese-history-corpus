@@ -59,7 +59,7 @@
 24-040-07 | Trần Dụ Tông (陳裕宗) | 1-1 | 臨崩以恭肅王…八纒統 | Đến lúc Trần Dụ-Tòng băng-hà…vào nối ngôi. |  |
 24-040-B2 | Trần Dụ Tông (陳裕宗) | BOV |  | Thơ vịnh Trần Dụu-Tông…cự chứng nguuÐ». | Dòng dẫn, "Nguyên văn", phiên âm. |
 24-040-08 | Trần Dụ Tông (陳裕宗) | 1-1 | 賣蒜私耕…遽拯危 | Tạm dịch: Í)…chóng cửu nguụ. | Bài thơ (hai bản dịch thơ). |
-24-040-09 | Trần Dụ Tông (陳裕宗) | 1-1 | 穆陵明章陵名 | oÖo (92) Mục-Lăng…vua Trần Minh-Tòng. ~ oÖo => | Chú thích nhỏ về 穆陵 trong bản Hán; bản dịch để thành chú thích (92). Validator nhận nhầm Mục-Lăng là tiêu đề: đây là lời chú Hán 穆陵 và câu dịch tương ứng. Hán nói tên lăng, Việt nói tên vua: lệch nghĩa giữ nguyên. Hán 明章 có chữ hỏng, cần ảnh. | Có
+24-040-09 | Trần Dụ Tông (陳裕宗) | 1-1 | 穆陵明章陵名 ~ 明章陵名=>明尊陵名 | oÖo (92) Mục-Lăng…vua Trần Minh-Tòng. ~ oÖo => | Ảnh ghi 穆陵明尊陵名. Lỗi dịch: Hán nói tên lăng vua Minh Tông, bản dịch in Mục-Lăng là tên của vua Trần Minh-Tòng; giữ nguyên lời dịch. Đây là chú thích, không phải tiêu đề. OCR Hán 明章陵名→明尊陵名 (ảnh PDF Hán thuong tr.141). Đã xem ảnh PDF Việt thuong tr.134; Hán cùng tập tr.141. |
 24-040-B3 | Trần Dụ Tông (陳裕宗) | BOV |  | (93) Tự di…con hát, | Chú thích (93), (94). |
 24-041-01 | Phụ: Hôn Đức công Dương Nhật Lễ (昏德公楊日禮) | 1-n | 昏德公楊日禮…楊姜子 | Phụ chép:…phường chèo Dương-Khương. |  |
 24-041-02 | Phụ: Hôn Đức công Dương Nhật Lễ (昏德公楊日禮) | 1-n | 其母方有娠…以爲巴子 | Trong khi mẹ…con của mình. |  |

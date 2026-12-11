@@ -56,11 +56,11 @@
       "trang_cuoi": 207
     }
   },
-  "cap_can_kiem_anh": 417,
+  "cap_can_kiem_anh": 397,
   "dong_notes": 1150,
-  "doan_khong_dong": 621,
-  "chu_han_trong_cap": 71282,
-  "am_tiet_viet": 96533,
+  "doan_khong_dong": 620,
+  "chu_han_trong_cap": 71289,
+  "am_tiet_viet": 96555,
   "lam_sach_hai_dau": 13,
   "tu_kiem": {
     "seed": 20261211,
@@ -79,6 +79,17 @@
     "cap_loi_da_xu_ly": 16,
     "kiem_tren": "Hai luồng chữ; không có ảnh, không phải kiểm định độc lập; không đo lại tỷ lệ sau sửa"
   },
-  "nguon_anh_pdf": "Chưa có trong repo; chỉ có README tình trạng trong 01_nguon, chủ dự án bổ sung",
-  "sha256_parallel_tsv": "562550d59101c3fc847e8bae06159f0467eccc2a0705828e5f4f31425c2744b5"
+  "nguon_anh_pdf": "Đọc PDF Hán/Việt có sẵn trong Data/CV01_HVB_24/01_nguon; không sửa Data, không chép PDF/ảnh vào gói hay commit.",
+  "sha256_parallel_tsv": "72552c490f26cf0d5ce2a9752813f7031d620ecd5a4db1253cf82815141c5a10",
+  "soat_anh_uu_tien": {
+    "pham_vi": 80,
+    "da_xem": 20,
+    "chua_xem": 60,
+    "da_xem_van_Co": 0,
+    "con_Co_uu_tien": 59,
+    "ngoai_80_khong_soat": 338,
+    "cap_sua_OCR_Han": 15,
+    "cap_sua_OCR_Viet": 13,
+    "cap_co_MASK": 0
+  }
 }

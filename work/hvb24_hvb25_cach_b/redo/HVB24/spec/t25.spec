@@ -52,7 +52,7 @@
 24-115-13 | Trần Khát Chân (陳渴眞) | 1-1 | 及季犛弑順尊…謀誅之 | Sau khi Quý-Ly giết…diệt trừ Quý- Ly. |  |
 24-115-14 | Trần Khát Chân (陳渴眞) | 1-1 | 是日季犛㑹盟于頓山 | Ngày ấy nhằm vào ngày…tỉnh Thanh-Hóa), | Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-115-15 | Trần Khát Chân (陳渴眞) | 1-1 | 季犛坐渴眞家樓以觀之 | Lúc bấy giờ Quý-Ly lên lầu…ngồi đề thi-sát. |  |
-24-115-16 | Trần Khát Chân (陳渴眞) | 1-1 | 范可永姪祖收…按劍欲進 | Phạm-Khả-Vĩnh, Điệt-Tôồ-Thâu…toan giết Quýỷ-Ly. | Hán 姪祖收 có thể chỉ người cháu Tổ Thu, Việt phiên thành tên Điệt Tổ Thâu; cần ảnh, giữ nguyên. | Có
+24-115-16 | Trần Khát Chân (陳渴眞) | 1-1 | 范可永姪祖收…按劍欲進 ~ 剌客=>刺客 | Phạm-Khả-Vĩnh, Điệt-Tôồ-Thâu…toan giết Quýỷ-Ly. ~ Điệt-Tôồ-Thâu=>Điệt-Tổ-Thâu | Ảnh ghi 范可永姪祖收及刺客范牛膝. Lỗi dịch: 姪 là người cháu Tổ Thu của Phạm Khả Vĩnh; bản dịch đúng là in Điệt-Tổ-Thâu như tên người, giữ nguyên. Chỉ sửa chữ OCR Tôồ→Tổ. OCR Việt Điệt-Tôồ-Thâu→Điệt-Tổ-Thâu (ảnh PDF trung tr.26). OCR Hán 剌客→刺客 (ảnh PDF Hán trung tr.15). Đã xem ảnh PDF Việt trung tr.26; Hán cùng tập tr.15. |
 24-115-17 | Trần Khát Chân (陳渴眞) | 1-1 | 渴真瞪目止之遂不果 | Khát-Chân trừng mắt…khỏng dám hành-quyết. |  |
 24-115-18 | Trần Khát Chân (陳渴眞) | 1-1 | 季犛心動而起術士擁下樓 | Công việc mưu-sát Hồ-Quý-Ly…dẫn dắc xuống lầu, - 「(1) Hành tại là nơi…[Ác」 | Bỏ chú thích (1)–(3) và dòng đầu trang chen giữa câu. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-115-19 | Trần Khát Chân (陳渴眞) | 1-1 | 牛膝擲劔於地曰舉眾徒死耳 | Phạm,Ngưu-Tất hoảng-hốt…uồng mạng›. - 「Việc hỏng mất rồi,@@Việt thêm lời việc hỏng mất rồi ngoài lời cả lũ chết uổng.」 | Tự kiểm: cắt vế Việt thêm, đã lưu _bo. Việt thêm lời việc hỏng mất rồi ngoài lời cả lũ chết uổng. |
