@@ -89,7 +89,7 @@
 24-139-07 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 太早馳八簡第欷爲諸臣訴之 | Sáng sớm ngày san…các quan tùy-tùng. |  |
 24-139-08 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 簡侍清高尊於圓明園 | Khi đó Kim-Giản…vườn Viên Minh. |  |
 24-139-09 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 出帝馳馬八園文涓執轡八園 | Vua xuất đế cối ngựa…đi theo. |  |
-24-139-10 | Nguyễn Văn Quyên (阮文涓) | n-n | 伏地大呼園者巩心聲逹御所…其馬掖出帝上車勒去愼刑司 | ¶ Văn-Quyên…y Thận-Hình. - 「¶ TT LuA | Ách@@Dòng đầu trang.」 | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. Rà nguyên văn: bỏ phép sửa OCR cũ Ách Tên giữ=>Tên giữ; giữ chữ trong luồng, cần ảnh.
+24-139-10 | Nguyễn Văn Quyên (阮文涓) | n-n | 伏地大呼園者巩心聲逹御所…其馬掖出帝上車勒去愼刑司 | ¶ Văn-Quyên…y Thận-Hình. - 「¶ TT LuA…Ách@@Dòng đầu trang.」 | Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. Bỏ dòng đầu trang OCR ¶ TT LuA | Ách. | Có
 24-139-12 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 文涓大呼吳子無禮敢辱國君 | Văn-Quyên nồi giận…vua nước ta? |  |
 24-139-13 | Nguyễn Văn Quyên (阮文涓) | n-n | 取庭甓…併勒去慎刑司 | Đoạn ông lấy miếng gạch…ty Thận-Hình. | Lỗi nghĩa: 爲出帝紓難 (để gỡ nạn cho vua) bị dịch thành "Vua Lê ngăn cản gỡ gạch ra". Chú âm nhỏ chép liền trong file. |
 24-139-14 | Nguyễn Văn Quyên (阮文涓) | 1-1 | 一月乃歸營文涓因此病死 | Một tháng sau…rồi chết. |  |

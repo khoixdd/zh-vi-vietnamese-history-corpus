@@ -60,7 +60,7 @@
   "dong_notes": 1150,
   "doan_khong_dong": 625,
   "chu_han_trong_cap": 71256,
-  "am_tiet_viet": 96546,
+  "am_tiet_viet": 96545,
   "lam_sach_hai_dau": 13,
   "tu_kiem": {
     "seed": 20261211,
@@ -80,7 +80,7 @@
     "kiem_tren": "Hai luồng chữ; không có ảnh, không phải kiểm định độc lập; không đo lại tỷ lệ sau sửa"
   },
   "nguon_anh_pdf": "Đọc PDF Hán/Việt có sẵn trong Data/CV01_HVB_24/01_nguon; không sửa Data, không chép PDF/ảnh vào gói hay commit.",
-  "sha256_parallel_tsv": "f604235a937f10ad26f2de789390add6731792c50735abd0b63320a3b9894e6d",
+  "sha256_parallel_tsv": "5a0dd74cc9a8fd3793e308026769f2d081a064e5142993daa6fa6500facf4bdb",
   "soat_anh_uu_tien": {
     "pham_vi": 80,
     "da_xem": 80,
