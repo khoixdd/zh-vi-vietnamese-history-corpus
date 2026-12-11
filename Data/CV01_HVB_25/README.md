@@ -1,26 +1,141 @@
-# CV01_HVB_25 — Đăng Khoa Lục Sưu Giảng (登科錄搜講) (LaBSE Semantic Alignment · Format HVB_31)
+# CV01 — HVB_25: Đăng khoa lục sưu giảng (登科錄搜講)
 
-## Kết quả hiện có
+Bản làm lại ngày 11/12/2026, thay cho bản đã bị trả về (giáo viên chấm mẫu 151 cặp, 143 cặp lỗi). Toàn bộ cặp được dóng lại từ đầu theo từng tiểu sử. Không dùng lại cặp nào của bản cũ.
 
-- **585 cặp Hán–Việt** trong `04_dong_hang/HVB_25_parallel.tsv` và hai sheet `DONG_HANG`, `TRA_CUU` của `HVB_25_parallel.xlsx`.
-- Hai tệp `03_text_sach/han.txt` và `03_text_sach/viet.txt` khớp 1-1 từng dòng (**585 / 585 dòng**).
-- Dóng hàng ngữ nghĩa bằng **`LaBSE` (GPU RTX 4070)** với **231 điểm neo toàn cục** và DP có bước bỏ qua đoạn dư (`skip`), trung vị độ tương đồng `LaBSE_cos = 0.405`.
-- Tỷ lệ từ Việt / ký tự Hán: `p10 = 0.63` · `median = 1.12` · `p90 = 2.11`.
-- Phân bố kiểu dóng: `1-1`: 69 · `1-n`: 95 · `n-1`: 350 · `n-n`: 71.
-- Tham chiếu trang Hán đối chiếu trực tiếp từ `02_ocr_tho/han/`: **89 trang** (`page_001 -> page_096`).
-- Mẫu 10%: **59 cặp** trong `tu_kiem_tra_10pct.tsv` (`seed=20261120`); số cặp gắn cờ cần kiểm ảnh: **0** (`0.00%`).
+## 1. Kết quả
 
-## Nguồn và xử lý
+| Mục | Số liệu |
+|---|---:|
+| Số cặp Hán–Việt | **1.406** |
+| Số dòng Hán (`03_text_sach/han.txt`) | 1.406 |
+| Số dòng Việt (`03_text_sach/viet.txt`) | 1.406 |
+| Kiểu dóng 1-1 / 1-n / n-1 / n-n | 734 / 272 / 80 / 320 |
+| Số mục (tiểu sử, truyện, bài phú) | 118 |
+| Chữ Hán trong các cặp | 39.402 |
+| Âm tiết Việt trong các cặp | 47.657 |
+| Cặp còn `[MASK]` (số token `[MASK]`) | 8 (10) |
+| Cặp gắn cờ cần xem ảnh (`can_kiem_anh`) | 71 |
+| Dòng trong sheet `notes` | 219 |
+| Đoạn không dóng, có ghi lý do (sheet `CAN_RA_SOAT`) | 181 |
 
-| Phía | Tệp gốc | Dữ liệu thô | Bản làm sạch |
-|---|---|---|---|
-| Hán | `01_nguon/han/DKLSG_han.pdf` + `images/` | `02_ocr_tho/han/` | `03_text_sach/han.txt` |
-| Việt | `01_nguon/viet/DKLSG_viet.pdf` (241 trang) | `02_ocr_tho/viet/` | `03_text_sach/viet.txt` |
+Tệp `04_dong_hang/HVB_25_parallel.tsv` là UTF-8, mỗi dòng có dạng `Hán<TAB>Việt`, không có dòng tiêu đề. Sheet `DONG_HANG` của `HVB_25_parallel.xlsx` giống hệt TSV, có thêm hàng tiêu đề `Hán`/`Việt`. Sheet `TRA_CUU` ghi cho từng dòng: mã cặp, ảnh Hán, trang PDF Việt, mục, kiểu dóng, ghi chú và cờ cần xem ảnh.
 
-Văn bản Việt được OCR bằng tổ hợp voting 3 model (**Tesseract `tessdata_best` + VietOCR `vgg_transformer` + PaddleOCR 2.9.1**), làm sạch ký tự rác và dóng hàng ngữ nghĩa theo mô hình `LaBSE`.
+## 2. Nguồn tài liệu
 
-## Bảng ghi chú
+| Phía | Tài liệu | Tệp | Định dạng, số trang | Phạm vi dùng | Văn bản thô |
+|---|---|---|---|---|---|
+| Hán | 登科錄搜講, bản chép tay | `01_nguon/han/DKLSG_han.pdf`, `01_nguon/han/images/nlvnpf-0146-001…146.jpg` | 146 ảnh trang đôi. Ảnh 1–143 là nội dung; ảnh 144 là thước màu kèm ảnh chụp lại tờ 1; ảnh 145–146 là bìa. | Ảnh 1–108 (phần có bản dịch). Ảnh 109–143 bản dịch không dịch (mục 3). | Văn bản **Việt Điển text 359** (https://viet-dien.com/read/359/1), do giáo viên giao. `02_ocr_tho/han/han_ocr_tho_theo_trang.txt` là văn bản này, có mốc `=====page N=====`. |
+| Việt | Đăng khoa lục sưu giảng, bản dịch in | `01_nguon/viet/DKLSG_viet.pdf` | 241 trang PDF. Nội dung chính ở PDF 20–231 (trang in 1–211). PDF 232–241 là danh mục sách của nhà xuất bản. | PDF 20–216. PDF 217–231 là Phụ lục, bản Hán không có. | OCR Tesseract: `02_ocr_tho/viet/viet_ocr_tho_theo_trang.txt`. Bản OCR này chỉ dùng để rà soát. |
 
-`notes.xlsx` gồm 3 sheet chuẩn `HVB_31`: `notes` (0 dòng), `CAN_RA_SOAT` (4 vùng), `CAN_KIEM_ANH` (0 cặp).
+Bản PDF Việt có các lỗi sau:
+- Thiếu trang in 73: PDF 92 là trang 72, PDF 93 là trang 74.
+- PDF 74 lặp lại trang in 54.
+- PDF 94 lặp lại trang in 74.
+- Số tờ Hán chạy 一…一百 ở ảnh 1–100, rồi đếm lại từ 一 bắt đầu ở ảnh 101.
 
-**Tình trạng:** Đã áp dụng dóng hàng ngữ nghĩa `LaBSE` chống trôi pha trên toàn quyển. Mã SHA-256 của `HVB_25_parallel.tsv`: `01399fbf95f294026747507817595421df3ab64029d51843740de5f07287cc1c`.
+## 3. Phạm vi và những phần không dóng
+
+- **Có bản dịch:** Hán ảnh 1–108 ↔ Việt PDF 20–206, cùng bài phú 掖庭羊車賦 (Hán tờ 48–49) ↔ phần "Dịch nghĩa" ở Việt PDF 213–216. Bản dịch in bài phú này ở cuối sách.
+- **Chưa tìm thấy đối ứng trong bản dịch:**
+  - Hán tờ 102–107: truyện Nguyễn Hiền (阮賢) kèm bài 鴨子辭鷄母游湖賦; truyện đất phát của Nguyễn Văn Huy (阮文徽) và Phùng Khắc Khoan (富庶公).
+  - Dòng thống kê số trạng nguyên theo trấn ở cuối tờ 108.
+  - Toàn bộ tờ 109–143. Đây là một phần đánh số tờ lại, gồm nhiều truyện khác.
+  - Những đoạn này ghi trong `CAN_RA_SOAT`, không có cặp. Một số truyện ở tờ 109–143 trùng hoặc là dị bản của truyện ở phần trước đã có cặp, ví dụ H109 (sứ thần gặp họ Vũ) ứng với Việt PDF 76 đã dóng với H33, H130 (Lưu Tiệp) ứng với Việt PDF 157–158 đã dóng với H79–81. Không tạo cặp trùng. Chưa lập ánh xạ đủ từng truyện của 35 tờ này.
+- **Bản Hán không có:**
+  - Các lời bàn, đoạn và chú thích do bản dịch thêm.
+  - Phần chữ Hán in lại và phiên âm trong bản dịch.
+  - Phụ lục PDF 217–231: Bài hành trình ca, thơ Hạch Đông Ôn, thơ Hồ Xuân Hương, văn tế và thơ đề đền Phạm Đình Trọng, ca trù.
+  - Tất cả đều không dóng và có ghi lý do trong `CAN_RA_SOAT`.
+- **Thứ tự cặp** theo bản Hán. Ở những chỗ bản dịch đảo thứ tự (Phạm Bảo; chuyện quan Võ với chuyện Thám hoa; giai thoại thi cử), cặp vẫn đứng theo thứ tự Hán, còn cột `viet_pdf` cho biết vị trí trong bản dịch.
+
+## 4. Quy tắc xử lý
+
+**Đơn vị dóng**
+- Đơn vị dóng là câu hoặc nhóm câu trọn nghĩa.
+- Chỉ cắt cặp ở chỗ cả hai vế cùng kết thúc câu. Khi không chắc thì gộp (n-n).
+- Không cắt ở dấu phẩy hay dấu chấm phẩy để tăng số cặp.
+- Tiêu đề tên người bên Việt được ghép vào cặp mở đầu tiểu sử (1-n).
+
+**Vế Việt**
+- Vế Việt được chép theo ảnh bản in, giữ nguyên lỗi in, không sửa lời dịch.
+- Đoạn bản dịch thêm hẳn (lời bàn, chuyện khác, cước chú) thì bỏ và ghi vào `CAN_RA_SOAT`.
+- Lời giải thích ngắn trong ngoặc, cùng câu, thì giữ.
+
+**Vế Hán**
+- Vế Hán lấy văn bản Việt Điển do giáo viên giao làm nền. Vế Hán trong cặp dùng lại nguyên chữ và nguyên dị thể của văn bản này, kể cả các dạng như 塟, 礼, 㸔, 㑹.
+- Ở ảnh 1–96, những chỗ văn bản đọc sai so với ảnh (ví dụ 八→入, 曰→日, 錢→不, 臣呈隱→臣呈陛下) được sửa theo ảnh và ghi trong cột `note`.
+- Chú thích chữ nhỏ trong bản Hán để trong `（）`. Chữ đọc không chắc ghi `[MASK]`. Chữ son ghi ở lề không chép.
+- Ở ảnh 96–143, vế Hán được cắt nguyên văn bằng script, theo mốc đầu và mốc cuối của từng cặp. Script kiểm tra mỗi cặp bắt đầu đúng chỗ cặp trước kết thúc, nên không sót đoạn Hán nào. Chỉ xem ảnh ở ranh giới cặp, chú thích nhỏ và tên riêng.
+
+**Khi bản dịch lược hoặc lệch**
+- Bản dịch lược hẳn một vế Hán thì cắt vế đó khỏi vế Hán và ghi notes.
+- Lược hoặc lệch vài chữ (tên, số, chức danh, năm khoa) thì giữ cặp và ghi trong `note`.
+- Lỗi dịch không sửa trong cột Việt.
+
+**`notes.xlsx` gồm ba sheet**
+- `notes`: 219 dòng. Các cột: Tên tài liệu, Câu Hán, Câu Việt, Loại lỗi, Bản chỉnh sửa, Dòng trong file dóng hàng, Mã cặp, Ghi chú.
+- `CAN_RA_SOAT`: 181 đoạn không dóng hoặc đã cắt khỏi cặp, mỗi đoạn có lý do.
+- `CAN_KIEM_ANH`: 71 cặp còn chỗ đọc ảnh chưa chắc.
+
+## 5. Công cụ và vai trò của trợ lý AI
+
+- **Script Python của nhóm** (trong bản làm việc của nhóm, không kèm gói nộp):
+  - `render.sh`: cắt ảnh trang Hán và Việt.
+  - `b_make.py`: cắt vế Hán theo mốc và kiểm tra tính liền mạch.
+  - `b_tra_dithe.py`: trả dị thể về dạng văn bản Việt Điển.
+  - `b_export.py`: xuất TSV, XLSX, notes.
+- openpyxl dùng để ghi Excel. Không chạy OCR hay API mới cho bản làm lại này.
+- **Trợ lý AI (Claude):**
+  - đọc ảnh trang đôi Hán và ảnh bản in Việt, đề xuất ranh giới cặp;
+  - chép vế Việt theo ảnh, viết script, rà cặp nghi vấn;
+  - chấm mẫu tự kiểm tra.
+- Đầu ra của AI không mặc nhiên được coi là đúng. Những chỗ chưa chắc được giữ trong cột `note`, trong `CAN_KIEM_ANH` hoặc ghi `[MASK]`. Không dùng AI để dịch bù phần thiếu.
+
+## 6. Tự kiểm tra
+
+**Cách lấy và chấm mẫu**
+- Mẫu ngẫu nhiên 10% có **141 cặp**, rút bằng `random.Random(20261211).sample` trên 1.407 dòng (bản tại thời điểm rút mẫu). **Seed: 20261211.**
+- Chấm từng cặp theo ba nhãn OMISSION, ADDITION, MISSING. Kết quả nằm trong `tu_kiem_tra_10pct.tsv`, ghi theo văn bản cặp tại thời điểm rút mẫu. Hai cột cuối `so_dong_hien_tai`, `trang_thai_hien_tai` cho biết cặp đó ở dòng nào trong bản hiện tại và có bị sửa sau kiểm độc lập không (5/141 cặp đã sửa).
+
+| Nhãn | Số cặp |
+|---|---:|
+| OMISSION | 1 |
+| ADDITION | 1 |
+| MISSING | 0 |
+| **Tổng lỗi** | **2/141 = 1,4%** (Wilson 95%: 0,4%–5,0%) |
+
+Có 3 cặp lệch nhẹ: bản dịch tóm lược hoặc thêm một vế ngắn trong cùng câu. Ba cặp này được ghi chú nhưng không tính là lỗi. Nếu tính cả chúng, tỷ lệ là 5/141 = 3,5% (Wilson 95%: 1,5%–8,0%).
+
+**Sửa sau khi chấm.** Mẫu được giữ nguyên, không rút lại.
+1. Cặp dòng 441 (OMISSION): cắt khỏi vế Hán phần bản dịch không dịch, gồm 参従刑部尚書 và một chú thích nhỏ.
+2. Cặp dòng 810 (ADDITION): bỏ câu "Đó là thần-rắn thác sinh ra ông vậy..." mà bản dịch thêm.
+3. Rà lỗi cùng kiểu trên toàn file:
+   - Cắt thêm khỏi vế Hán 17 vế mà bản dịch lược hẳn, lần theo ghi chú "bản dịch lược/không dịch".
+   - Bỏ khỏi vế Việt 4 câu bản dịch thêm đứng riêng (25-066-08, 25-102-22, 25-115-01, 25-116-01).
+   - Mọi chỗ cắt và bỏ đều ghi trong `CAN_RA_SOAT`.
+
+**Kiểm độc lập (11/12)**
+- Một lượt kiểm AI riêng (Codex), không tham gia dóng, rút mẫu mới 60 cặp bằng `random.Random(20261212).sample(range(1407), 60)`, xem ảnh cả hai phía. Kết quả: **9/60 lỗi = 15,0%** (Wilson 95%: 8,1–26,1%), gồm 6 ADDITION, 3 OMISSION, 0 MISSING. Nếu bỏ 1 lỗi nhẹ: 13,3%.
+- Như vậy tỷ lệ tự chấm 1,4% ở trên là quá lạc quan. Người dóng đã xếp những chỗ bản dịch thêm hoặc lược một vế trong cùng câu là "lệch nhẹ", còn lượt kiểm độc lập tính là lỗi. **Tỷ lệ nên dùng là 15,0%.**
+- Đã sửa cả 9 cặp lỗi và các cặp cùng kiểu Codex tìm thêm (ví dụ chuyển chú thích Nguyễn Nham về đúng cặp 25-042-02, bỏ cặp 25-065-29 vì bản dịch chỉ tóm một câu ngắn).
+- Sau đó rà cùng kiểu trên toàn file theo ghi chú "bản dịch thêm/lược": bỏ 30 vế hoặc câu Việt do bản dịch thêm (sự kiện, lời giải thích, lời bàn) và cắt 14 vế Hán mà bản dịch lược hẳn. Khác biệt nhỏ về tuổi, tên hiệu, niên hiệu, địa danh thì giữ và ghi chú.
+- Trạng thái sau sửa của từng cặp trong mẫu 60 được lưu trong bản làm việc của nhóm (không kèm gói nộp). Không rút mẫu mới để tính lại tỷ lệ.
+
+**Giới hạn**
+- Cả hai lượt chấm đều do AI. Chưa có chuyên gia Hán Nôm chấm.
+- Phần vế Hán ảnh 1–96 có sửa theo ảnh, nhưng chưa phải chỗ nào cũng có ghi chú riêng.
+
+## 7. Cấu trúc
+
+```text
+CV01_HVB_25/
+├── 01_nguon/han/        DKLSG_han.pdf, images/ (146 ảnh)
+├── 01_nguon/viet/       DKLSG_viet.pdf
+├── 02_ocr_tho/han/      han_ocr_tho_theo_trang.txt (văn bản Việt Điển 359, mốc =====page N=====)
+├── 02_ocr_tho/viet/     viet_ocr_tho_theo_trang.txt (OCR Tesseract, mốc =====page N=====)
+├── 03_text_sach/        han.txt, viet.txt (1.406 dòng, khớp từng dòng với TSV)
+├── 04_dong_hang/        HVB_25_parallel.tsv, HVB_25_parallel.xlsx (DONG_HANG, TRA_CUU)
+├── notes.xlsx           notes (219), CAN_RA_SOAT (181), CAN_KIEM_ANH (71)
+├── tu_kiem_tra_10pct.tsv
+└── README.md
+```
