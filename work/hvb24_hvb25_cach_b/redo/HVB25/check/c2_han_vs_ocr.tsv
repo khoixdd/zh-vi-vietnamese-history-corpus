@@ -1,0 +1,1910 @@
+id	loai	ocr	ban_chep	ghi_chu_nhac_toi	note
+25-001-03	replace	石	辰	có	Chú thích nhỏ 興隆甲辰科 cạnh 狀元 (OCR 石科→ảnh 辰科). Hán 興隆, bản dịch Kiến-Long.
+25-002-04	replace	隱	陛下	có	OCR 臣呈隱→ảnh 臣呈陛下.
+25-003-01	replace	黄	黃	không	"Ghép tiêu đề Việt; ""(tự là Bang-Trực)"", ""(Nhà Nguyên)"" là lời thêm ngắn trong ng"
+25-003-02	replace	申	中	có	OCR 申國公→ảnh 中國公; OCR 壽火餘: ảnh viết hai nét 十/八 chưa chắc thứ tự, chép 八十 theo ng
+25-003-02	replace	濤火	壽八十	có	OCR 申國公→ảnh 中國公; OCR 壽火餘: ảnh viết hai nét 十/八 chưa chắc thứ tự, chép 八十 theo ng
+25-003-03	delete	或言唱兒子		không	Ảnh 字〻 = 字字.
+25-003-03	insert		字	có	Ảnh 字〻 = 字字.
+25-003-03	delete	小		không	Ảnh 字〻 = 字字.
+25-004-01	replace	土	十一	không	"Ghép tiêu đề Việt. Hán 庚辰科, dịch ""khoa Giáp Thìn"" (ghi notes)."
+25-004-01	replace	黄	黃	không	"Ghép tiêu đề Việt. Hán 庚辰科, dịch ""khoa Giáp Thìn"" (ghi notes)."
+25-004-02	replace	値	值	không	OCR 詞→ảnh 祠.
+25-004-02	replace	詞	祠	có	OCR 詞→ảnh 祠.
+25-004-03	replace	不	興	có	OCR 不國公→ảnh 興國公 (đầu tờ 2).
+25-004-04	replace	述	迹	không	
+25-004-05	replace	八	入	có	Ảnh viết 八 (OCR 八) cho 入.
+25-004-06	KHONG_KHOP			Chữ sau 人空 không đọc chắc (OCR 湘). Ảnh ghi 獨生, giữ 坐 theo văn cảnh (形近).
+25-004-12	replace	臣	且	có	OCR 臣→ảnh 且.
+25-004-13	replace	巳	已	không	"Hán 其首一段, dịch ""đứt đuôi"" (khác biệt bản dịch)."
+25-004-14	replace	巳	已	không	
+25-004-15	replace	兰	三	không	
+25-004-19	replace	慿	憑	không	
+25-004-22	replace	闍	闇	không	"Vế Việt lấy câu dẫn (tr.23) + dòng ""Dịch nghĩa"" (tr.24); bỏ dòng chữ Hán và phiê"
+25-004-23	replace	立齋有對	贈濟文侯	có	Chú thích nhỏ 贈濟文侯 bên 也 (ảnh tờ 2).
+25-005-01	replace	壹	望	có	Chú thích nhỏ 望 bên 四壹 (ảnh), chép 四望. OCR 北土→ảnh 此土. Bản dịch tóm lược vế 爲人耘禾/
+25-005-01	replace	北	此	có	Chú thích nhỏ 望 bên 四壹 (ảnh), chép 四望. OCR 北土→ảnh 此土. Bản dịch tóm lược vế 爲人耘禾/
+25-005-03	replace	㸔	看	có	Ảnh viết 㸔 cho 看.
+25-005-04	replace	㸔	看	không	"Chú thích nhỏ 平 bên 平陽 (ảnh). ""(Hiện nay ngôi mộ đó hãy còn)"" là lời thêm ngắn t"
+25-005-04	replace	湿	濕	không	"Chú thích nhỏ 平 bên 平陽 (ảnh). ""(Hiện nay ngôi mộ đó hãy còn)"" là lời thêm ngắn t"
+25-005-04	replace	盡	畫	không	"Chú thích nhỏ 平 bên 平陽 (ảnh). ""(Hiện nay ngôi mộ đó hãy còn)"" là lời thêm ngắn t"
+25-006-01	delete	烩		không	Ghép tiêu đề Việt. Bản dịch không dịch tên làng 光烈. Ảnh có chữ nhỏ cạnh 潭 (金青/池)
+25-007-02	replace	巳	已	không	OCR 大歲→ảnh 七八歲.
+25-007-02	replace	大	七八	có	OCR 大歲→ảnh 七八歲.
+25-007-05	replace	曰	日	không	
+25-007-06	replace	竟	競	không	OCR 慈→ảnh 惡 (chưa chắc).
+25-007-06	replace	曰	日	không	OCR 慈→ảnh 惡 (chưa chắc).
+25-007-06	replace	慈	惡	có	OCR 慈→ảnh 惡 (chưa chắc).
+25-007-08	replace	髙	高	không	Câu Việt nối bằng dấu phẩy, giữ một cặp. Chú thích nhỏ cạnh 令 (祈之曰?) chưa đọc ch
+25-007-08	replace	没	沒	không	Câu Việt nối bằng dấu phẩy, giữ một cặp. Chú thích nhỏ cạnh 令 (祈之曰?) chưa đọc ch
+25-007-09	replace	和	初	có	Ảnh viết 𥘉 (=初), OCR đọc 和.
+25-007-10	replace	巳	已	không	
+25-007-11	delete	草		có	Chú thích nhỏ 俗号 + 2 chữ chưa đọc chắc (OCR 草…楞).
+25-007-11	delete	楞		có	Chú thích nhỏ 俗号 + 2 chữ chưa đọc chắc (OCR 草…楞).
+25-007-12	replace	宻	密	không	Bản dịch lược 預知其謀 (3 chữ), để nguyên trong vế Hán.
+25-007-15	replace	八	入	không	"Bỏ câu Việt đứng trước (""Người khách biết văn-tinh giáng sinh ra ông… bỏ nơi đó "
+25-007-21	replace	㸔	看	không	OCR 今旦→ảnh 今日.
+25-007-21	replace	旦	日一	có	OCR 今旦→ảnh 今日.
+25-007-23	replace	歩	止	có	OCR 歩→ảnh 止.
+25-007-24	replace	歩	公	không	
+25-007-24	replace	曰	日	không	
+25-007-25	replace	巳	已	không	
+25-007-26	replace	來	来	không	
+25-007-26	replace	千	干	không	
+25-007-27	replace	査	查	không	Ảnh lặp 舊母依言 (chép lặp ở cuối cột), giữ theo ảnh. Bản dịch lược 所言學至何處披書視之不差; đã
+25-007-27	delete	所言學至何處披書視之不差		có	Ảnh lặp 舊母依言 (chép lặp ở cuối cột), giữ theo ảnh. Bản dịch lược 所言學至何處披書視之不差; đã
+25-007-28	delete	預騷玹洒		có	Bản dịch lược 預騷壇洒; đã cắt khỏi vế Hán (ghi notes). Bỏ câu Việt kế tiếp (Hàn-lâm
+25-007-31	replace	間	閒	không	
+25-007-33	replace	棣	隸	không	
+25-007-33	delete	一		không	
+25-007-33	replace	臺	擡	không	
+25-007-38	replace	没	沒	không	Bỏ 公常撰佚經以此不得從祀聖廟 ở trước (bản dịch không có).
+25-007-41	replace	鿄	梁	không	"Vế Việt lấy câu dẫn + phần ""Nghĩa là""; bỏ dòng chữ Hán và phiên âm in trong bản "
+25-009-01	replace	哙	今武江	không	Ghép tiêu đề Việt (bản dịch in 阮仁浹公; ảnh ghi 阮公浹, có chữ nhỏ cạnh 公). Hán 黃甲, dị
+25-009-02	replace	嵗	歲	không	
+25-009-02	replace	玹	壇	không	
+25-009-03	replace	兄仁被公十九嵗亦中是科進士以不及第辭後辛	己	không	Hán 吏部, dịch Lễ-Bộ.
+25-009-03	delete	再中仕至兵部尚書預騷玹二十八宿長兄仲懿公十九歲中光順巳丑科一		có	Hán 吏部, dịch Lễ-Bộ.
+25-009-03	replace	玹	壇	không	Hán 吏部, dịch Lễ-Bộ.
+25-009-05	replace	丈	十八	không	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-05	replace	在一	士仕	có	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-05	replace	浙	一作	có	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-05	replace	土	十一	có	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-05	replace	服	眼	không	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-05	replace	㑹	會	không	Không tách ở dấu chấm phẩy. Hán 丁未, dịch Ất-Vị. Chú thích nhỏ 一作疑 cạnh 欵.
+25-009-06	replace	寳	寶	không	"Bỏ câu trước (侄道演… ↔ ""Cùng khoa này… Thượng-Thư.""): bản dịch thêm hai người khôn"
+25-009-07	replace	譲	讓	không	Hán 正和庚辰, dịch Quang-Hòa Canh-Dần.
+25-009-07	replace	寳	寶	không	Hán 正和庚辰, dịch Quang-Hòa Canh-Dần.
+25-009-08	replace	天	大	có	OCR 天科→ảnh 大科.
+25-009-08	replace	巳	已	không	OCR 天科→ảnh 大科.
+25-010-01	replace	已	己	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Tên tự là Hậu-Phủ""."
+25-010-01	replace	㑹	會	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Tên tự là Hậu-Phủ""."
+25-010-01	replace	犬	大	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Tên tự là Hậu-Phủ""."
+25-010-02	replace	八	入	không	Hán 金堆, dịch Kim-Hoa.
+25-010-02	replace	垓	壇	không	Hán 金堆, dịch Kim-Hoa.
+25-010-03	replace	鏽	繡	không	
+25-011-01	replace	傳	傅	không	"Ghép tiêu đề Việt. Ảnh ghi 人屋盛烈 (có thể 居). Bản dịch thêm ""năm 41 tuổi""."
+25-011-03	replace	曰	日	không	
+25-011-03	insert		之	không	
+25-011-05	replace	㸔	看	có	Ảnh viết 着 cho 看; chữ nhỏ cạnh 肄 chưa đọc chắc.
+25-011-06	replace	㸔	看	không	Ảnh ghi 黑畨, chữ đỏ 累 bên cạnh; chép 累番 (OCR 黑畨).
+25-011-06	replace	黑畨	累番	có	Ảnh ghi 黑畨, chữ đỏ 累 bên cạnh; chép 累番 (OCR 黑畨).
+25-011-07	delete	鑠		có	Chữ sau 與彼 không đọc chắc (OCR 鑠).
+25-011-08	replace	㸔	看	không	
+25-011-09	replace	巳	已	không	Ảnh ghi 北公 (có thể 此公).
+25-011-11	replace	謂	詣	có	OCR 謂→ảnh 詣.
+25-011-15	replace	巳	已	không	Chữ đỏ 向 cạnh 而来 (đọc 向来).
+25-011-16	replace	九	凡	có	OCR 九→ảnh 凡.
+25-011-18	replace	為	爲	không	
+25-011-19	replace	曰	日	không	
+25-011-20	replace	遺	遷	có	OCR 遺→ảnh 遷.
+25-011-22	replace	没	沒	không	"OCR 禽眼→ảnh 榜眼 (viết 㮄). Bản dịch thêm ""35 tuổi""."
+25-011-22	replace	禽	榜	có	"OCR 禽眼→ảnh 榜眼 (viết 㮄). Bản dịch thêm ""35 tuổi""."
+25-011-23	replace	釣	鈞	không	Hán 左侍郎, dịch Hữu-Thị-Lang.
+25-011-23	replace	已	己	không	Hán 左侍郎, dịch Hữu-Thị-Lang.
+25-011-24	replace	累	景	có	Ảnh 景興 (OCR 累興), 廷元 (OCR 庭元).
+25-011-24	replace	巳	己	không	Ảnh 景興 (OCR 累興), 廷元 (OCR 庭元).
+25-011-24	replace	庭	廷	có	Ảnh 景興 (OCR 累興), 廷元 (OCR 庭元).
+25-011-25	replace	耀阮簡	如是乎	có	Chú thích nhỏ 如是乎 sau 能 (OCR 耀).
+25-012-01	replace	亷	廉	không	"Ghép tiêu đề Việt. Bản dịch thêm ""đỗ Tiến-sĩ, năm 26 tuổi""."
+25-012-03	replace	上	一	có	OCR 殺上族→ảnh 殺一族.
+25-012-06	delete	一		không	
+25-013-01	delete	人		có	Ảnh có dấu nhỏ giữa 聖 và 宗 (OCR 聖人宗).
+25-013-02	replace	呉	吳	không	OCR 阮光聂→ảnh 阮光弼 (dị thể).
+25-013-02	replace	聂	弼	có	OCR 阮光聂→ảnh 阮光弼 (dị thể).
+25-014-01	replace	亷	廉	không	Ghép tiêu đề Việt.
+25-014-02	replace	㣲	微	không	
+25-014-03	insert		一	không	
+25-014-05	replace	也凭	伊人	có	OCR 凭懼→ảnh 伊人懼.
+25-014-11	replace	靣	面	không	
+25-014-13	replace	妺	妹	không	
+25-015-01	replace	嶶	徽	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Tên hiệu là Mặc-Hiên""."
+25-015-05	replace	曰	日	không	Chữ nhỏ cạnh 還 (还?).
+25-015-08	replace	一	在	không	
+25-015-11	replace	玹	壇	không	"Bản dịch thêm ""phụng mệnh đi sứ""; Hán 少保, dịch Thái-Bảo; bản dịch không dịch 禮部尚"
+25-015-12	replace	値	值	không	
+25-015-14	replace	巳	己	không	
+25-015-15	replace	黄	黃	không	
+25-015-16	replace	旬	甸	không	
+25-015-16	replace	玉	王	không	
+25-015-16	delete	一		không	
+25-015-16	insert		立	không	
+25-015-17	replace	决	決	không	"Vế Việt bắt đầu bằng phần cuối câu ở tr.41 (""Người thì tư"" + ""tình…""); câu tr.41"
+25-015-18	replace	决	決	không	
+25-015-18	replace	一	之	không	
+25-015-19	delete	一		không	Bản dịch lược 吾不徇私請也.
+25-015-21	replace	一	位	không	
+25-015-22	replace	巳	已	không	
+25-015-22	delete	一		không	
+25-015-24	replace	觧	解	không	
+25-015-25	replace	犬	大	không	
+25-015-26	delete	王		không	
+25-015-26	replace	蓉	泑公	không	
+25-015-26	replace	玉	王	không	
+25-017-01	replace	成	戊	có	Hán 戊辰, dịch Bính-Thìn.
+25-017-01	replace	㑹	會	không	Hán 戊辰, dịch Bính-Thìn.
+25-017-02	replace	㑹	會	không	
+25-017-04	replace	梦	夢	không	"Bản dịch thêm ""được đổi tên là Viện… vợ bị thuốc độc chết"" trong cùng câu."
+25-017-04	replace	又	一	không	"Bản dịch thêm ""được đổi tên là Viện… vợ bị thuốc độc chết"" trong cùng câu."
+25-017-06	replace	子	下	không	
+25-017-07	replace	閣	關	không	
+25-017-07	replace	迢	也	không	
+25-018-02	replace	旬	白	không	Chữ đỏ 粮 ở lề.
+25-018-02	replace	洳	泑	không	Chữ đỏ 粮 ở lề.
+25-018-02	replace	羟	粮	có	Chữ đỏ 粮 ở lề.
+25-018-02	replace	鈇	缺	không	Chữ đỏ 粮 ở lề.
+25-018-03	replace	八	〻	không	Ảnh có dấu lặp sau 粮.
+25-018-06	insert		予	có	Chữ nhỏ 予 bên 遂.
+25-018-10	replace	舘	館	không	"Ảnh ghi 行帝 (văn cảnh: 行龍). Bản dịch thêm câu ""Ngoại thân cây bút lớn… Hội-nguyên"
+25-018-10	replace	囘	回	không	"Ảnh ghi 行帝 (văn cảnh: 行龍). Bản dịch thêm câu ""Ngoại thân cây bút lớn… Hội-nguyên"
+25-018-10	replace	卿	鄉	không	"Ảnh ghi 行帝 (văn cảnh: 行龍). Bản dịch thêm câu ""Ngoại thân cây bút lớn… Hội-nguyên"
+25-018-11	replace	囘	回	không	
+25-018-12	replace	巳	己	có	Hán 己丑, dịch Kỷ-Mùi; bản dịch thêm chức và năm mất.
+25-018-12	replace	率	卒	không	Hán 己丑, dịch Kỷ-Mùi; bản dịch thêm chức và năm mất.
+25-018-14	replace	浏	泑	không	
+25-018-14	replace	来	來	không	
+25-019-02	replace	㸔仸	看佛	có	Ảnh viết 着 cho 看. Bản dịch không dịch 晚年未第.
+25-019-04	replace	㸔仸	看佛	không	"Bản dịch thêm ""Tương truyền… ra đầu bài""; số người khác Hán."
+25-019-06	replace	覊	羈	không	Hán 産粲/引氏, dịch Ngạn-xán/họ Trương.
+25-020-02	replace	束	東	không	
+25-020-04	replace	八	入	có	"Bản in ""Ttrạng-ư"" (lỗi in), giữ nguyên. OCR 八→ảnh 入."
+25-020-05	replace	沟	泑	không	"Bỏ câu Việt kế tiếp (""Sau Tiên-Sinh lại chu du… cũng phát Trạng-Nguyên""), Hán kh"
+25-020-05	replace	巳决	已決	không	"Bỏ câu Việt kế tiếp (""Sau Tiên-Sinh lại chu du… cũng phát Trạng-Nguyên""), Hán kh"
+25-021-01	replace	為	爲	không	Ghép tiêu đề Việt. Chú thích nhỏ hai dòng cạnh 公, chép theo OCR, chưa đọc chắc.
+25-021-04	replace	太	人	không	
+25-021-04	replace	别	別	không	
+25-021-05	replace	巳	已	không	
+25-021-07	replace	吿	告	không	
+25-021-09	delete	了		không	
+25-021-13	replace	一	上	không	
+25-021-14	replace	吿	告	không	
+25-021-14	replace	牵	牽	không	
+25-021-14	replace	巳	已	không	
+25-021-15	replace	靣	面	không	Bản dịch lược 有神笔臨江力甚.
+25-021-16	replace	黙㑹	默會	không	Chữ đỏ 下 ở lề sau 窩.
+25-021-16	replace	乗	乘	không	Chữ đỏ 下 ở lề sau 窩.
+25-021-16	insert		下	có	Chữ đỏ 下 ở lề sau 窩.
+25-021-16	delete	公		không	Chữ đỏ 下 ở lề sau 窩.
+25-021-17	replace	顓	穎	không	
+25-021-18	replace	吁	呼	không	Hán 洪德甲戌, dịch Hồng-Thuận Giáp-Thìn. Chữ cuối (OCR 绍) chưa đọc chắc.
+25-021-18	replace	虜	舅	không	Hán 洪德甲戌, dịch Hồng-Thuận Giáp-Thìn. Chữ cuối (OCR 绍) chưa đọc chắc.
+25-021-18	replace	绍	地	có	Hán 洪德甲戌, dịch Hồng-Thuận Giáp-Thìn. Chữ cuối (OCR 绍) chưa đọc chắc.
+25-021-19	replace	犬	大	không	
+25-021-20	replace	煩	順	không	
+25-022-02	replace	朱	未	không	Chú thích nhỏ 乃鉢場公論人 (bản dịch không có); chữ đỏ 公論社 ở lề.
+25-022-02	replace	少孤貧其母賣	乃鉢場公論人	có	Chú thích nhỏ 乃鉢場公論人 (bản dịch không có); chữ đỏ 公論社 ở lề.
+25-022-03	replace	荼	茶	có	Ảnh viết 菜 có chữ đỏ 茶 bên cạnh.
+25-022-04	delete	存		không	
+25-022-04	insert		庭	không	
+25-022-07	KHONG_KHOP			
+25-022-08	replace	旣	既	không	
+25-022-09	replace	途	從	không	
+25-022-10	replace	吿	告	không	
+25-022-10	replace	宻	密	không	
+25-022-11	replace	旣	既	không	
+25-022-11	replace	乆	久	không	
+25-022-12	replace	館	舘	không	Chữ nhỏ 奉旨(?) cạnh 朝.
+25-022-13	replace	巳	已	không	
+25-022-18	replace	竆	窮	không	
+25-022-19	replace	蔵	歲	không	
+25-022-22	replace	擦	按此	có	Chú thích nhỏ hai dòng (按此…) bản dịch không có. Hán 淳德, dịch Thuận-Phúc.
+25-022-22	replace	详	詳	không	Chú thích nhỏ hai dòng (按此…) bản dịch không có. Hán 淳德, dịch Thuận-Phúc.
+25-023-01	replace	水	永	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Năm 21 tuổi, đỗ Hội-Nguyên""."
+25-023-02	KHONG_KHOP			Chú thích nhỏ 今廣安 cạnh 邦.
+25-024-01	replace	亷	廉	không	"Ghép tiêu đề Việt (bản in ""NGHUYỄN"", giữ nguyên)."
+25-024-01	replace	决	決	không	"Ghép tiêu đề Việt (bản in ""NGHUYỄN"", giữ nguyên)."
+25-024-02	replace	巳	已	không	Hán 黎中宗, dịch Lê-Trang-Tôn.
+25-024-02	replace	八	入	không	Hán 黎中宗, dịch Lê-Trang-Tôn.
+25-024-03	KHONG_KHOP			"Hán 一日, dịch ""bốn ngày"". Bỏ đoạn Việt kế tiếp (""Xét rằng mộ tổ… Tuyên-Lực-Công-t"
+25-025-01	replace	寳已	寶己	không	Ghép tiêu đề Việt. Bản dịch lược 公目赤.
+25-025-01	replace	黄	黃	không	Ghép tiêu đề Việt. Bản dịch lược 公目赤.
+25-025-01	replace	効	劾	không	Ghép tiêu đề Việt. Bản dịch lược 公目赤.
+25-026-02	delete	一		không	
+25-026-03	replace	寳	寶	không	
+25-026-03	replace	吿	告	không	
+25-026-03	replace	耳岳	一牛	không	
+25-026-06	replace	巳	已	không	OCR 八→ảnh 入.
+25-026-06	replace	八	入	có	OCR 八→ảnh 入.
+25-026-06	replace	肓	肯	không	OCR 八→ảnh 入.
+25-026-07	replace	輦	朋輩	không	
+25-026-07	delete	一		không	
+25-026-08	replace	旣	既	không	OCR 竆→ảnh 竊 (chữ đỏ ở lề).
+25-026-08	replace	竆	竊	có	OCR 竆→ảnh 竊 (chữ đỏ ở lề).
+25-026-08	delete	卷		không	OCR 竆→ảnh 竊 (chữ đỏ ở lề).
+25-026-09	replace	已	己	không	
+25-026-09	replace	旣	既	không	
+25-026-11	replace	巳	已	không	"Hán 牛, dịch ""bò"". Chữ nhỏ 沙 sau 牛 chưa rõ."
+25-026-12	replace	黄	黃	không	
+25-026-15	replace	曰	日	không	
+25-026-16	replace	黄	黃	không	"Ảnh bản in có vết mực đỏ che một chữ sau ""Vợ ông""; ghi ""…""."
+25-026-17	replace	吿	告	không	"Bản in bị vết mực che một phần chữ ""Đồng""."
+25-026-19	KHONG_KHOP			
+25-026-23	insert		等	có	Chữ nhỏ 等 cạnh 皆.
+25-026-23	delete	同		không	Chữ nhỏ 等 cạnh 皆.
+25-026-27	replace	侥	僥	không	
+25-026-27	replace	难	難	không	
+25-026-32	replace	嬴	孰	có	OCR 嬴→ảnh 孰.
+25-026-33	replace	下	〻	không	
+25-026-34	replace	鬰	鬱鬱	không	
+25-026-34	replace	店	否	không	
+25-026-35	replace	錢	不	không	Bản dịch đảo thứ tự câu trong cụm.
+25-026-35	replace	天扺	大抵	không	Bản dịch đảo thứ tự câu trong cụm.
+25-026-37	replace	虚	虛	không	
+25-026-38	delete	一		không	
+25-026-39	replace	満	滿	không	
+25-026-39	replace	譲	讓	không	
+25-026-40	insert		方	không	
+25-026-40	delete	一		không	
+25-026-42	replace	為	爲	không	
+25-026-47	replace	巳	已	không	
+25-026-52	replace	决	決	không	"Hán 莫太后, dịch ""Vua Mạc-Thái-Tôn""."
+25-026-52	replace	黄	黃	không	"Hán 莫太后, dịch ""Vua Mạc-Thái-Tôn""."
+25-026-52	replace	八	入	không	"Hán 莫太后, dịch ""Vua Mạc-Thái-Tôn""."
+25-026-52	replace	黄	黃	không	"Hán 莫太后, dịch ""Vua Mạc-Thái-Tôn""."
+25-026-52	replace	哀	衰	không	"Hán 莫太后, dịch ""Vua Mạc-Thái-Tôn""."
+25-026-54	replace	木	才	không	
+25-026-55	replace	釣	鈞	không	Hán 辛丑, dịch Tân-Mùi.
+25-027-01	replace	囘	回	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Năm 53 tuổi""."
+25-027-01	replace	囘	回	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Năm 53 tuổi""."
+25-027-01	replace	捇	插	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Năm 53 tuổi""."
+25-027-01	delete	一		không	"Ghép tiêu đề Việt. Bản dịch thêm ""Năm 53 tuổi""."
+25-028-02	replace	㑹	會	không	Hán 壬戌, dịch Nhâm-Thìn. Tên vua trong bản in mờ.
+25-028-02	replace	梦	夢	không	Hán 壬戌, dịch Nhâm-Thìn. Tên vua trong bản in mờ.
+25-028-02	replace	觧	解	không	Hán 壬戌, dịch Nhâm-Thìn. Tên vua trong bản in mờ.
+25-028-03	replace	㑹	會	không	Hán gọi con là 致知, bản dịch gọi Trí-Hòa.
+25-028-05	replace	贳	势	không	
+25-028-05	replace	莧	覔	không	
+25-028-06	replace	巳	已	không	Ảnh ghi 卧 (văn cảnh: 悟).
+25-028-07	replace	庭	廷	không	"Bản dịch thêm ""Tên đỗ ở bảng hội thi không ghi rõ thứ mấy"" và tuổi."
+25-028-07	replace	黄	黃	không	"Bản dịch thêm ""Tên đỗ ở bảng hội thi không ghi rõ thứ mấy"" và tuổi."
+25-028-09	replace	户	戶	không	
+25-028-10	replace	荣	榮	không	Hán 永佑, dịch Vĩnh-Thịnh.
+25-028-10	replace	敎	教	không	Hán 永佑, dịch Vĩnh-Thịnh.
+25-028-10	replace	水	永	có	Hán 永佑, dịch Vĩnh-Thịnh.
+25-029-04	replace	逺	遠	không	
+25-029-06	replace	蔵	歲	không	
+25-029-06	delete	而		không	
+25-029-06	replace	囘	回	không	
+25-029-07	replace	亠	上	không	
+25-029-07	replace	囘	回	không	
+25-029-08	replace	荼	茶	không	
+25-029-09	replace	靣	面	không	Chữ đỏ cạnh 當 (趍).
+25-029-09	replace	迩未	趍来	có	Chữ đỏ cạnh 當 (趍).
+25-029-11	replace	巳	已	không	Chữ sau 困苦 có vết đỏ, chưa đọc chắc.
+25-029-11	delete	齒		không	Chữ sau 困苦 có vết đỏ, chưa đọc chắc.
+25-029-11	replace	攺	改	không	Chữ sau 困苦 có vết đỏ, chưa đọc chắc.
+25-029-12	replace	呌	叫	không	
+25-029-13	replace	巳	已	không	
+25-029-13	replace	畨	番	không	
+25-029-13	replace	呌	叫	không	
+25-029-13	replace	于	千	không	
+25-029-14	KHONG_KHOP			
+25-029-15	replace	實	貫	không	Ảnh ghi 鄰 (văn cảnh: 憐), có dấu đỏ.
+25-029-17	replace	称	稱	không	
+25-029-24	replace	為	爲	không	
+25-029-25	replace	囘	回	không	Chữ nhỏ 令 cạnh 會.
+25-029-25	replace	㑹	會令	có	Chữ nhỏ 令 cạnh 會.
+25-029-26	replace	囘	回	không	
+25-029-28	replace	巳	已	không	
+25-029-31	replace	亱	夜	không	
+25-029-32	replace	吿	告	không	Ảnh 公〻 = 公公.
+25-029-32	replace	之黙	公默	có	Ảnh 公〻 = 公公.
+25-029-32	replace	觧	解	không	Ảnh 公〻 = 公公.
+25-029-34	replace	莭	節	không	
+25-029-35	replace	曰	日	không	
+25-029-36	replace	巳	已	không	Chữ nhỏ 借 cạnh 倩.
+25-029-36	replace	妾	妻	không	Chữ nhỏ 借 cạnh 倩.
+25-029-36	replace	曰	日	không	Chữ nhỏ 借 cạnh 倩.
+25-029-37	replace	逺	遠	không	
+25-029-37	replace	觧	解	không	
+25-029-40	replace	喪	葬	có	Chữ đỏ 葬 cạnh 喪.
+25-029-43	replace	卿	鄕	không	
+25-029-43	replace	抅	拘	không	
+25-029-43	replace	巳	已	không	
+25-029-44	replace	捐	指	không	
+25-029-45	replace	独	獨	không	
+25-029-47	insert		乃	không	
+25-029-47	delete	謂		không	
+25-029-47	replace	恩	因一	không	
+25-029-49	replace	构	拘	không	
+25-029-50	replace	塟	葬	không	
+25-029-51	replace	囘	回	không	Hán 乙未, dịch Kỷ-vị.
+25-029-51	replace	曰	日	không	Hán 乙未, dịch Kỷ-vị.
+25-029-51	replace	塟	葬	không	Hán 乙未, dịch Kỷ-vị.
+25-029-51	replace	黄	黃	không	Hán 乙未, dịch Kỷ-vị.
+25-029-51	replace	傳	傅	không	Hán 乙未, dịch Kỷ-vị.
+25-029-52	replace	已	己	không	Bản dịch thêm tuổi; Hán 少保, dịch Thiếu-Phó.
+25-029-52	replace	傳	傅	không	Bản dịch thêm tuổi; Hán 少保, dịch Thiếu-Phó.
+25-029-53	replace	寳	寶	có	Hán 阮寶, dịch Nguyễn-Khuê; Hán 刑部尚書, dịch Hình-Bộ thị-Lang; Hán 憲察, dịch Phó-Đô-N
+25-029-56	replace	莧	覔	không	
+25-029-57	replace	㡬	幾	không	
+25-029-57	replace	寠	窶	không	
+25-030-03	replace	黄	黃	không	
+25-030-03	delete	太		không	
+25-030-05	replace	黄	黃	không	"Bỏ câu nguồn ""(Sự tích ghi trong sách; CÔNG DƯ TIỆP-KÝ)"", Hán không có."
+25-031-01	replace	黄	黃	không	Ghép tiêu đề Việt.
+25-031-01	replace	竝	並	không	Ghép tiêu đề Việt.
+25-031-01	replace	㑹	會	không	Ghép tiêu đề Việt.
+25-031-01	replace	户	戶	không	Ghép tiêu đề Việt.
+25-031-02	replace	䔉	蘇	không	Câu tục ngữ chép bằng chữ nhỏ hai dòng; dòng thứ hai chưa đọc chắc.
+25-032-02	replace	乆	久	không	
+25-032-03	replace	進取	永祚	có	Chữ nhỏ 永祚 cạnh 癸亥.
+25-032-03	replace	乆胤	久荒	không	Chữ nhỏ 永祚 cạnh 癸亥.
+25-032-04	replace	强	強	không	
+25-032-05	insert		於	có	Chữ nhỏ 於 cạnh 無.
+25-032-05	delete	且		không	Chữ nhỏ 於 cạnh 無.
+25-032-07	replace	髙	高	không	
+25-032-07	replace	巴	己	không	
+25-032-08	replace	髙	高	không	
+25-032-08	replace	之	〻	không	
+25-032-08	replace	弟	第	không	
+25-032-09	replace	臣	且	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	replace	莧靣	覔面	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	insert		〻	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	replace	之	〻	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	replace	一	〻	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	delete	悦		không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-09	replace	㸔	看	không	"Bản dịch đảo vị trí chi tiết ""chủ trọ tưởng là đầy tớ"" nên gộp cả đoạn thành một"
+25-032-10	replace	天	大	không	
+25-032-10	replace	巳	己	không	
+25-032-13	replace	靣	面	không	
+25-032-15	replace	慿	憑	không	
+25-032-16	delete	一		không	Bản dịch lược 葢鄙之也.
+25-032-17	replace	曰	日	không	
+25-032-17	replace	八埸	入場	không	
+25-032-18	replace	弟	第	không	
+25-032-18	replace	弟	第	không	
+25-032-18	replace	巳	已	không	
+25-032-19	replace	一	四	không	Chữ đỏ 卒 cạnh 立.
+25-032-19	replace	䇿	策	không	Chữ đỏ 卒 cạnh 立.
+25-032-19	replace	曰	日	không	Chữ đỏ 卒 cạnh 立.
+25-032-19	replace	故	卒	có	Chữ đỏ 卒 cạnh 立.
+25-032-20	replace	㸔	看	không	
+25-032-20	replace	曰	日	không	
+25-032-22	delete	一		không	
+25-032-22	replace	靣	面	không	
+25-032-23	delete	一		không	
+25-032-24	replace	放	故	có	Chữ đỏ 故 cạnh 痛.
+25-032-25	delete	先是凡庭試文雖不能對而亦悉依体式全篇逐句還題始賜登榜若曳白則黜其進士		có	Bản dịch lược 先是凡庭試文雖不能對而亦悉依体式全篇逐句還題始賜登榜若曳白則黜其進士; đã cắt khỏi vế Hán (ghi notes)
+25-032-25	replace	恩	因公	không	Bản dịch lược 先是凡庭試文雖不能對而亦悉依体式全篇逐句還題始賜登榜若曳白則黜其進士; đã cắt khỏi vế Hán (ghi notes)
+25-032-26	replace	如	始	có	Ảnh ghi 如於, chữ đen viết đè 始.
+25-032-26	replace	秧	秩	không	Ảnh ghi 如於, chữ đen viết đè 始.
+25-032-27	replace	覓	覔	không	
+25-032-27	delete	一		không	
+25-033-01	replace	焉	阮	không	Ghép tiêu đề Việt.
+25-033-03	replace	弟	第	không	
+25-033-04	replace	永	乘	không	
+25-033-04	replace	黙	默	không	
+25-033-08	replace	莧	覔	không	
+25-033-08	replace	之	〻	không	
+25-034-01	replace	瑙	瑠	không	Ghép tiêu đề Việt. Bản dịch in 胡士陽.
+25-034-01	replace	觧	解	không	Ghép tiêu đề Việt. Bản dịch in 胡士陽.
+25-034-02	replace	会	會	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	参従	參從	có	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	逺	遠	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	insert		仕賓仕棟	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	鱗	進士	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	会	今	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	嘉	士剔	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	replace	绍	紹	không	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-02	delete	展科進士聞此鄉边有一山如榜形有一山尖如筆形是以此鄉不獨公之族諸族亦多以科甲顯葢非但世德抑亦風土使之然欤然風土亦鍾於有分也阮弼南真康衢人登慶德壬		có	Hai chú thích nhỏ hai dòng; bản dịch lược 辛卯科鄕試再中, 參從刑部尚書.
+25-034-03	replace	欤	歟	không	
+25-035-02	replace	塟	葬	không	
+25-035-02	replace	兩	雨	không	
+25-035-02	replace	䖏	處	không	
+25-035-03	replace	巳	已	không	
+25-036-05	replace	途	遊	không	
+25-036-06	replace	曰	日	không	
+25-036-06	replace	塟	葬	không	
+25-036-06	replace	八	入	không	
+25-036-10	replace	巳	已	không	
+25-036-10	replace	没	沒	không	
+25-036-10	replace	娣	姊	không	
+25-036-12	delete	一		không	Ảnh ghi 祠堂園 (văn cảnh: 因).
+25-036-12	replace	巳	已	không	Ảnh ghi 祠堂園 (văn cảnh: 因).
+25-036-13	delete	一		không	Chữ đỏ 誓 ở lề.
+25-036-15	replace	八	入	không	Chữ đỏ 姊 cạnh 其妻; chữ đỏ 還 cạnh 来.
+25-036-15	replace	巳	已	không	Chữ đỏ 姊 cạnh 其妻; chữ đỏ 還 cạnh 来.
+25-036-16	replace	八	入	có	Bản dịch lược 每姊運粮至輒具禮入拜其師請嚴加訓戒.
+25-036-16	replace	不	人	không	Bản dịch lược 每姊運粮至輒具禮入拜其師請嚴加訓戒.
+25-036-17	replace	曰	日	không	
+25-036-18	replace	曰	日	không	
+25-036-18	replace	八	入	không	
+25-036-19	replace	一	師	không	"Bản dịch thêm câu ""Tội đáng đánh đòn… phải đánh đòn""."
+25-036-19	replace	弟	第	không	"Bản dịch thêm câu ""Tội đáng đánh đòn… phải đánh đòn""."
+25-036-19	replace	巳	已	không	"Bản dịch thêm câu ""Tội đáng đánh đòn… phải đánh đòn""."
+25-036-21	replace	㑹	會	không	
+25-036-21	replace	槓	楨	không	
+25-036-21	replace	巳	已	không	
+25-036-22	replace	來	来	không	
+25-036-23	replace	㑹	會	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	巳水	已永	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	巳	己	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	觧	解	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	巳	已	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	八	入	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	接	按	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	巭羞	功令差	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	囘	回	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	遽	遞	có	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	梦	夢	không	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-23	replace	馱	驗	có	Bản dịch đảo thứ tự chi tiết giấc mộng nên gộp cả đoạn. Việt PDF 73 và 74 là cùn
+25-036-24	replace	鄉	鄕	không	Hán 探花, dịch Bảng-Nhãn; Hán gán bài thơ cho 曾孫庭会, bản dịch cho Đình-Ý; bản dịch 
+25-036-24	replace	曰	日	không	Hán 探花, dịch Bảng-Nhãn; Hán gán bài thơ cho 曾孫庭会, bản dịch cho Đình-Ý; bản dịch 
+25-036-24	replace	巳	已	không	Hán 探花, dịch Bảng-Nhãn; Hán gán bài thơ cho 曾孫庭会, bản dịch cho Đình-Ý; bản dịch 
+25-036-24	replace	囘	回	không	Hán 探花, dịch Bảng-Nhãn; Hán gán bài thơ cho 曾孫庭会, bản dịch cho Đình-Ý; bản dịch 
+25-036-26	replace	畵	畫	không	Việt nối từ PDF 73 sang PDF 75 (PDF 74 là trang lặp).
+25-036-27	delete	一		không	
+25-036-27	replace	礼	花	không	
+25-037-01	replace	満	滿	không	Ghép tiêu đề Việt.
+25-037-03	replace	已	己	không	Hán 永盛, dịch Vĩnh-Thọ.
+25-037-04	replace	今	令	không	
+25-037-04	replace	入	又	không	
+25-037-04	replace	開	關	không	
+25-037-05	replace	如	士	không	
+25-037-05	replace	中	〻	không	
+25-037-05	replace	塟	葬	không	
+25-037-05	replace	一	〻	không	
+25-037-06	replace	塟	葬	không	Lời thêm ngắn trong ngoặc của bản dịch.
+25-037-06	delete	一		không	Lời thêm ngắn trong ngoặc của bản dịch.
+25-037-07	replace	塟	葬	không	
+25-037-09	replace	乆	久	không	
+25-037-09	replace	墓	慕	không	
+25-037-09	replace	旣塟	既葬	không	
+25-037-09	replace	塟	葬	không	
+25-037-09	replace	宂	穴	không	
+25-037-10	replace	教	枝	không	Chữ đỏ 者 cạnh hai chữ 無.
+25-037-10	insert		者	có	Chữ đỏ 者 cạnh hai chữ 無.
+25-037-10	insert		者	có	Chữ đỏ 者 cạnh hai chữ 無.
+25-037-11	replace	八	入	không	
+25-037-12	replace	技	枝	không	Ảnh ghi 慕諸澤武 (chép đảo).
+25-037-12	replace	寳	寶	không	Ảnh ghi 慕諸澤武 (chép đảo).
+25-037-12	replace	囘	回	không	Ảnh ghi 慕諸澤武 (chép đảo).
+25-037-13	replace	塟	葬	không	Ảnh ghi 卧 (văn cảnh: 驗).
+25-037-13	replace	首	旧	không	Ảnh ghi 卧 (văn cảnh: 驗).
+25-037-13	replace	盡	畫	không	Ảnh ghi 卧 (văn cảnh: 驗).
+25-037-13	replace	鄢	卧	có	Ảnh ghi 卧 (văn cảnh: 驗).
+25-037-15	replace	首	旧	không	"Hán 不知, dịch ""cũng biết""."
+25-037-16	replace	诶	族	không	
+25-037-16	replace	酒	國	không	
+25-037-16	replace	巳	已	không	
+25-038-01	replace	嚀	寧	không	Ghép tiêu đề Việt.
+25-038-02	replace	之	〻	không	
+25-038-02	replace	诶	族	không	
+25-038-02	replace	塟	葬	không	
+25-038-03	replace	煩	順	không	
+25-038-03	replace	塟	葬	không	
+25-038-03	replace	逺	遠	không	
+25-038-04	replace	塟	葬	không	Hán 戊辰, dịch Mậu-Thân.
+25-038-04	replace	水	永	không	Hán 戊辰, dịch Mậu-Thân.
+25-038-04	replace	已	己	không	Hán 戊辰, dịch Mậu-Thân.
+25-038-04	replace	水	永	không	Hán 戊辰, dịch Mậu-Thân.
+25-038-04	replace	宁	寧	không	Hán 戊辰, dịch Mậu-Thân.
+25-039-02	replace	蘸	悲	có	Chữ đỏ 悲 cạnh 愁.
+25-039-03	replace	捐	指	không	
+25-039-04	replace	天	大	không	
+25-039-05	replace	曰	日	không	
+25-039-06	replace	熟	孰	không	
+25-039-07	replace	参	參	không	Vế Hán đứng trước câu 時人語云 trong bản chép tay; bản dịch đưa xuống cuối. Bản dịch
+25-040-05	replace	八	入	không	"Bản in dùng dấu phẩy rồi viết hoa ""Một hôm""; coi là ranh giới câu."
+25-040-06	replace	洌	冽	không	
+25-040-06	replace	錢	不	không	
+25-040-08	replace	囘	回	không	
+25-040-08	replace	塟	葬	không	
+25-040-08	replace	吔	也	không	
+25-040-08	replace	郞	郎	không	
+25-040-08	replace	傳	傅	không	
+25-040-09	replace	没	沒	không	"Bản dịch thêm ""hưởng thọ hơn 80 tuổi""."
+25-040-10	replace	內	内	không	
+25-040-10	replace	満	滿	không	
+25-040-10	replace	八	入	không	
+25-040-10	insert		〻	không	
+25-040-10	delete	子		không	
+25-040-11	replace	户	戶	không	
+25-040-11	replace	户	戶	không	
+25-040-12	replace	塟	葬	không	Chữ nhỏ 族 cạnh 公.
+25-040-14	replace	蝥	整	không	
+25-040-14	replace	塟	葬	không	
+25-040-15	replace	曰	日	không	
+25-040-15	replace	惧	懼	không	
+25-040-15	replace	瞒	瞞	không	
+25-040-15	replace	塟	葬	không	
+25-040-16	replace	瞒	瞞	không	
+25-040-16	replace	曰巳乆	日已久	không	
+25-040-16	replace	塟	葬	không	
+25-040-16	replace	蝥鑠	整鏹	không	
+25-040-16	replace	塟	葬	không	
+25-040-16	replace	錢	不	không	
+25-040-16	replace	塟	葬	không	
+25-040-17	replace	八	入	không	
+25-040-18	replace	又	〻	có	Ảnh: dấu lặp 〻 sau 婦 (= 婦曰).
+25-040-18	replace	营	營	không	Ảnh: dấu lặp 〻 sau 婦 (= 婦曰).
+25-040-19	replace	巳	已	không	
+25-040-20	replace	计	計	không	
+25-040-20	delete	一		không	
+25-040-20	replace	塟	葬	không	
+25-040-20	delete	一		không	
+25-040-20	insert		此	không	
+25-040-21	replace	留	畱	không	
+25-040-22	insert		葬	không	
+25-040-22	delete	一		không	
+25-040-22	replace	塟	葬	không	
+25-040-22	replace	亠	上	không	
+25-040-22	delete	一		không	
+25-040-22	replace	敗	販	không	
+25-040-22	replace	皈	歸	không	
+25-040-23	replace	塟曰	葬日	không	Bản dịch lược 中途渴甚入館飲水.
+25-040-23	replace	八舘	入館	có	Bản dịch lược 中途渴甚入館飲水.
+25-040-23	replace	工	上	không	Bản dịch lược 中途渴甚入館飲水.
+25-040-24	replace	巳	已	không	
+25-040-25	replace	徽肆	巖蟣	có	Chữ đỏ cạnh 號 (巖?) chưa chắc.
+25-040-27	replace	妓	效	không	"Bỏ đoạn Việt kế tiếp (""Theo Hoáng.Việt địa dư… hai trăm năm bất tuyệt.""), Hán kh"
+25-041-01	replace	水	永	không	Ghép tiêu đề Việt (bản dịch in 武綏公). Hán 乙丑, dịch Ất-Tỵ; Hán 壬辰, dịch Nhâm-Tuất.
+25-041-02	replace	百	一日	có	"Bỏ dòng chữ Hán in trong bản dịch. Hán 雙進士, dịch ""ba Tiến-sĩ"". OCR 百兩→ảnh 一日兩."
+25-041-02	replace	荣	榮	không	"Bỏ dòng chữ Hán in trong bản dịch. Hán 雙進士, dịch ""ba Tiến-sĩ"". OCR 百兩→ảnh 一日兩."
+25-041-02	replace	荣	榮	không	"Bỏ dòng chữ Hán in trong bản dịch. Hán 雙進士, dịch ""ba Tiến-sĩ"". OCR 百兩→ảnh 一日兩."
+25-042-01	replace	呉	吳	không	Ghép tiêu đề Việt. Bỏ dòng chữ Hán và phiên âm in trong bản dịch.
+25-042-02	replace	弟	第	có	Chú thích nhỏ hai dòng sau 登第, đọc chưa chắc.
+25-042-02	replace	爲馬金	名宗馮舍	không	Chú thích nhỏ hai dòng sau 登第, đọc chưa chắc.
+25-042-02	replace	咎	登己	có	Chú thích nhỏ hai dòng sau 登第, đọc chưa chắc.
+25-042-02	insert		士	không	Chú thích nhỏ hai dòng sau 登第, đọc chưa chắc.
+25-042-04	replace	桎	神	có	Chữ đỏ 神 cạnh 諸.
+25-042-04	replace	氵	〻	không	Chữ đỏ 神 cạnh 諸.
+25-042-05	replace	弟	第	không	
+25-042-06	replace	母	毋	không	Phần trong ngoặc của bản dịch ứng với chú thích nhỏ ở 25-042-02. Bỏ câu Việt kế 
+25-043-01	replace	含	舍	không	Ghép tiêu đề Việt.
+25-043-01	replace	黄	黃	không	Ghép tiêu đề Việt.
+25-043-03	replace	曰	日	không	Chú thích nhỏ 一作雞 cạnh 帳.
+25-043-03	replace	所	一作雞	có	Chú thích nhỏ 一作雞 cạnh 帳.
+25-043-03	replace	㡬	幾	không	Chú thích nhỏ 一作雞 cạnh 帳.
+25-043-05	replace	說	識	không	
+25-044-01	replace	足	林	có	Ghép tiêu đề Việt. Ảnh: chữ đỏ 林 viết đè, chữ nhỏ 平 bên cạnh. Hán 寳篆, dịch Kim-S
+25-045-01	replace	內	楊	có	Ghép tiêu đề Việt (bản dịch in 洋日高). Chữ thứ hai của tên trong ảnh chưa đọc chắc
+25-045-02	replace	弟	第	không	
+25-045-03	replace	水祈	永祐	có	Ảnh ghi 永祈, chữ đỏ 祐 bên cạnh.
+25-046-01	replace	九	阮	không	Ghép tiêu đề Việt.
+25-046-01	replace	漳	潭	không	Ghép tiêu đề Việt.
+25-046-01	replace	尺	人	không	Ghép tiêu đề Việt.
+25-046-02	insert		子美	có	Chữ nhỏ 子美 cạnh 女; chữ đỏ 楚 ở lề.
+25-046-02	replace	百	〻	không	Chữ nhỏ 子美 cạnh 女; chữ đỏ 楚 ở lề.
+25-046-04	replace	常	〻	không	
+25-046-05	replace	曰	日	không	Câu Việt nối bằng dấu chấm phẩy và dấu phẩy, giữ một cặp.
+25-046-05	replace	圃	固	không	Câu Việt nối bằng dấu chấm phẩy và dấu phẩy, giữ một cặp.
+25-046-06	replace	囘懷	回憶	không	Hán 壬寅, dịch Nhâm-Thìn.
+25-046-07	replace	捐	指	không	
+25-046-07	replace	巳	己	không	
+25-046-08	replace	庙	廟	không	
+25-046-09	replace	囘	回	không	
+25-047-01	replace	屢	縷	không	"Ghép tiêu đề Việt (bản dịch in 進士裴, tiêu đề ""BÙI-SĨ-TRIỀN""; trong bài gọi Bùi-sĩ"
+25-047-02	replace	题	題	không	
+25-047-02	replace	途	遊	không	
+25-047-05	replace	八庙	入廟	không	
+25-047-05	replace	梦吿	夢告	không	
+25-047-05	insert		〻	không	
+25-047-05	delete	一		không	
+25-047-06	replace	見	覔	không	Ảnh ghi 卧 (văn cảnh: 驗).
+25-047-06	replace	兰	三	không	Ảnh ghi 卧 (văn cảnh: 驗).
+25-047-07	replace	觧	解	không	
+25-047-07	replace	梦	夢	không	
+25-047-08	replace	囘	回	không	
+25-047-08	delete	一		không	
+25-047-08	insert		耶	không	
+25-047-10	delete	未		không	
+25-047-10	replace	吿	告	không	
+25-047-10	replace	吿	告	không	
+25-047-11	replace	見	覔	không	
+25-047-11	replace	觧	解	không	
+25-047-12	replace	㣲	微	có	Giữ chữ Hán in trong ngoặc của bản dịch (là phần giải nghĩa). Bản dịch lược 此夢亦與
+25-047-12	replace	真兴	直視	có	Giữ chữ Hán in trong ngoặc của bản dịch (là phần giải nghĩa). Bản dịch lược 此夢亦與
+25-047-12	replace	黄	黃	không	Giữ chữ Hán in trong ngoặc của bản dịch (là phần giải nghĩa). Bản dịch lược 此夢亦與
+25-047-13	replace	吿	告	không	
+25-047-14	replace	慢水	愕永	không	Hán 己未, dịch Ất-Mùi.
+25-047-14	replace	巳	己	có	Hán 己未, dịch Ất-Mùi.
+25-047-14	replace	黄	黃	không	Hán 己未, dịch Ất-Mùi.
+25-047-16	replace	黄㫖	黃旨	có	Chữ giữa 忤 và 旨 chép theo OCR.
+25-047-17	replace	没	沒	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-047-17	replace	艹	一	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-047-17	replace	満	滿	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-047-17	replace	姦	奸	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-047-18	replace	逺	遠	không	Bỏ đoạn Việt kế tiếp (tr.87: câu đối với Hương-Cống Danh-Giản), Hán không có.
+25-048-01	replace	黄	黃	không	Ghép tiêu đề Việt. Hán 辛丑, dịch Quý-Hợi.
+25-048-02	replace	㸃	點	không	"Lấy câu dẫn + ""Nghĩa là""; bỏ dòng phiên âm và chữ Hán in trong bản dịch. OCR 凡→ả"
+25-048-02	replace	曰	日	không	"Lấy câu dẫn + ""Nghĩa là""; bỏ dòng phiên âm và chữ Hán in trong bản dịch. OCR 凡→ả"
+25-048-02	replace	妺	妹	không	"Lấy câu dẫn + ""Nghĩa là""; bỏ dòng phiên âm và chữ Hán in trong bản dịch. OCR 凡→ả"
+25-048-02	replace	白	曰	không	"Lấy câu dẫn + ""Nghĩa là""; bỏ dòng phiên âm và chữ Hán in trong bản dịch. OCR 凡→ả"
+25-048-02	replace	凡	足	có	"Lấy câu dẫn + ""Nghĩa là""; bỏ dòng phiên âm và chữ Hán in trong bản dịch. OCR 凡→ả"
+25-048-03	delete	一		không	Như 25-048-02.
+25-048-04	replace	白	日	không	
+25-048-04	replace	妺	妹	không	
+25-048-05	replace	㸃	點	không	Chữ đỏ 奇 cạnh 寄.
+25-048-06	replace	点	點	không	
+25-048-06	replace	譲	讓	không	
+25-048-08	replace	㑹	會	không	
+25-048-08	replace	旣	既	không	
+25-048-09	replace	弟	第	không	
+25-048-09	replace	聞	閱	không	
+25-048-10	replace	䭾	之	có	Chữ nhỏ 之 sau 命.
+25-049-01	replace	政身华	改興仁	có	Ghép tiêu đề Việt (bản dịch in 阮宗峯 ?). Chú thích nhỏ 今改興仁 cạnh 天. Bản dịch thêm 
+25-049-02	replace	曰	日	không	
+25-049-03	replace	興一	異	không	Bản dịch lược 父亦赦之.
+25-049-04	replace	会	會	không	"Bản dịch thêm tuổi, khoa và ""làm quan đến chức Hộ-Bộ-Thị-Lang""."
+25-049-04	replace	对	對	không	"Bản dịch thêm tuổi, khoa và ""làm quan đến chức Hộ-Bộ-Thị-Lang""."
+25-049-04	replace	黄	黃	không	"Bản dịch thêm tuổi, khoa và ""làm quan đến chức Hộ-Bộ-Thị-Lang""."
+25-049-05	delete	一		không	
+25-049-06	replace	逺	遠	không	Chữ đỏ 者 cạnh 殿.
+25-049-07	delete	兰		không	"Bỏ đoạn Việt kế tiếp (""Phúc-Khê nay đổi là xã Phú-Khê… Thị-Giảng."" và ""Lúc ông c"
+25-050-01	insert		今青海	không	Ghép tiêu đề Việt (bản dịch in 汪士端). Chú thích nhỏ cạnh 蘭 đọc chưa chắc.
+25-050-01	delete	父極貧		không	Ghép tiêu đề Việt (bản dịch in 汪士端). Chú thích nhỏ cạnh 蘭 đọc chưa chắc.
+25-050-02	replace	竟没	競沒	không	
+25-050-02	replace	塟	葬	không	
+25-050-03	replace	塟	葬	không	
+25-050-03	replace	曰	日	không	
+25-050-03	replace	塟	葬	không	
+25-050-03	replace	咱	從	không	
+25-050-04	replace	鞒	一作出步	có	Chú thích nhỏ 一作出步 cạnh 貴.
+25-050-07	replace	碘世	琠仕	không	
+25-050-07	replace	巳	已	không	
+25-050-07	replace	曰八	日入	không	
+25-050-07	replace	八	入	không	
+25-050-07	replace	箕	其	không	
+25-050-09	replace	堂	當	có	Chú thích nhỏ 所當法也 cuối câu.
+25-050-09	replace	电	也	có	Chú thích nhỏ 所當法也 cuối câu.
+25-051-02	replace	之	〻	không	
+25-051-02	replace	靣	面	không	
+25-051-03	replace	龞	鼈	không	Ảnh ghi 帳妊 (văn cảnh: 懷妊).
+25-051-03	replace	靣	面	không	Ảnh ghi 帳妊 (văn cảnh: 懷妊).
+25-051-03	replace	依	帳	có	Ảnh ghi 帳妊 (văn cảnh: 懷妊).
+25-051-03	replace	龞	鼈	không	Ảnh ghi 帳妊 (văn cảnh: 懷妊).
+25-051-03	replace	龞	鼈	không	Ảnh ghi 帳妊 (văn cảnh: 懷妊).
+25-051-05	replace	曰曰	日〻	không	"Bỏ đoạn Việt kế tiếp (""Lúc còn nhỏ, thân phụ sai ông đi mua lịch… Thoái-Thực Ký-"
+25-051-05	replace	龞	鼈	không	"Bỏ đoạn Việt kế tiếp (""Lúc còn nhỏ, thân phụ sai ông đi mua lịch… Thoái-Thực Ký-"
+25-052-02	insert		一	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-052-03	replace	鹁	寳	không	Bản dịch chỉ phiên âm, không dịch; giữ dòng phiên âm. Bỏ dòng chữ Hán in trong b
+25-053-01	replace	餟	飲	không	PDF bản dịch thiếu trang in 73 (PDF 92 = tr.72, PDF 93 = tr.74): mất phần cuối T
+25-053-02	replace	敉	粿	không	
+25-053-02	replace	巳	已	không	
+25-053-02	replace	乆	久	không	
+25-053-02	replace	塟	葬	không	
+25-053-02	replace	礼	禮	không	
+25-053-02	replace	塟	葬	không	
+25-053-03	replace	塟	葬	không	
+25-053-03	replace	囘	回	không	
+25-053-04	replace	塟	葬	không	
+25-053-04	replace	礼	禮	không	
+25-053-04	replace	蕾	蒥	không	
+25-053-04	replace	敉	粿	không	
+25-053-04	replace	塟	葬	không	
+25-053-04	replace	巳乆	已久	không	
+25-053-05	replace	狯	獪	không	
+25-053-06	replace	瞒	瞞	không	
+25-053-06	replace	敉	粿	không	
+25-053-06	replace	礼	禮	không	
+25-053-07	replace	逺	遠	không	
+25-053-07	replace	太	大	không	
+25-053-08	replace	塟	葬	không	
+25-053-09	replace	従	從	có	Hán 參從, dịch Tham-Chính.
+25-053-10	replace	水	永	không	Việt nối PDF 93 → 95 (PDF 94 là trang lặp của 93). Hán 辛丑, dịch Tân-Hợi; Hán 紹治辛
+25-053-10	replace	黄	黃	không	Việt nối PDF 93 → 95 (PDF 94 là trang lặp của 93). Hán 辛丑, dịch Tân-Hợi; Hán 紹治辛
+25-054-01	replace	院	阮	không	Ghép tiêu đề Việt.
+25-054-03	replace	査	查	không	
+25-054-04	replace	途	遊	không	
+25-054-04	replace	吿	告	không	
+25-054-05	replace	牢	罕	không	
+25-054-05	replace	囑	屬	không	
+25-054-06	replace	八	入	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	兕	凹	có	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	㣲	微	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	delete	籍		không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	怊	炤	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	囊	曩	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	delete	一		không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	竖	豎	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-06	replace	靣	面	không	Chú thích nhỏ (âm đọc) cạnh 凹, 凸 không chép. Bản dịch lược đoạn hỏi đáp về la bà
+25-054-08	replace	水	永	không	
+25-054-09	replace	一	起	không	
+25-054-11	delete	癸		không	Ảnh tờ 45 có nhiều chữ đỏ và chữ nhỏ ghi ở lề trên (lời ghi người đọc), không ch
+25-054-11	delete	一歪唐宗元明		không	Ảnh tờ 45 có nhiều chữ đỏ và chữ nhỏ ghi ở lề trên (lời ghi người đọc), không ch
+25-054-12	replace	考	父	không	
+25-054-13	replace	券荣餘住在吾花	眷榮	không	
+25-054-14	replace	㕔	廳	không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	delete	为子绵立口名		không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	replace	畵院	畫阮	không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	replace	浙	斯	không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	replace	此	墨笙	có	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	delete	一伐基仰		không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	delete	公债钅允治口箱		không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	replace	施	袍	không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-054-14	replace	马之他	世流芳	không	"Bỏ chữ Hán in và phần ""DỊCH ÂM"" trong bản dịch. Câu đối trong ảnh có chữ sửa (翰墨"
+25-055-01	replace	隴	阮	không	Ghép tiêu đề Việt. Chữ đỏ 山西國威 ở lề.
+25-055-02	replace	先	完	không	Bản dịch thêm lời chú trong ngoặc.
+25-055-03	replace	戋	書	không	
+25-055-04	insert		完眠公	có	Chú thích nhỏ 公完眠 cạnh 我公.
+25-055-05	replace	已	己	không	Ảnh ghi 逐 (văn cảnh: 逐 hay 遂?).
+25-055-06	replace	問	同	có	Bản dịch chèn hai câu trong bài phú (Hán chép toàn bài ở cuối mục); bỏ chữ Hán v
+25-055-07	replace	扺	抵	không	Bản dịch lược 公不得已乃投公完于江; đã cắt khỏi vế Hán (ghi notes). Bản in dùng dấu phẩy r
+25-055-07	replace	已	己	có	Bản dịch lược 公不得已乃投公完于江; đã cắt khỏi vế Hán (ghi notes). Bản in dùng dấu phẩy r
+25-055-07	replace	麻	公	có	Bản dịch lược 公不得已乃投公完于江; đã cắt khỏi vế Hán (ghi notes). Bản in dùng dấu phẩy r
+25-055-08	replace	合	今	không	Chữ đỏ cạnh 渡.
+25-055-08	replace	麞	處章	không	Chữ đỏ cạnh 渡.
+25-055-08	delete	公		không	Chữ đỏ cạnh 渡.
+25-055-09	replace	縣	蒜	không	
+25-055-12	insert		時蒜	không	Chú thích nhỏ 名阮恕 cạnh 公, chưa đọc chắc.
+25-055-12	replace	家時菻公烙	名阮恕	có	Chú thích nhỏ 名阮恕 cạnh 公, chưa đọc chắc.
+25-055-13	replace	休鼙八	父子入	có	Vết rách giấy ở 歸休八謁, chữ đọc theo phần còn lại.
+25-055-13	replace	黄	黃	không	Vết rách giấy ở 歸休八謁, chữ đọc theo phần còn lại.
+25-055-13	replace	䔉	蒜	không	Vết rách giấy ở 歸休八謁, chữ đọc theo phần còn lại.
+25-055-13	replace	途	遊	không	Vết rách giấy ở 歸休八謁, chữ đọc theo phần còn lại.
+25-055-14	replace	蘇	蒜	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-055-14	replace	派	非	không	Bỏ dòng phiên âm và chữ Hán in trong bản dịch.
+25-055-15	replace	八	入	không	
+25-055-16	replace	䔉	蒜	có	Bản dịch lược 葢蒜公賦真無敵也.
+25-055-18	delete	一		không	
+25-055-18	replace	曽	曾	không	
+25-055-18	replace	米	釆	không	
+25-055-21	replace	錢	不	không	
+25-055-22	replace	坚	堅	không	Bỏ đoạn Hán kế tiếp 相傳是科鄕試第二場…今猶傳誦 (bản dịch không có).
+25-055-24	replace	巳	己	không	Chữ đỏ 柹 cạnh 紅.
+25-055-24	replace	和	柹	có	Chữ đỏ 柹 cạnh 紅.
+25-055-26	replace	八	入	không	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-26	delete	一		không	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-26	replace	八	入	không	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-26	replace	八	入	không	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-26	delete	柿		không	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-26	replace	䋲	繩	có	Ảnh ghi 繩璘 (văn cảnh: 伯璘).
+25-055-27	replace	八	入	có	Chữ đỏ 室 cạnh 入.
+25-055-28	replace	説	說	không	
+25-055-28	replace	八	入	không	
+25-055-30	replace	撤	指	có	OCR 撤→ảnh 指 (chữ đỏ 手 cạnh).
+25-055-30	replace	礼	禮	không	OCR 撤→ảnh 指 (chữ đỏ 手 cạnh).
+25-055-30	replace	囘	回	không	OCR 撤→ảnh 指 (chữ đỏ 手 cạnh).
+25-055-31	replace	茵	固	không	
+25-055-31	replace	八	入	không	
+25-055-32	replace	囘	回	có	Chữ đỏ 于歸 cạnh 回門.
+25-055-32	replace	装	裝	không	Chữ đỏ 于歸 cạnh 回門.
+25-055-32	replace	市	布	không	Chữ đỏ 于歸 cạnh 回門.
+25-055-33	replace	祇	抵	không	
+25-055-33	replace	逑	述	không	
+25-055-33	delete	一		không	
+25-055-34	replace	水	永	không	Hán 黃甲, dịch Tiến-Sĩ.
+25-055-34	replace	㑹	會	không	Hán 黃甲, dịch Tiến-Sĩ.
+25-055-35	replace	会	會	không	
+25-055-36	replace	糞	其	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	之	〻	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	三	云	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	化	北	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	祝	就	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	錢御	鎬邠	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	登	豐	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-36	replace	啓发	開必	không	Hai câu văn chép chữ nhỏ hai dòng trong Hán. Bỏ dòng phiên âm và chữ Hán in tron
+25-055-37	replace	先	公	không	
+25-055-37	replace	巳	已	không	
+25-055-40	replace	八	入	không	Ảnh ghi 烏慈 (đảo của 慈烏).
+25-055-40	insert		〻	không	Ảnh ghi 烏慈 (đảo của 慈烏).
+25-055-40	replace	㤪	怨	không	Ảnh ghi 烏慈 (đảo của 慈烏).
+25-055-41	replace	巳	已	không	"Bản dịch chèn lời chú ""(chỗ này có lẽ bản hán văn chép sai…)"". Chữ đỏ 相 cạnh 總."
+25-055-44	replace	在	仕	không	"Toàn văn 掖庭羊車賦 (Hán ảnh 48 trái – 49) bản dịch hẹn ""ở phần cuối sách""; xử lý khi"
+25-056-01	replace	及	汝	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	insert		公	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	色	辰	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	机次	永治	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	和皇	科進士	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	豊	豐	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	校	梅	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	成	戌	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-01	replace	适	進	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Các chú thích nhỏ h
+25-056-02	replace	小德展	永佑丙辰	không	
+25-056-02	replace	追云	進士	không	
+25-056-02	replace	展和迨	辰科進	không	
+25-056-03	replace	穫	獲	không	
+25-056-04	replace	曰	日	không	"Hán 進士榜 (chưa thi Đình), bản dịch ""đậu Bảng-Nhãn""."
+25-056-07	replace	觧	解	không	
+25-056-07	replace	觧	解	không	
+25-056-10	replace	亷	廉	không	
+25-056-10	replace	觧	解	không	
+25-056-11	replace	烈世傳有一	多	không	"Chú thích nhỏ cuối câu đọc chưa chắc. Bỏ đoạn Việt kế tiếp (""Ông Đình Hiền, 22 t"
+25-056-11	insert		之門弟焉	không	"Chú thích nhỏ cuối câu đọc chưa chắc. Bỏ đoạn Việt kế tiếp (""Ông Đình Hiền, 22 t"
+25-057-01	replace	尺	人	không	
+25-057-02	replace	茶	妾	có	Ảnh: chữ đỏ 妾 viết đè (OCR 茶).
+25-057-02	replace	聚	娶	không	Ảnh: chữ đỏ 妾 viết đè (OCR 茶).
+25-057-04	insert		既	không	
+25-057-04	delete	此		không	
+25-057-05	replace	旣	既	không	
+25-057-07	replace	所	意	có	Ảnh ghi 所神夢行告, chữ đỏ 意, 幻 sửa bên cạnh; chép theo chữ sửa.
+25-057-07	replace	行	幻	có	Ảnh ghi 所神夢行告, chữ đỏ 意, 幻 sửa bên cạnh; chép theo chữ sửa.
+25-057-08	replace	旣	既	không	
+25-057-08	replace	匀	方	không	
+25-057-12	replace	扺	抵	không	
+25-057-13	replace	慿	憑	không	
+25-057-14	replace	㣲	微	không	Chữ đỏ 雖 cạnh 則.
+25-057-16	delete	哉		không	
+25-057-16	replace	恕	如	không	
+25-057-16	insert		〻	không	
+25-057-18	replace	入	人	không	
+25-057-19	delete	哉		không	Ảnh: chữ đỏ 天 viết đè.
+25-057-19	replace	恕	如	không	Ảnh: chữ đỏ 天 viết đè.
+25-057-19	insert		〻	không	Ảnh: chữ đỏ 天 viết đè.
+25-057-21	replace	巳	已	không	Chữ đỏ 戲 cạnh 窺.
+25-058-01	replace	水	永	không	"Ghép tiêu đề Việt. Bản dịch thêm ""Hiệu là Cúc-Lâm""."
+25-058-02	replace	姓	性	không	Chữ đỏ 長, 勵 sửa ở lề.
+25-058-02	replace	顿	長	có	Chữ đỏ 長, 勵 sửa ở lề.
+25-058-02	replace	途	遊	không	Chữ đỏ 長, 勵 sửa ở lề.
+25-058-02	replace	顓	穎	không	Chữ đỏ 長, 勵 sửa ở lề.
+25-058-03	replace	刘	劉	có	Hai chú thích nhỏ (cạnh 太魁 và 劉名) chưa đọc chắc, chưa chép. Bỏ câu Việt kế tiếp 
+25-058-03	delete	恐誤色查丞科縣宜作久登大道已双吉科		không	Hai chú thích nhỏ (cạnh 太魁 và 劉名) chưa đọc chắc, chưa chép. Bỏ câu Việt kế tiếp 
+25-058-03	replace	佑	祐	không	Hai chú thích nhỏ (cạnh 太魁 và 劉名) chưa đọc chắc, chưa chép. Bỏ câu Việt kế tiếp 
+25-058-03	replace	坌	葢	không	Hai chú thích nhỏ (cạnh 太魁 và 劉名) chưa đọc chắc, chưa chép. Bỏ câu Việt kế tiếp 
+25-058-03	replace	难	難	không	Hai chú thích nhỏ (cạnh 太魁 và 劉名) chưa đọc chắc, chưa chép. Bỏ câu Việt kế tiếp 
+25-059-01	insert		今永順	có	Ghép tiêu đề Việt (bản dịch in 武廷權). Chú thích nhỏ 今永順 cạnh 德.
+25-059-01	delete	其先世		không	Ghép tiêu đề Việt (bản dịch in 武廷權). Chú thích nhỏ 今永順 cạnh 德.
+25-059-02	replace	徵	微	không	
+25-059-02	replace	竟	競	không	
+25-059-02	replace	処已	處己	không	
+25-059-03	replace	曰	日	không	
+25-059-03	replace	难	難	không	
+25-059-03	replace	乱	亂	không	
+25-059-03	replace	行	付	không	
+25-059-04	replace	择	擇	không	Chữ đỏ 災及汝身 ở lề sau 不然.
+25-059-04	replace	属	屬	không	Chữ đỏ 災及汝身 ở lề sau 不然.
+25-059-04	replace	迁	遷	không	Chữ đỏ 災及汝身 ở lề sau 不然.
+25-059-04	insert		災及汝身	có	Chữ đỏ 災及汝身 ở lề sau 不然.
+25-059-06	replace	塟	葬	không	
+25-059-06	replace	塟	葬	không	
+25-059-06	replace	塟	葬	không	
+25-059-06	delete	坊		không	
+25-059-07	replace	至	葢	không	
+25-059-08	replace	見	覔	không	"Ảnh ghi 天建 (bản in trong bản dịch: 天庭). Bỏ chữ Hán và ""Dịch âm"" in trong bản dịc"
+25-059-09	replace	旣	既	không	
+25-059-09	replace	觧	解	không	
+25-059-10	replace	錢	不	không	
+25-059-10	delete	菜		không	
+25-059-10	replace	觧	解	không	
+25-059-11	replace	豊	豐	không	
+25-016-02	replace	玹	壇	không	
+25-016-02	replace	郞	郎	không	
+25-016-02	replace	堭	隍	không	
+25-016-04	replace	土	〻	không	Chú thích nhỏ hai dòng cuối mục, đọc chưa chắc.
+25-016-04	replace	贳	勢	không	Chú thích nhỏ hai dòng cuối mục, đọc chưa chắc.
+25-060-01	insert		范建仲公炭山桂徭人登永	có	"Ghép tiêu đề Việt (bản dịch in 范廷重). Ảnh ghi 范建仲. Bản dịch thêm ""Hiệu là Thượng-"
+25-060-01	replace	丙辰科進士建梓公登昭統丁	己	có	"Ghép tiêu đề Việt (bản dịch in 范廷重). Ảnh ghi 范建仲. Bản dịch thêm ""Hiệu là Thượng-"
+25-060-02	replace	攺	改	không	Chữ đỏ 僥 ở lề trên tờ 53 (sửa cho 蹶).
+25-060-02	replace	履	領	không	Chữ đỏ 僥 ở lề trên tờ 53 (sửa cho 蹶).
+25-060-03	replace	際	陰	có	Chữ đỏ 陰 ở lề cạnh 畧.
+25-060-03	replace	扲	擒	không	Chữ đỏ 陰 ở lề cạnh 畧.
+25-060-04	replace	扲	擒	không	Chữ đỏ 齋 cạnh 儒.
+25-060-04	replace	玹	壇	không	Chữ đỏ 齋 cạnh 儒.
+25-060-05	replace	斋垓	齋壇	không	
+25-060-05	replace	天	伏	không	
+25-060-05	replace	脱	脫	không	
+25-060-05	replace	咱	從	không	
+25-060-07	replace	扲	擒	không	"Hán 三十六歲, dịch ""36 trận""."
+25-060-08	replace	甾	留	không	"Bản dịch thêm ""Ông hưởng thọ được 41 tuổi…"" cuối câu. Bỏ đoạn Việt kế tiếp (sách"
+25-061-02	insert		一	có	Bản dịch lược 旣而一人走入公家…相繼生焉. Chữ đỏ 交 cạnh 跌.
+25-061-02	replace	八	入	có	Bản dịch lược 旣而一人走入公家…相繼生焉. Chữ đỏ 交 cạnh 跌.
+25-061-02	insert		一	có	Bản dịch lược 旣而一人走入公家…相繼生焉. Chữ đỏ 交 cạnh 跌.
+25-061-02	replace	六	入	có	Bản dịch lược 旣而一人走入公家…相繼生焉. Chữ đỏ 交 cạnh 跌.
+25-061-04	replace	八	入	không	
+25-061-04	replace	紧	緊	không	
+25-061-04	replace	八	入	không	
+25-061-05	replace	信	意	có	Chữ đỏ 意 sửa 信 (OCR 不信).
+25-061-05	replace	八	入	không	Chữ đỏ 意 sửa 信 (OCR 不信).
+25-061-05	delete	一		không	Chữ đỏ 意 sửa 信 (OCR 不信).
+25-061-05	replace	八	入	không	Chữ đỏ 意 sửa 信 (OCR 不信).
+25-061-06	insert		入	không	
+25-061-06	replace	瀅	僅	không	
+25-061-07	replace	莧	覔	không	
+25-061-07	replace	吞一	二公	không	
+25-062-01	replace	慎	煥	có	Ghép tiêu đề Việt. Ảnh ghi 文慎公 (văn cảnh: 文煥公). Chú thích nhỏ 慈烏人也.
+25-062-01	insert		烏	có	Ghép tiêu đề Việt. Ảnh ghi 文慎公 (văn cảnh: 文煥公). Chú thích nhỏ 慈烏人也.
+25-062-01	delete	烏		có	Ghép tiêu đề Việt. Ảnh ghi 文慎公 (văn cảnh: 文煥公). Chú thích nhỏ 慈烏人也.
+25-062-02	replace	途	遊	không	
+25-062-03	replace	咱	從	không	
+25-062-03	replace	蝥礼八	整禮入	không	
+25-062-04	replace	诀	讀	có	Chữ đỏ 讀 cạnh 诀.
+25-062-04	replace	書	晝	không	Chữ đỏ 讀 cạnh 诀.
+25-062-08	replace	肓	旨	không	
+25-062-08	replace	澟	凛	không	
+25-062-09	replace	奬	獎	không	
+25-062-10	replace	云	之	không	Ảnh lần thứ hai ghi 命何物 (văn cảnh: 食).
+25-062-10	replace	巳尽	已盡	không	Ảnh lần thứ hai ghi 命何物 (văn cảnh: 食).
+25-062-10	delete	一		không	Ảnh lần thứ hai ghi 命何物 (văn cảnh: 食).
+25-062-10	replace	命	食	có	Ảnh lần thứ hai ghi 命何物 (văn cảnh: 食).
+25-062-11	replace	八	入	không	
+25-062-11	replace	荣	榮	không	
+25-062-12	replace	㑹	會	không	
+25-062-12	replace	弟	第	không	
+25-062-13	replace	会	會	không	
+25-062-16	replace	試乗	乘	không	Ảnh ghi 請於曰公 (đảo), chữ đỏ 不 cạnh 敢.
+25-062-16	replace	艮	公曰	có	Ảnh ghi 請於曰公 (đảo), chữ đỏ 不 cạnh 敢.
+25-062-16	insert		不	có	Ảnh ghi 請於曰公 (đảo), chữ đỏ 不 cạnh 敢.
+25-062-16	replace	咱	從	không	Ảnh ghi 請於曰公 (đảo), chữ đỏ 不 cạnh 敢.
+25-062-17	replace	一	〻	không	
+25-062-18	replace	閲	閱	không	Ảnh ghi 私, chữ đỏ 初 cạnh.
+25-062-18	replace	私	初	có	Ảnh ghi 私, chữ đỏ 初 cạnh.
+25-062-19	replace	啥啥	嘻嘻	không	
+25-062-19	replace	之	〻	không	
+25-062-19	replace	之	〻	không	
+25-062-21	replace	曰	日	không	
+25-062-22	replace	靣	面	không	"Bỏ chữ Hán và phần ""Phiên âm"" in trong bản dịch."
+25-062-22	replace	水	冰	không	"Bỏ chữ Hán và phần ""Phiên âm"" in trong bản dịch."
+25-062-23	replace	效	數	không	
+25-062-23	replace	光	尤	không	
+25-062-24	replace	私	初	có	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	䆠	宦	không	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	私	初	có	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	八	入	không	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	觧	解	không	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	八	入	không	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-24	replace	䆠	宦	không	Ảnh ghi 私 (hai chỗ), chữ đỏ 初 sửa. Dấu (1) là chú thích cuối trang của bản dịch.
+25-062-25	replace	㣲	微	không	Hán 有一進士 (một ông Tiến sĩ), bản dịch hiểu là nhạc phụ Trần Văn Trứ.
+25-062-26	replace	錢	不	không	
+25-062-26	replace	依姙	懷妊	không	
+25-062-28	replace	中	巾	không	
+25-062-28	replace	朢	望	không	
+25-062-28	replace	惧	懼	không	
+25-062-29	replace	錢	不	không	
+25-062-29	replace	亠	上	không	
+25-062-29	replace	八	入	không	
+25-062-30	replace	之堅阮	〻散去	không	
+25-063-01	replace	續	庚辰進士	có	Ghép tiêu đề Việt (bản dịch in 阮俒). Bản dịch thay chú thích nhỏ 庚辰進士 bằng lời ch
+25-063-01	replace	譽	會	không	Ghép tiêu đề Việt (bản dịch in 阮俒). Bản dịch thay chú thích nhỏ 庚辰進士 bằng lời ch
+25-063-01	replace	参	參	không	Ghép tiêu đề Việt (bản dịch in 阮俒). Bản dịch thay chú thích nhỏ 庚辰進士 bằng lời ch
+25-063-02	replace	西	兩	có	Ảnh ghi 西座, chữ đỏ 兩 bên cạnh.
+25-064-01	replace	㑹	會	không	Ghép tiêu đề Việt.
+25-064-02	replace	肓	旨	không	
+25-064-02	replace	八	入	không	
+25-064-02	replace	巳	已	không	
+25-064-02	replace	脫	脱	không	
+25-064-02	replace	秃	禿	không	
+25-064-02	replace	还	還	không	
+25-065-02	replace	迁	遷	không	
+25-065-02	replace	屢	〻	không	
+25-065-03	replace	之	〻	không	
+25-065-05	delete	一		không	
+25-065-05	replace	乗	乘	không	
+25-065-06	replace	塟	葬	không	Ảnh có chữ đỏ (生死) cạnh 温冷.
+25-065-06	replace	㸔	看	không	Ảnh có chữ đỏ (生死) cạnh 温冷.
+25-065-08	replace	旣錢	既不	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	塟	葬	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	塟	葬	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	説	說	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	嬴	孰	có	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	塟	葬	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-08	replace	叚	段	không	"Bản dịch thêm câu cuối ""Và thần đã báo mộng… cho xong"". Chữ đỏ 孰 cạnh OCR 嬴."
+25-065-09	replace	巳	已	không	
+25-065-10	replace	吿	告	không	
+25-065-10	delete	一		không	
+25-065-10	replace	塟	葬	không	
+25-065-10	replace	寃	冤	không	
+25-065-11	replace	塟	葬	không	
+25-065-12	replace	顓	穎	không	"Bản dịch thêm câu cuối ""Thực là đắc địa nhân sinh…""."
+25-065-13	replace	干	千	không	
+25-065-13	replace	㸔	看	không	
+25-065-14	replace	一巳	已	không	
+25-065-14	replace	园	因	không	
+25-065-15	replace	曰	日	không	
+25-065-15	replace	曽㸔	曾看	không	
+25-065-15	replace	巳二	已〻	không	
+25-065-16	replace	一	〻	không	
+25-065-17	replace	庻	庶	không	
+25-065-17	replace	乆	久	không	
+25-065-18	replace	巳	已	không	
+25-065-18	replace	㸔	看	không	
+25-065-18	replace	庻	庶	không	
+25-065-18	replace	㸔	看	không	
+25-065-18	replace	庻	庶	không	
+25-065-18	replace	㸔	看	không	
+25-065-19	replace	嘫	然	không	Chú thích nhỏ 景興壬辰科 sau 榜眼.
+25-065-19	replace	车	三	không	Chú thích nhỏ 景興壬辰科 sau 榜眼.
+25-065-19	replace	具在店	興壬辰	có	Chú thích nhỏ 景興壬辰科 sau 榜眼.
+25-065-19	insert		仕至尚書父子同朝勢傾内外	không	Chú thích nhỏ 景興壬辰科 sau 榜眼.
+25-065-20	replace	耻	聯	không	"Bỏ chữ Hán và ""Phiên âm"" in trong bản dịch."
+25-065-21	replace	弟	第	không	Ảnh ghi 首進士 (văn cảnh: 有一進士), 安右 (văn cảnh: 安石).
+25-065-21	insert		〻	không	Ảnh ghi 首進士 (văn cảnh: 有一進士), 安右 (văn cảnh: 安石).
+25-065-21	replace	八	入	không	Ảnh ghi 首進士 (văn cảnh: 有一進士), 安右 (văn cảnh: 安石).
+25-065-21	replace	八	入	không	Ảnh ghi 首進士 (văn cảnh: 有一進士), 安右 (văn cảnh: 安石).
+25-065-21	replace	右	石	có	Ảnh ghi 首進士 (văn cảnh: 有一進士), 安右 (văn cảnh: 安石).
+25-065-22	replace	还	還	không	Chú thích nhỏ 貴惇號 cạnh 公. Bản dịch lược 葢公號桂堂而目清秃大異常人也.
+25-065-22	insert		人	có	Chú thích nhỏ 貴惇號 cạnh 公. Bản dịch lược 葢公號桂堂而目清秃大異常人也.
+25-065-22	replace	講	貴惇號	có	Chú thích nhỏ 貴惇號 cạnh 公. Bản dịch lược 葢公號桂堂而目清秃大異常人也.
+25-065-24	replace	竆	窮	không	Lời chú trong ngoặc của bản dịch.
+25-065-25	replace	巳	已	không	
+25-065-25	replace	巳	已	không	
+25-065-25	replace	㑹	會	không	
+25-065-25	delete	一		không	
+25-065-25	replace	巴	已	không	
+25-065-25	replace	巳	已	không	
+25-065-25	replace	弟	第	không	
+25-065-27	replace	巳	己	không	
+25-065-28	replace	已	己	không	
+25-065-30	replace	巳	已	không	"Bỏ đoạn Việt kế tiếp (""Ông Lê-Qùi-Đôn đọc sách… Thượng-Thư.""), Hán không có."
+25-065-30	replace	弟	第	không	"Bỏ đoạn Việt kế tiếp (""Ông Lê-Qùi-Đôn đọc sách… Thượng-Thư.""), Hán không có."
+25-065-30	replace	冥	〻	không	"Bỏ đoạn Việt kế tiếp (""Ông Lê-Qùi-Đôn đọc sách… Thượng-Thư.""), Hán không có."
+25-065-30	replace	巳黙	已默	không	"Bỏ đoạn Việt kế tiếp (""Ông Lê-Qùi-Đôn đọc sách… Thượng-Thư.""), Hán không có."
+25-066-02	replace	㸔	看	không	Ảnh ghi 試 (văn cảnh: 識), 臣鄕 (văn cảnh: 吾鄕).
+25-066-03	replace	迁	遷	không	
+25-066-04	replace	塟	葬	không	
+25-066-05	replace	骒	曝	không	
+25-066-05	replace	兩	雨	không	
+25-067-02	replace	弟	第	không	
+25-067-02	replace	論	〻	không	
+25-067-05	replace	鄕	鄉	không	Bài thơ quốc âm (chữ Nôm, Hán tờ 60–61) và phần phiên âm của bản dịch không đưa 
+25-067-05	replace	靣	面	không	Bài thơ quốc âm (chữ Nôm, Hán tờ 60–61) và phần phiên âm của bản dịch không đưa 
+25-067-06	replace	丑	尹	có	OCR 縣丑→ảnh 縣尹.
+25-067-07	replace	八	入	không	
+25-067-07	replace	别	別	không	
+25-067-08	replace	奬	獎	không	Câu Việt nối bằng dấu phẩy, gộp.
+25-068-02	replace	謂	詣	không	Hán 丁丑, dịch Tân-Mùi.
+25-068-02	replace	巳	已	không	Hán 丁丑, dịch Tân-Mùi.
+25-068-02	replace	巳	已	không	Hán 丁丑, dịch Tân-Mùi.
+25-068-02	replace	㑹	會	không	Hán 丁丑, dịch Tân-Mùi.
+25-069-02	replace	犬	大	không	
+25-069-03	replace	庭	廷	không	Hán 進士, dịch Hoàng-Giáp.
+25-069-04	replace	一	二	không	"Ảnh ghi 棄, chữ đỏ 愛 bên cạnh. Bỏ câu Việt kế tiếp (""Cái khẩu khí của nhà đại-kho"
+25-069-04	replace	棄	愛	có	"Ảnh ghi 棄, chữ đỏ 愛 bên cạnh. Bỏ câu Việt kế tiếp (""Cái khẩu khí của nhà đại-kho"
+25-070-01	replace	曼看	興壬辰	có	Ghép tiêu đề Việt (bản dịch in 阮輝公). Hán 壬辰, dịch Mậu-Thìn. Chú thích nhỏ hai dò
+25-070-01	replace	烟出	進士	không	Ghép tiêu đề Việt (bản dịch in 阮輝公). Hán 壬辰, dịch Mậu-Thìn. Chú thích nhỏ hai dò
+25-070-01	insert		正和癸未	không	Ghép tiêu đề Việt (bản dịch in 阮輝公). Hán 壬辰, dịch Mậu-Thìn. Chú thích nhỏ hai dò
+25-070-01	replace	心	進士	không	Ghép tiêu đề Việt (bản dịch in 阮輝公). Hán 壬辰, dịch Mậu-Thìn. Chú thích nhỏ hai dò
+25-070-01	delete	篤志于學岳		không	Ghép tiêu đề Việt (bản dịch in 阮輝公). Hán 壬辰, dịch Mậu-Thìn. Chú thích nhỏ hai dò
+25-070-03	replace	失	夫	không	
+25-070-03	replace	八	入	không	
+25-070-03	replace	八內	入内	không	
+25-070-04	replace	來	来	không	
+25-070-05	replace	㑹	會	không	
+25-070-05	replace	錢	不	không	
+25-070-08	replace	没	沒	không	
+25-071-01	replace	呉	吳	không	Ghép tiêu đề Việt. Bản dịch thêm tên tự, hiệu.
+25-071-01	replace	世	人	không	Ghép tiêu đề Việt. Bản dịch thêm tên tự, hiệu.
+25-071-02	replace	厨一	廚	có	Tên tục 翁曾拓婆醜廚 là chữ Nôm.
+25-071-02	replace	塟	葬	không	Tên tục 翁曾拓婆醜廚 là chữ Nôm.
+25-071-02	insert		也	không	Tên tục 翁曾拓婆醜廚 là chữ Nôm.
+25-071-03	replace	兹	茲	không	
+25-071-04	replace	炫	壇	không	
+25-071-04	replace	玹	壇	không	
+25-071-05	replace	䆠	宦	không	Bỏ chữ Hán in trong bản dịch. Chú thích nhỏ 一作左吳 cạnh 大.
+25-071-05	replace	呉	吳	có	Bỏ chữ Hán in trong bản dịch. Chú thích nhỏ 一作左吳 cạnh 大.
+25-071-05	replace	瓤	一作左吳	có	Bỏ chữ Hán in trong bản dịch. Chú thích nhỏ 一作左吳 cạnh 大.
+25-071-06	replace	弟	第	không	"Bỏ cước chú cuối trang về ""tiến triều"", Hán không có."
+25-071-07	replace	黄	黃	không	
+25-071-07	replace	没	沒	không	
+25-071-07	replace	靑	青	không	
+25-071-07	replace	錢	不	không	
+25-071-08	replace	莧	覔	không	Bỏ chú thích cuối trang về động Nhị-Thanh, Hán không có.
+25-071-08	replace	靑	青	không	Bỏ chú thích cuối trang về động Nhị-Thanh, Hán không có.
+25-071-10	replace	歿	協	không	
+25-071-10	replace	参	參	không	
+25-071-11	replace	扺	抵	không	"Bỏ đoạn Việt kế tiếp (""Sau ông kiêm chức Quốc-sử Hiệu-Chính…"" và ""Xét trong Lê-S"
+25-071-11	replace	世	〻	không	"Bỏ đoạn Việt kế tiếp (""Sau ông kiêm chức Quốc-sử Hiệu-Chính…"" và ""Xét trong Lê-S"
+25-072-01	replace	亷	廉	không	"Ghép tiêu đề Việt (bản dịch in 李陳慣). Bản dịch thêm ""Hiệu là Nùng-Thạch"". Chữ lớn"
+25-072-01	replace	戍	戌	không	"Ghép tiêu đề Việt (bản dịch in 李陳慣). Bản dịch thêm ""Hiệu là Nùng-Thạch"". Chữ lớn"
+25-072-02	replace	藝	鄭王	có	Chú thích nhỏ cạnh 王 và 啖 đọc chưa chắc.
+25-072-02	replace	医	巴	không	Chú thích nhỏ cạnh 王 và 啖 đọc chưa chắc.
+25-072-02	insert		一	không	Chú thích nhỏ cạnh 王 và 啖 đọc chưa chắc.
+25-072-02	delete	死节		không	Chú thích nhỏ cạnh 王 và 啖 đọc chưa chắc.
+25-072-02	replace	術	衛	không	Chú thích nhỏ cạnh 王 và 啖 đọc chưa chắc.
+25-072-03	replace	靣	面	không	
+25-072-05	replace	三	王	không	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	insert		〻不	có	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	delete	不		không	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	replace	八	入	không	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	replace	夕旣	〻既	có	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	replace	巳	已	không	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-05	replace	盖	蓋	không	Ảnh: dấu lặp sau 之 (飲之〻), sau 棺.
+25-072-06	replace	八舘	入館	có	"Ảnh ghi 館人召 (văn cảnh: 刀). Hán 私葬, dịch ""Vương lễ""."
+25-072-06	replace	省	刀自	có	"Ảnh ghi 館人召 (văn cảnh: 刀). Hán 私葬, dịch ""Vương lễ""."
+25-072-06	replace	塟	葬	có	"Ảnh ghi 館人召 (văn cảnh: 刀). Hán 私葬, dịch ""Vương lễ""."
+25-072-08	replace	繚	線	không	
+25-072-09	replace	嬴	孰	không	Bản dịch thêm lời chú trong ngoặc.
+25-072-09	delete	一		không	Bản dịch thêm lời chú trong ngoặc.
+25-072-09	replace	主	王	không	Bản dịch thêm lời chú trong ngoặc.
+25-072-10	replace	曽	曾	không	Giữ chữ Hán in trong câu Việt (phần giải chữ).
+25-072-10	replace	䑓	臺	không	Giữ chữ Hán in trong câu Việt (phần giải chữ).
+25-072-10	replace	觧	解	không	Giữ chữ Hán in trong câu Việt (phần giải chữ).
+25-072-11	replace	数	〻	không	
+25-072-12	replace	江	〻	không	
+25-072-12	replace	巳	已	không	
+25-072-16	replace	官	宦	không	
+25-072-16	delete	一		không	
+25-072-16	replace	窟	宦	không	
+25-072-16	replace	冰	非	không	
+25-072-16	replace	寳	寶	không	
+25-072-18	replace	逑	述	không	"Bỏ ba đoạn Việt tr.134 (""Xét trong An-Nam Nhất Thống-Chí…"", ""An-Nam-nhất thống-c"
+25-073-01	replace	亷	廉	không	Ghép tiêu đề Việt.
+25-073-02	replace	㑹	會	không	
+25-073-03	replace	卿	鄕	không	
+25-073-03	replace	哀	衰	không	
+25-073-04	replace	巳	己	không	
+25-073-05	replace	哀	衰	không	
+25-073-05	delete	一		không	
+25-073-05	insert		扶	không	
+25-073-06	replace	挔	壞	không	
+25-073-06	replace	兠臾	抑人阻人	không	
+25-073-06	replace	之	〻	không	
+25-073-07	replace	見	覔	không	
+25-073-07	replace	時	特	không	
+25-073-07	replace	逺	遠	không	
+25-073-08	replace	㸃	點	không	
+25-074-02	replace	舘	館	không	
+25-074-02	replace	受	賒	không	
+25-074-02	replace	舘	館	không	
+25-074-03	replace	塌	場	không	"Bản in sau ""đắc lực."" viết thường, coi là một câu."
+25-074-04	replace	鍵	館	không	Ảnh ghi 積怒罵, chữ xanh 債 ở lề.
+25-074-04	replace	曰	日	không	Ảnh ghi 積怒罵, chữ xanh 債 ở lề.
+25-074-04	replace	褴	襤	không	Ảnh ghi 積怒罵, chữ xanh 債 ở lề.
+25-074-04	replace	㑹	會	không	Ảnh ghi 積怒罵, chữ xanh 債 ở lề.
+25-074-04	insert		債	có	Ảnh ghi 積怒罵, chữ xanh 債 ở lề.
+25-074-05	replace	挔旣	壞既	không	
+25-074-05	replace	舘	館	không	
+25-074-05	replace	咱	從	không	
+25-074-06	replace	舘	館	không	
+25-074-06	replace	舘	館	không	
+25-074-06	insert		公	không	
+25-074-06	delete	公		không	
+25-074-07	replace	旣	既	không	
+25-074-07	replace	称	稱	không	
+25-074-08	replace	称	稱	không	
+25-074-09	replace	曰弟	日第	không	
+25-074-10	replace	旣	既	không	
+25-074-10	replace	弟	第	không	
+25-074-10	delete	一		không	
+25-074-12	replace	小	少	không	Câu ngạn ngữ là chữ Nôm; chép theo ảnh, chưa soát chắc. Chữ đỏ 醜 ở lề.
+25-074-12	replace	覩	躲	không	Câu ngạn ngữ là chữ Nôm; chép theo ảnh, chưa soát chắc. Chữ đỏ 醜 ở lề.
+25-074-13	replace	棊一	其不	không	Giữ chữ Hán in trong câu Việt.
+25-074-15	replace	在	仕	không	
+25-074-15	delete	一		không	
+25-074-15	replace	弟	第	không	
+25-074-16	replace	曰	日	không	Bản dịch lược 何苦心爲此句.
+25-074-16	replace	三	王	không	Bản dịch lược 何苦心爲此句.
+25-074-16	delete	一		không	Bản dịch lược 何苦心爲此句.
+25-074-17	replace	㸔	看	không	
+25-074-17	delete	一		không	
+25-074-18	replace	咱	從	không	"Hán 會元, dịch ""đỗ Tiến-Sĩ"". Bản in nối bằng dấu phẩy sang câu sau; tách theo vế H"
+25-074-18	replace	㑹	會	có	"Hán 會元, dịch ""đỗ Tiến-Sĩ"". Bản in nối bằng dấu phẩy sang câu sau; tách theo vế H"
+25-074-18	replace	弟	第	không	"Hán 會元, dịch ""đỗ Tiến-Sĩ"". Bản in nối bằng dấu phẩy sang câu sau; tách theo vế H"
+25-074-19	replace	見	覔	không	
+25-074-19	replace	犬	大	không	
+25-074-20	replace	黙	默	không	
+25-074-20	replace	弟	第	không	
+25-074-21	replace	㑹	會	không	"Bản in có chỗ dùng dấu chấm giữa câu (""trơn hoạt. văn ông""); giữ một cặp theo vế"
+25-074-22	replace	弟	第	không	"Bản dịch thêm ""cân nhắc phúc đức""."
+25-075-02	replace	舘	館	không	Bỏ chữ Hán và phiên âm in trong bản dịch. Chú thích nhỏ 試覔其才 cạnh 之.
+25-075-02	replace	首	舊	không	Bỏ chữ Hán và phiên âm in trong bản dịch. Chú thích nhỏ 試覔其才 cạnh 之.
+25-075-02	replace	舘	館	không	Bỏ chữ Hán và phiên âm in trong bản dịch. Chú thích nhỏ 試覔其才 cạnh 之.
+25-075-02	insert		試覔其才	có	Bỏ chữ Hán và phiên âm in trong bản dịch. Chú thích nhỏ 試覔其才 cạnh 之.
+25-075-04	replace	揷	插	không	Câu vịnh là chữ Nôm; chép theo ảnh, chưa soát chắc.
+25-075-04	replace	襖艦	褸襤	không	Câu vịnh là chữ Nôm; chép theo ảnh, chưa soát chắc.
+25-075-04	replace	磺	鐄	không	Câu vịnh là chữ Nôm; chép theo ảnh, chưa soát chắc.
+25-075-04	replace	噐	器	không	Câu vịnh là chữ Nôm; chép theo ảnh, chưa soát chắc.
+25-075-06	replace	已	己	không	
+25-075-07	replace	弟	第	không	
+25-075-08	replace	庙	廟	không	
+25-075-08	replace	礼	禮	không	
+25-075-09	insert		讓	có	Chữ đỏ 讓 cạnh 揖, 我 cạnh 家.
+25-075-10	replace	于	干	không	
+25-075-10	replace	嶷	巋	không	
+25-075-11	replace	入	乂	không	Bản in nối bằng dấu phẩy sang câu sau; tách theo vế Hán.
+25-075-12	replace	人	乂	không	Bỏ chữ Hán và phiên âm in trong bản dịch (bản in câu 7 chữ 疎鐘遇竹輕時打; ảnh chép tay
+25-075-12	replace	當	嘗	không	Bỏ chữ Hán và phiên âm in trong bản dịch (bản in câu 7 chữ 疎鐘遇竹輕時打; ảnh chép tay
+25-075-12	replace	仸	佛	không	Bỏ chữ Hán và phiên âm in trong bản dịch (bản in câu 7 chữ 疎鐘遇竹輕時打; ảnh chép tay
+25-075-13	replace	噐	器	không	
+25-075-13	replace	八	入	không	
+25-075-14	replace	变	變	không	
+25-075-14	replace	养	養	không	
+25-075-15	replace	開	關	không	Chữ nhỏ cạnh 散 chưa đọc chắc.
+25-075-15	replace	八	入	không	Chữ nhỏ cạnh 散 chưa đọc chắc.
+25-075-15	replace	驚	散	có	Chữ nhỏ cạnh 散 chưa đọc chắc.
+25-075-16	replace	礼	禮	không	
+25-075-16	replace	甫	屯	không	
+25-075-17	replace	踫	聯	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-075-17	replace	㸃	一點	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-075-17	replace	机养	機養	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-075-17	delete	有		không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-076-01	replace	已	己	không	Ghép tiêu đề Việt (bản dịch in 阮廷僴). Ảnh ghi 起哉, chữ đỏ 義 bên cạnh; chú thích nh
+25-076-01	replace	哉	義	có	Ghép tiêu đề Việt (bản dịch in 阮廷僴). Ảnh ghi 起哉, chữ đỏ 義 bên cạnh; chú thích nh
+25-076-01	replace	国	國因	có	Ghép tiêu đề Việt (bản dịch in 阮廷僴). Ảnh ghi 起哉, chữ đỏ 義 bên cạnh; chú thích nh
+25-076-01	replace	宗吳	害	có	Ghép tiêu đề Việt (bản dịch in 阮廷僴). Ảnh ghi 起哉, chữ đỏ 義 bên cạnh; chú thích nh
+25-077-01	replace	亷	廉	không	"Ghép tiêu đề Việt (bản dịch in 吳惟袁; ảnh 吳垣, chữ nhỏ cạnh). Hán 父母, dịch ""Mẹ ông"""
+25-077-02	replace	庙	廟	không	"Bản in nối bằng dấu phẩy rồi viết hoa ""Ông nằm mơ""; coi là ranh giới câu."
+25-077-03	replace	庙	廟	không	
+25-077-03	replace	庙	廟	không	
+25-077-03	replace	庙	廟	không	
+25-077-03	delete	一		không	
+25-077-03	insert		一	không	
+25-077-04	replace	乆	久	không	Chữ xanh 住 cạnh 往.
+25-077-04	replace	往	住	có	Chữ xanh 住 cạnh 往.
+25-077-04	delete	一		không	Chữ xanh 住 cạnh 往.
+25-077-04	replace	八庙	入廟〻	không	Chữ xanh 住 cạnh 往.
+25-077-04	replace	礼	禮	không	Chữ xanh 住 cạnh 往.
+25-077-04	replace	庙	廟	không	Chữ xanh 住 cạnh 往.
+25-077-04	replace	㑹	會	không	Chữ xanh 住 cạnh 往.
+25-077-05	replace	庙	廟	có	Bản dịch lược 廟娘問其題目.
+25-077-05	replace	間	閒	không	Bản dịch lược 廟娘問其題目.
+25-077-05	replace	庙	廟	có	Bản dịch lược 廟娘問其題目.
+25-077-05	replace	興庙	與廟	có	Bản dịch lược 廟娘問其題目.
+25-077-05	replace	㸃冫	點〻	không	Bản dịch lược 廟娘問其題目.
+25-077-06	replace	二	一〻	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-06	replace	弋	七	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-06	replace	㸃	點	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-06	replace	争荆	爭荊	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-06	replace	沁	以	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-06	replace	冦	寇	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Hán 半途 (nửa đường), dịch ""Về đến nhà""."
+25-077-07	replace	引	驗	có	Ảnh 後驗 viết dị thể (OCR 後引).
+25-077-08	replace	来	來	không	Chữ đỏ 已 cạnh 声.
+25-077-08	replace	已	己	có	Chữ đỏ 已 cạnh 声.
+25-077-08	replace	之	〻	không	Chữ đỏ 已 cạnh 声.
+25-077-09	replace	八	入	không	
+25-077-09	replace	凾	函	không	
+25-077-09	replace	巳	已	không	
+25-077-10	replace	兄	〻	không	
+25-077-12	replace	㑹	會	không	
+25-077-12	replace	礼	禮	không	
+25-077-12	replace	㸃	點	không	
+25-077-14	replace	巳	已	không	
+25-077-14	replace	呌	叫	không	
+25-077-14	replace	乆	久	không	
+25-077-14	replace	靣	面	không	
+25-077-15	replace	㸔	看	không	Chữ đỏ 也 cạnh 之.
+25-077-15	replace	心	〻	không	Chữ đỏ 也 cạnh 之.
+25-077-15	replace	巳	已	không	Chữ đỏ 也 cạnh 之.
+25-077-15	replace	為	爲	không	Chữ đỏ 也 cạnh 之.
+25-077-15	replace	二	一〻	không	Chữ đỏ 也 cạnh 之.
+25-077-15	replace	㑹	會	không	Chữ đỏ 也 cạnh 之.
+25-077-16	replace	莧	覔	không	"Bản dịch thêm ""âm chất của nhà ông thực nhiều""."
+25-078-01	replace	類	穎	không	Ghép tiêu đề Việt. Hán 癸丑, dịch Quí hợi.
+25-078-01	replace	弟	第	không	Ghép tiêu đề Việt. Hán 癸丑, dịch Quí hợi.
+25-078-02	replace	巳	已	không	
+25-078-03	replace	黄	黃	không	"Bản dịch thêm ""nhà ông thực giàu phúc ấm""."
+25-078-03	replace	莧	覔	không	"Bản dịch thêm ""nhà ông thực giàu phúc ấm""."
+25-079-02	replace	庭	廷	không	
+25-079-03	replace	㸔	看	không	
+25-079-04	insert		辰	không	
+25-079-04	delete	一		không	
+25-079-05	replace	眼	一	không	
+25-079-05	replace	莧	覔	không	
+25-079-06	replace	会	會	không	Bản dịch diễn rộng.
+25-079-06	replace	会	會	không	Bản dịch diễn rộng.
+25-079-06	delete	一		không	Bản dịch diễn rộng.
+25-079-06	replace	八	入	không	Bản dịch diễn rộng.
+25-079-06	replace	八	入	không	Bản dịch diễn rộng.
+25-079-06	replace	為	爲	không	Bản dịch diễn rộng.
+25-079-07	replace	弟	第	không	
+25-079-07	replace	巳	已	không	
+25-079-08	replace	掌	省	không	
+25-079-09	replace	琼	瓊	không	Dấu (1) là chú thích cuối trang của bản dịch.
+25-079-09	replace	揀	楝	không	Dấu (1) là chú thích cuối trang của bản dịch.
+25-079-09	replace	弟	第	không	Dấu (1) là chú thích cuối trang của bản dịch.
+25-079-10	replace	揣	撝	không	
+25-079-10	replace	各	名	không	
+25-079-11	replace	弟	第	không	
+25-079-11	replace	舘	館	không	
+25-079-11	replace	試	識	không	
+25-079-11	replace	揣	撝	không	
+25-079-11	replace	試	識	không	
+25-079-11	replace	㸔	看	không	
+25-079-11	replace	揣	撝	không	
+25-079-11	replace	八	入	không	
+25-079-12	replace	乆	久	không	Ảnh ghi 咱 (văn cảnh: 聽).
+25-079-12	replace	咱	聽	có	Ảnh ghi 咱 (văn cảnh: 聽).
+25-079-13	replace	八	入	không	Chữ đỏ 落 ở cuối cột (ảnh thiếu chữ, OCR 有).
+25-079-13	replace	揣	撝	không	Chữ đỏ 落 ở cuối cột (ảnh thiếu chữ, OCR 有).
+25-079-13	replace	有	落	có	Chữ đỏ 落 ở cuối cột (ảnh thiếu chữ, OCR 有).
+25-079-14	replace	㑹	會	không	
+25-079-15	replace	揣	撝	không	
+25-079-15	replace	巳	己	không	
+25-079-15	replace	强	強	không	
+25-079-15	replace	惻劳	憫勞	không	
+25-079-15	replace	揣	撝	không	
+25-079-16	replace	揣	撝	không	
+25-079-16	replace	咱	從	không	
+25-079-16	replace	揣	撝	không	
+25-079-17	insert		一	không	Bản dịch tiếp liền đoạn khen phúc trạch (không có trong Hán) trong cùng câu; cắt
+25-079-17	replace	二	〻	không	Bản dịch tiếp liền đoạn khen phúc trạch (không có trong Hán) trong cùng câu; cắt
+25-080-01	replace	菜	萊	không	Ghép tiêu đề Việt (bản dịch in 阮迥).
+25-080-01	replace	瀅	僅	không	Ghép tiêu đề Việt (bản dịch in 阮迥).
+25-080-01	replace	身	興	không	Ghép tiêu đề Việt (bản dịch in 阮迥).
+25-080-01	replace	么	辰	không	Ghép tiêu đề Việt (bản dịch in 阮迥).
+25-080-02	replace	弟	第	không	
+25-080-02	replace	巳	已	không	
+25-080-03	replace	㸔	看	không	
+25-080-04	replace	瀅	僅	không	
+25-080-04	replace	礼	禮	không	
+25-080-05	replace	巳	已	không	
+25-080-06	replace	巳	已	không	
+25-080-09	replace	竒	奇	không	
+25-080-10	replace	八	入	không	
+25-080-10	replace	偿	僅	không	
+25-080-11	replace	偿	僅	không	Bản dịch hiểu sai chủ ngữ của 懼眾責.
+25-080-11	replace	惧	懼	có	Bản dịch hiểu sai chủ ngữ của 懼眾責.
+25-080-12	replace	巳吿	已告	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-080-12	replace	曰弟	日第	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-080-12	replace	偿	僅	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-080-12	replace	為瞒説	爲瞞說	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-080-12	replace	偿	僅	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-080-12	replace	竒	奇	không	Bản dịch đảo thứ tự (chi tiết người kia đã chết đưa xuống sau khi ra bảng) nên g
+25-081-01	delete	人家		không	Ghép tiêu đề Việt. Chú thích nhỏ cạnh 齋 chưa đọc chắc.
+25-081-01	replace	粉	武衡伸	không	Ghép tiêu đề Việt. Chú thích nhỏ cạnh 齋 chưa đọc chắc.
+25-081-04	replace	㸔	看	không	
+25-081-04	replace	双	雙	không	
+25-081-05	replace	塟	葬	không	
+25-081-05	replace	咱	從	không	
+25-081-06	replace	塟	葬	không	
+25-081-06	replace	巳	已	không	
+25-081-08	replace	英	巽	không	
+25-081-08	replace	八	入	không	
+25-081-09	replace	下	卜	không	"Bản dịch thêm chi tiết; phần sau ""bao giờ đỗ Hương cống… không được một ngôi đất"
+25-081-09	replace	八	入	không	"Bản dịch thêm chi tiết; phần sau ""bao giờ đỗ Hương cống… không được một ngôi đất"
+25-081-09	replace	塟	葬	không	"Bản dịch thêm chi tiết; phần sau ""bao giờ đỗ Hương cống… không được một ngôi đất"
+25-081-09	replace	逺	遠	không	"Bản dịch thêm chi tiết; phần sau ""bao giờ đỗ Hương cống… không được một ngôi đất"
+25-081-11	replace	莭	節	không	"Bản dịch hiểu sai 覺齋其公次孫 (""người con thứ của Giác-Trai""). Bỏ câu Việt kế tiếp ("""
+25-081-11	replace	户	戶	không	"Bản dịch hiểu sai 覺齋其公次孫 (""người con thứ của Giác-Trai""). Bỏ câu Việt kế tiếp ("""
+25-081-11	replace	靣	面	không	"Bản dịch hiểu sai 覺齋其公次孫 (""người con thứ của Giác-Trai""). Bỏ câu Việt kế tiếp ("""
+25-081-12	replace	屡	屢	không	Bản dịch diễn rộng (xin họ hàng nửa thúng…).
+25-081-14	replace	巳	已	không	
+25-081-15	insert		族	không	
+25-081-15	delete	八		không	
+25-081-15	replace	养	養	không	
+25-081-16	replace	錢	不	không	"Hán 祖母, dịch ""mẹ con""."
+25-081-17	replace	㑹	會	không	
+25-081-18	replace	首	舊	không	"Bỏ câu Việt kế tiếp ""Khi ông chưa đỗ, có nhiều điểm lạ."", Hán không có."
+25-081-19	replace	卓	倬	không	
+25-081-20	replace	巳	已	không	Vế Việt là phần cuối một câu dài; phần trước (mộng rồng rắn, cây khế, người giúp
+25-081-22	replace	界	畏	không	
+25-081-23	replace	号爱北	之愛妃	không	Bản dịch thêm nhiều chi tiết. Chú thích nhỏ hai dòng đọc theo ảnh.
+25-081-23	delete	院		không	Bản dịch thêm nhiều chi tiết. Chú thích nhỏ hai dòng đọc theo ảnh.
+25-081-23	replace	齲	一名兵麟	không	Bản dịch thêm nhiều chi tiết. Chú thích nhỏ hai dòng đọc theo ảnh.
+25-081-24	replace	益柒	盜茱	không	Ảnh ghi 茹 (văn cảnh: 者).
+25-081-24	delete	盗茱		không	Ảnh ghi 茹 (văn cảnh: 者).
+25-081-25	replace	㕔	廳	không	Ảnh ghi 庄 (văn cảnh: 寢).
+25-081-25	replace	蝥	整	không	Ảnh ghi 庄 (văn cảnh: 寢).
+25-081-25	replace	八㕔	入廳	không	Ảnh ghi 庄 (văn cảnh: 寢).
+25-081-25	replace	庄	寢	có	Ảnh ghi 庄 (văn cảnh: 寢).
+25-081-26	replace	拙	拔	có	Ảnh ghi 拙, chữ nhỏ 拔 bên cạnh.
+25-081-27	replace	主	王	có	Ảnh ghi 王上主上 (chép lặp).
+25-081-27	replace	八	以	không	Ảnh ghi 王上主上 (chép lặp).
+25-081-29	replace	㑹	會	không	Bỏ đoạn Việt kế tiếp (khuyên giảng hậu học, khảo sát học trò Nghệ An, tr.151–152
+25-081-29	insert		一	không	Bỏ đoạn Việt kế tiếp (khuyên giảng hậu học, khảo sát học trò Nghệ An, tr.151–152
+25-081-30	replace	联	職	không	Bản dịch diễn rộng chức vụ.
+25-081-30	replace	迁礼	遷禮	không	Bản dịch diễn rộng chức vụ.
+25-081-33	replace	之贗	在官	không	Hán: ông ra ngoài thì gặp mưa; bản dịch: người đến kiện ra về gặp mưa.
+25-081-34	replace	礼	禮	không	
+25-081-35	replace	養	長	có	Ảnh ghi 其養, chữ đỏ 長 bên cạnh.
+25-081-35	replace	堭	隍	không	Ảnh ghi 其養, chữ đỏ 長 bên cạnh.
+25-081-36	replace	机	機	không	
+25-081-36	replace	之	〻	không	
+25-081-38	replace	眾	我	có	Ảnh ghi 眾 (hai chỗ), chữ đỏ 我 bên cạnh.
+25-081-38	replace	眾	我	có	Ảnh ghi 眾 (hai chỗ), chữ đỏ 我 bên cạnh.
+25-081-39	replace	雨	兩	không	
+25-081-39	replace	葢	蓋	không	
+25-081-40	replace	联	聯	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-081-40	replace	之	〻	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-081-40	replace	冫	〻	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-081-42	replace	尼歷	〻	có	Ảnh: chữ 歷 viết đè, chữ đỏ 履 bên cạnh.
+25-081-43	replace	閫	閒	không	
+25-081-43	replace	巳	已	không	
+25-081-45	replace	二	〻	không	
+25-081-45	replace	之	〻	không	
+25-081-46	replace	古工	上	có	Ảnh ghi 古工 (văn cảnh: 上).
+25-081-48	replace	人	〻	không	
+25-081-48	replace	黙	默	không	
+25-081-50	insert		筆	có	Chữ nhỏ 筆 cạnh 巨.
+25-081-51	replace	刂	〻	không	Câu tục ngữ là chữ Nôm (賦弄田𨤵德厚, 鶚文句…), chép theo ảnh.
+25-081-52	replace	衙	衡	không	Hán 乙未, dịch Kỷ-mùi; Hán 第二場, dịch đệ tam trường. Giữ chữ Hán in trong câu Việt.
+25-081-52	replace	囘	回	không	Hán 乙未, dịch Kỷ-mùi; Hán 第二場, dịch đệ tam trường. Giữ chữ Hán in trong câu Việt.
+25-081-52	replace	埸	場	có	Hán 乙未, dịch Kỷ-mùi; Hán 第二場, dịch đệ tam trường. Giữ chữ Hán in trong câu Việt.
+25-081-52	replace	見	覔	không	Hán 乙未, dịch Kỷ-mùi; Hán 第二場, dịch đệ tam trường. Giữ chữ Hán in trong câu Việt.
+25-081-53	replace	説	說	không	Chú thích nhỏ hai dòng cuối mục đọc chưa chắc.
+25-081-53	replace	饮	欣〻慕	không	Chú thích nhỏ hai dòng cuối mục đọc chưa chắc.
+25-081-53	delete	慕劉		không	Chú thích nhỏ hai dòng cuối mục đọc chưa chắc.
+25-082-02	replace	闻	聞	không	
+25-082-02	replace	生	主	không	
+25-082-03	replace	称羙	稱羨	không	
+25-082-03	replace	巳	已	không	
+25-082-04	replace	乆	久	không	
+25-082-04	replace	之	〻	không	
+25-082-04	replace	乗	乘	không	
+25-082-05	delete	焉		không	
+25-082-05	replace	夹	主人	không	
+25-082-05	replace	塟	葬	không	
+25-082-06	replace	八	入	không	"Bản in đặt dấu chấm sai (""Năm. trước""); giữ nguyên. Ảnh ghi 黾田 (tên đất chưa rõ)"
+25-082-07	replace	來	来	không	
+25-082-08	replace	庙	廟	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	公八庙	〻入廟	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	责	責	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	delete	一		không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	庙	廟	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	八	入	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	庙	廟	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-08	replace	效	數	không	Bản in thiếu dấu câu, gộp theo dấu chấm.
+25-082-09	replace	一八	入	không	"Hán: ngồi trên là Lê Thái Tổ; bản dịch ""Thái-Tử của Lê-Thái-Tổ"" (dịch sai)."
+25-082-10	insert		維	có	Chú thích nhỏ cạnh 也 (維…) chưa đọc chắc.
+25-082-10	delete	襟		không	Chú thích nhỏ cạnh 也 (維…) chưa đọc chắc.
+25-082-10	replace	巳	已	không	Chú thích nhỏ cạnh 也 (維…) chưa đọc chắc.
+25-082-11	replace	為	爲	không	
+25-082-11	replace	鉴	鑒	không	
+25-082-12	replace	咱	從	có	Ảnh ghi 出公咱議事.
+25-082-13	KHONG_KHOP			
+25-082-14	replace	效	數	không	Ảnh ghi 百官引坐 (văn cảnh: 列坐).
+25-082-14	replace	厢	廂	không	Ảnh ghi 百官引坐 (văn cảnh: 列坐).
+25-082-14	replace	引	列	có	Ảnh ghi 百官引坐 (văn cảnh: 列坐).
+25-082-15	replace	㑹	會	không	
+25-082-15	replace	髙	高	không	
+25-082-16	replace	靣	面	không	Giữ chữ Hán in trong câu Việt.
+25-082-16	replace	之	〻	không	Giữ chữ Hán in trong câu Việt.
+25-082-17	replace	圣	聖	không	
+25-082-17	replace	弟	第	không	
+25-082-17	replace	巳	已	không	
+25-082-18	replace	㸔	看	không	Bản dịch lược 母字下圈三分缺一分 của quyển thứ nhất.
+25-082-18	replace	㸃	點	không	Bản dịch lược 母字下圈三分缺一分 của quyển thứ nhất.
+25-082-19	replace	庭	廷	không	Bản dịch gộp câu hỏi và câu trả lời.
+25-082-19	replace	圣	聖	không	Bản dịch gộp câu hỏi và câu trả lời.
+25-082-20	replace	黨	當	có	Bản dịch lược 廷議未當其聖意未允也伊官問所以.
+25-082-20	replace	顚	顛	không	Bản dịch lược 廷議未當其聖意未允也伊官問所以.
+25-082-20	replace	慿	憑	không	Bản dịch lược 廷議未當其聖意未允也伊官問所以.
+25-082-20	replace	慿	憑	không	Bản dịch lược 廷議未當其聖意未允也伊官問所以.
+25-082-21	replace	一	焉	không	
+25-082-22	replace	置第二及	劉睫公名	không	
+25-082-23	replace	冫	〻	không	
+25-082-23	replace	庭	廷	không	
+25-082-24	replace	巳	已	không	
+25-082-24	replace	称	稱	không	
+25-082-26	replace	鉴	鑒	không	
+25-082-26	replace	弟	第	không	
+25-082-27	replace	見	覔	không	
+25-082-27	replace	㸔	看	không	
+25-082-27	replace	㑹	會	không	
+25-082-27	replace	㑹	會	không	
+25-082-29	replace	巳	已	không	
+25-082-31	replace	巳	已	không	
+25-082-32	replace	首	旧	không	
+25-082-33	replace	㑹	會	không	
+25-082-33	replace	靑	青	không	
+25-082-34	replace	㑹	會	không	Ảnh ghi 祠鋒 (văn cảnh: 詞鋒).
+25-082-34	replace	埸	場	không	Ảnh ghi 祠鋒 (văn cảnh: 詞鋒).
+25-082-34	replace	刘	劉	không	Ảnh ghi 祠鋒 (văn cảnh: 詞鋒).
+25-082-34	replace	称	稱	không	Ảnh ghi 祠鋒 (văn cảnh: 詞鋒).
+25-082-34	replace	祠	詞	có	Ảnh ghi 祠鋒 (văn cảnh: 詞鋒).
+25-082-35	replace	乆	久	không	Bản dịch chèn lời chú về Hồ Sĩ Đống giữa câu.
+25-082-35	replace	㑹	會	không	Bản dịch chèn lời chú về Hồ Sĩ Đống giữa câu.
+25-082-35	replace	弟	第	không	Bản dịch chèn lời chú về Hồ Sĩ Đống giữa câu.
+25-082-36	replace	埸	場	không	
+25-082-38	replace	刘定	劉腚	có	Hán là em trai 劉腚, bản dịch là Lưu-Tiệp. Bản dịch lược 後公弟劉腚公亦登景興乙未科進士; đã cắt k
+25-082-38	replace	礼	禮	không	Hán là em trai 劉腚, bản dịch là Lưu-Tiệp. Bản dịch lược 後公弟劉腚公亦登景興乙未科進士; đã cắt k
+25-082-38	replace	鬰	鬱〻	không	Hán là em trai 劉腚, bản dịch là Lưu-Tiệp. Bản dịch lược 後公弟劉腚公亦登景興乙未科進士; đã cắt k
+25-082-38	delete	一		không	Hán là em trai 劉腚, bản dịch là Lưu-Tiệp. Bản dịch lược 後公弟劉腚公亦登景興乙未科進士; đã cắt k
+25-082-39	replace	㸔	看	không	
+25-082-39	replace	慿	憑	không	
+25-082-40	replace	逑	述	không	
+25-082-40	replace	白	曰	không	
+25-082-41	replace	逺	遠	không	Bản dịch lược chi tiết nhà ở Trường An, mang kim chỉ.
+25-082-41	replace	挔	挾	không	Bản dịch lược chi tiết nhà ở Trường An, mang kim chỉ.
+25-082-41	replace	敞挔	敝壞	không	Bản dịch lược chi tiết nhà ở Trường An, mang kim chỉ.
+25-082-41	replace	為	爲	không	Bản dịch lược chi tiết nhà ở Trường An, mang kim chỉ.
+25-082-43	replace	刘	劉	có	"Hán 劉腚公諸子, dịch ""các con ông Lưu-Tiệp"". Ảnh ghi 又卧 (văn cảnh: 驗)."
+25-082-43	replace	鄢	驗	có	"Hán 劉腚公諸子, dịch ""các con ông Lưu-Tiệp"". Ảnh ghi 又卧 (văn cảnh: 驗)."
+25-082-44	replace	莧	覔	không	
+25-082-46	replace	凢	凡	không	"Bản in đặt dấu chấm giữa câu (""nữa. nên""); giữ một cặp."
+25-082-47	replace	虚	虛	không	
+25-082-48	replace	犬扺	大抵	không	
+25-082-48	replace	巳凢	已凡	không	
+25-082-48	replace	鉴	鑒	không	
+25-082-49	replace	說	識	không	
+25-082-49	replace	試	識	không	
+25-082-51	replace	称	稱	không	
+25-082-52	delete	一		không	
+25-082-52	replace	鉴	鑒	không	
+25-082-52	replace	寔	實	không	
+25-083-01	replace	興时	吳時	không	Ghép tiêu đề Việt. Hán 乙未, dịch Kỷ-Mùi.
+25-083-01	replace	时	時	không	Ghép tiêu đề Việt. Hán 乙未, dịch Kỷ-Mùi.
+25-083-02	replace	联	聯	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Bản dịch thêm lời giải ""không bằng hai"
+25-083-02	replace	槍	蒼	không	"Bỏ chữ Hán và phiên âm in trong bản dịch. Bản dịch thêm lời giải ""không bằng hai"
+25-083-03	replace	対	對	không	Như trên. Bản in trong bản dịch ghi 神左右秀鍾懸淑, ảnh chép tay 神江左鍾懸淑.
+25-083-03	replace	舉	擊	không	Như trên. Bản in trong bản dịch ghi 神左右秀鍾懸淑, ảnh chép tay 神江左鍾懸淑.
+25-083-03	replace	鉄	鐵	không	Như trên. Bản in trong bản dịch ghi 神左右秀鍾懸淑, ảnh chép tay 神江左鍾懸淑.
+25-083-03	replace	鋭	銳	không	Như trên. Bản in trong bản dịch ghi 神左右秀鍾懸淑, ảnh chép tay 神江左鍾懸淑.
+25-083-03	replace	逺	遠	không	Như trên. Bản in trong bản dịch ghi 神左右秀鍾懸淑, ảnh chép tay 神江左鍾懸淑.
+25-083-04	replace	㐮	襄	không	Như trên.
+25-083-04	replace	声	聲	không	Như trên.
+25-083-05	replace	向	月	có	Như trên. OCR 未向前→ảnh 未月前.
+25-083-06	replace	庙	廟	không	Như trên. Ảnh ghi 未散, chữ đỏ 改 bên cạnh.
+25-083-06	replace	巴	已	không	Như trên. Ảnh ghi 未散, chữ đỏ 改 bên cạnh.
+25-083-06	replace	散	改	có	Như trên. Ảnh ghi 未散, chữ đỏ 改 bên cạnh.
+25-083-07	replace	双庙	雙廟	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	庙	廟	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	礼	禮	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	工	王	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	闕	關	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	乱洮	亂非	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	婪	楚	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	庙	廟	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-07	replace	鐄畵	鑛畫	không	Như trên. Bản in trong bản dịch khác ảnh ở vài chữ (千古白, 猶恨丹青).
+25-083-09	replace	弟	弔	có	Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 弟 (văn cảnh: 弔); chữ 女 trong ả
+25-083-09	replace	井	女	có	Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 弟 (văn cảnh: 弔); chữ 女 trong ả
+25-083-09	replace	圆	圓	không	Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 弟 (văn cảnh: 弔); chữ 女 trong ả
+25-083-09	replace	竆	窮	không	Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 弟 (văn cảnh: 弔); chữ 女 trong ả
+25-083-11	delete	一		không	
+25-083-13	replace	体	體	không	Chú thích nhỏ cạnh 答和 đọc chưa chắc. Ảnh ghi 不卧 (văn cảnh: 不驗).
+25-083-13	replace	宝	寶	không	Chú thích nhỏ cạnh 答和 đọc chưa chắc. Ảnh ghi 不卧 (văn cảnh: 不驗).
+25-083-13	replace	号	號	không	Chú thích nhỏ cạnh 答和 đọc chưa chắc. Ảnh ghi 不卧 (văn cảnh: 不驗).
+25-083-13	replace	扺	抵	không	Chú thích nhỏ cạnh 答和 đọc chưa chắc. Ảnh ghi 不卧 (văn cảnh: 不驗).
+25-083-13	replace	卧	驗	có	Chú thích nhỏ cạnh 答和 đọc chưa chắc. Ảnh ghi 不卧 (văn cảnh: 不驗).
+25-083-14	replace	八	入	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	户	戶	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	巳	已	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	户	戶	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	称	稱	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	錢	不	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-14	replace	还	還	không	Bản dịch lược chi tiết sinh con chết lúc 6, 7 tuổi (後生一子…奉祀之).
+25-083-15	replace	化	仕	không	"Ảnh ghi 莊王 (bản dịch ""Trạng-Vương""). Chữ nhỏ cuối mục chưa chắc. Bỏ đoạn Việt kế"
+25-083-15	replace	五	王	có	"Ảnh ghi 莊王 (bản dịch ""Trạng-Vương""). Chữ nhỏ cuối mục chưa chắc. Bỏ đoạn Việt kế"
+25-083-15	replace	称	稱	không	"Ảnh ghi 莊王 (bản dịch ""Trạng-Vương""). Chữ nhỏ cuối mục chưa chắc. Bỏ đoạn Việt kế"
+25-083-15	replace	阮	己	không	"Ảnh ghi 莊王 (bản dịch ""Trạng-Vương""). Chữ nhỏ cuối mục chưa chắc. Bỏ đoạn Việt kế"
+25-084-01	replace	靑	青	không	Ghép tiêu đề Việt (bản dịch in 阮衛; ảnh 阮貴衙). Bỏ mục NGUYỄN-THẾ-LỊCH (Việt tr.165
+25-084-03	replace	会	會	có	"Hán 無名衙者 (không ai tên Nha), dịch ""tên là Đông"". Bản dịch lược 遂以夢告公令認此名明年會試鄕中無一"
+25-084-04	delete	信		không	
+25-084-04	replace	凭	仕公	không	
+25-084-04	replace	觧	解	không	
+25-084-06	replace	体	體	không	Bản dịch lược 公嘗言我各所無取義者賤此而已 (đứng trước); đã cắt khỏi vế Hán (ghi notes).
+25-084-07	replace	巳禀	已稟	không	
+25-084-07	replace	之	〻	không	
+25-084-07	replace	旣	既	không	
+25-084-08	replace	巳	已	không	"Bản in đặt dấu chấm giữa câu (""an nhàn. thong thả"")."
+25-084-08	replace	間	閒	không	"Bản in đặt dấu chấm giữa câu (""an nhàn. thong thả"")."
+25-084-08	replace	今	令	không	"Bản in đặt dấu chấm giữa câu (""an nhàn. thong thả"")."
+25-084-09	replace	曰	日	không	"Ảnh 窖促矣 (chữ nhỏ 促矣 cạnh 窖). Bỏ câu Việt kế tiếp (""Coi vậy thì đất bẩm tính…""), "
+25-084-09	replace	心	〻	không	"Ảnh 窖促矣 (chữ nhỏ 促矣 cạnh 窖). Bỏ câu Việt kế tiếp (""Coi vậy thì đất bẩm tính…""), "
+25-084-09	replace	劳	勞	không	"Ảnh 窖促矣 (chữ nhỏ 促矣 cạnh 窖). Bỏ câu Việt kế tiếp (""Coi vậy thì đất bẩm tính…""), "
+25-084-09	replace	窖	窘	có	"Ảnh 窖促矣 (chữ nhỏ 促矣 cạnh 窖). Bỏ câu Việt kế tiếp (""Coi vậy thì đất bẩm tính…""), "
+25-084-09	replace	头	矣	có	"Ảnh 窖促矣 (chữ nhỏ 促矣 cạnh 窖). Bỏ câu Việt kế tiếp (""Coi vậy thì đất bẩm tính…""), "
+25-085-01	replace	靑	青	không	"Ghép tiêu đề Việt (bản dịch in 阮世評; ảnh 阮世手). Bỏ đoạn Việt kế tiếp (""Sớm chiều n"
+25-085-01	replace	㣲	微	không	"Ghép tiêu đề Việt (bản dịch in 阮世評; ảnh 阮世手). Bỏ đoạn Việt kế tiếp (""Sớm chiều n"
+25-085-01	replace	鄉	鄕	không	"Ghép tiêu đề Việt (bản dịch in 阮世評; ảnh 阮世手). Bỏ đoạn Việt kế tiếp (""Sớm chiều n"
+25-085-05	replace	入	人	không	Chú thích nhỏ cạnh 渡 chưa đọc chắc.
+25-085-05	replace	辞錢	辭不	không	Chú thích nhỏ cạnh 渡 chưa đọc chắc.
+25-085-05	replace	咱	從	không	Chú thích nhỏ cạnh 渡 chưa đọc chắc.
+25-085-05	replace	强	強	không	Chú thích nhỏ cạnh 渡 chưa đọc chắc.
+25-085-05	replace	軰	輩	không	Chú thích nhỏ cạnh 渡 chưa đọc chắc.
+25-085-06	replace	已	己	không	"Hán 可以自返 (có thể tự xét lại), dịch ""đều phải cảm phục"". Bỏ câu Việt kế tiếp (""Vậ"
+25-086-03	replace	夫	七八	không	"Hán 形闇黑 (dáng đen đủi), dịch ""sinh ra gặp buổi nhiễu-nhương""."
+25-086-04	replace	弟	第	có	Bản dịch lược 未第時已添差知刑番矣.
+25-086-05	replace	埸	場	không	
+25-086-05	replace	巳	己	không	
+25-086-05	replace	夤	黃	không	
+25-086-05	replace	一㑹	會元	không	
+25-086-06	replace	職	聯	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-086-06	replace	叙	敘	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-086-06	replace	荣	榮	không	Bỏ chữ Hán và phiên âm in trong bản dịch.
+25-086-07	replace	之	〻	không	Như trên. Ảnh ghi 天竆 (bản in 大肝). Chú thích nhỏ cạnh 身 không chép.
+25-086-07	replace	双	雙	không	Như trên. Ảnh ghi 天竆 (bản in 大肝). Chú thích nhỏ cạnh 身 không chép.
+25-086-07	replace	之	〻	không	Như trên. Ảnh ghi 天竆 (bản in 大肝). Chú thích nhỏ cạnh 身 không chép.
+25-086-09	replace	鬼	畏	có	Ảnh ghi 鬼之 (văn cảnh: 畏之).
+25-086-09	replace	王	子	không	Ảnh ghi 鬼之 (văn cảnh: 畏之).
+25-086-09	replace	吿	告	không	Ảnh ghi 鬼之 (văn cảnh: 畏之).
+25-086-10	replace	見	覔	không	"Hán 滿月 (một tháng), dịch ""hai tháng""."
+25-086-10	replace	迁	遷	không	"Hán 滿月 (một tháng), dịch ""hai tháng""."
+25-086-10	replace	満	滿	có	"Hán 滿月 (một tháng), dịch ""hai tháng""."
+25-086-11	replace	决	決	không	
+25-086-11	replace	柝	析	không	
+25-086-11	replace	摄	攝	không	
+25-086-11	replace	評	許	không	
+25-086-12	replace	氵	〻	không	Bản dịch lược 宰相告病.
+25-086-12	replace	山	上	không	Bản dịch lược 宰相告病.
+25-086-13	replace	挔	壞	không	
+25-086-13	replace	体	體	không	
+25-086-14	replace	囘	回	không	
+25-086-14	replace	柒	茱	không	
+25-086-14	replace	慿	憑	không	
+25-086-16	replace	八	入	không	Bản dịch thêm lời chú cuối.
+25-086-17	replace	称	稱	không	
+25-086-18	replace	変	變	không	
+25-086-19	insert		〻	không	
+25-087-02	replace	顓	穎	không	
+25-087-02	replace	巳	己	không	
+25-087-02	replace	亠	二	không	
+25-087-03	replace	八	入	không	
+25-087-03	replace	狄	扶	không	
+25-087-03	replace	軰	輩	không	
+25-087-03	replace	况	況	không	
+25-087-04	replace	嵿	巔	không	
+25-087-04	replace	嵿	巔	không	
+25-087-05	replace	八	入	không	
+25-087-05	replace	軰	輩	không	
+25-087-06	replace	埸	場	không	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	点阅	點閱	không	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	歡黙	欲黜	không	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	川	以	không	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	弟	第	có	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	巳	已	có	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-06	replace	弟	第	có	"Hán 已置第一, dịch ""xếp thứ nhì""."
+25-087-07	replace	㑹	會	không	
+25-087-08	replace	髪	髮	không	
+25-087-08	replace	荣	榮	không	
+25-087-09	replace	八	入	không	Bản dịch lược 而進士帶角綏 thành câu riêng.
+25-087-10	replace	曰巳	日已	không	
+25-087-11	replace	巳	已	không	"Bản dịch thêm ""Sau hai ông càng ngày càng hiểu biết nhau…"" (câu sau, đã bỏ)."
+25-087-11	replace	軰	輩	không	"Bản dịch thêm ""Sau hai ông càng ngày càng hiểu biết nhau…"" (câu sau, đã bỏ)."
+25-087-12	replace	親	視	không	"Bỏ câu Việt trước (""Sau hai ông càng ngày… khăng khít.""), Hán không có."
+25-087-12	replace	即	卽	không	"Bỏ câu Việt trước (""Sau hai ông càng ngày… khăng khít.""), Hán không có."
+25-087-13	replace	潻	添	không	
+25-087-13	replace	八	入	không	
+25-087-13	replace	闻	聞	không	
+25-087-13	replace	卒	率	không	
+25-087-13	replace	㸔	看	không	
+25-087-13	replace	員	旨	không	
+25-087-14	replace	玉	王	không	
+25-087-14	replace	咱錢	聽不	không	
+25-087-14	replace	礼	禮	không	
+25-087-14	replace	満	滿	không	
+25-087-15	replace	惧辞	懼辭	không	Bản dịch tiếp lời giải thích (không có trong Hán) ngay sau; cắt vế Việt tại đây.
+25-087-15	replace	顺	順	không	Bản dịch tiếp lời giải thích (không có trong Hán) ngay sau; cắt vế Việt tại đây.
+25-087-15	replace	环	環	không	Bản dịch tiếp lời giải thích (không có trong Hán) ngay sau; cắt vế Việt tại đây.
+25-087-15	replace	咱	聽	không	Bản dịch tiếp lời giải thích (không có trong Hán) ngay sau; cắt vế Việt tại đây.
+25-087-16	replace	变	變	không	"Bỏ câu Việt kế tiếp (""Năm Nhâm-Tuất… Phụng-Thiên-Phủ.""), Hán không có."
+25-087-17	replace	庠	宦	không	"Bản dịch thêm ""Sau ông cũng từ Quan về nghỉ""."
+25-087-17	replace	廿	世	không	"Bản dịch thêm ""Sau ông cũng từ Quan về nghỉ""."
+25-087-17	replace	弟	第	không	"Bản dịch thêm ""Sau ông cũng từ Quan về nghỉ""."
+25-087-18	delete	一		không	
+25-087-18	replace	体	體	không	
+25-087-18	replace	氵	〻	không	
+25-087-19	replace	之	〻	không	
+25-087-19	replace	賔	賓	không	
+25-087-19	replace	礼	禮	không	
+25-087-19	replace	辞	辭	không	
+25-087-19	replace	礼	禮	không	
+25-087-20	delete	一		không	Bản dịch diễn rộng. Bỏ đoạn Việt kế tiếp (tr.172–173: ông Tiến sĩ Trung Hoa, thơ
+25-088-02	replace	霓	兩兒	không	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	replace	興	曰與	có	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	replace	皃	兒	không	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	insert		六	có	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	replace	巳	已	không	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	replace	难	難	không	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-02	replace	咱	從	không	"Chữ đỏ 六 sau 三十 (lần thứ hai); chữ đỏ 曰 cạnh 母. Bản dịch lược lần ""36 tuổi""."
+25-088-03	replace	竒	奇	không	
+25-088-03	replace	濤	壽	không	
+25-088-04	replace	顓	穎	không	
+25-088-05	replace	弩	努	không	
+25-088-06	replace	軰	輩	không	
+25-088-06	replace	肄	肆	không	
+25-088-06	replace	巳	已	không	
+25-088-06	replace	㸔	看	không	
+25-088-06	insert		〻	không	
+25-088-08	delete	改		không	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-08	replace	已	興己	có	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-08	replace	巳	已	có	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-08	replace	弟	第	không	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-08	replace	便	使	không	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-08	replace	变	變	không	"Sai số: Hán 一二卷, dịch ""ba quyền"". Ảnh: 景已亥 có chữ đỏ 興 chèn."
+25-088-09	replace	弟永	第未	không	
+25-088-09	replace	欤	歟	không	
+25-088-10	replace	冫	〻	không	
+25-088-10	replace	欤	歟	không	
+25-088-11	delete	哥		có	OCR 哥不→ảnh 不可不.
+25-088-11	replace	一	可不	có	OCR 哥不→ảnh 不可不.
+25-089-03	replace	顓	穎	không	
+25-089-04	replace	途	遊	không	Chữ nhỏ 祀 cạnh 記; chữ đỏ 住家奉仙 ở lề.
+25-089-04	replace	八	入	không	Chữ nhỏ 祀 cạnh 記; chữ đỏ 住家奉仙 ở lề.
+25-089-04	insert		祀	có	Chữ nhỏ 祀 cạnh 記; chữ đỏ 住家奉仙 ở lề.
+25-089-04	replace	迁	遷	không	Chữ nhỏ 祀 cạnh 記; chữ đỏ 住家奉仙 ở lề.
+25-089-04	replace	八	入	không	Chữ nhỏ 祀 cạnh 記; chữ đỏ 住家奉仙 ở lề.
+25-089-05	replace	迁	遷	không	"Bỏ đoạn Việt kế tiếp (""Tại quê ông, có thờ thần… biểu lộ rõ ràng.""), Hán không c"
+25-089-05	replace	入	人	không	"Bỏ đoạn Việt kế tiếp (""Tại quê ông, có thờ thần… biểu lộ rõ ràng.""), Hán không c"
+25-089-06	replace	点	點	không	Ảnh có giấy vá ở 知也往拊門跪.
+25-089-07	replace	八	入	không	"Hán 不知, bản dịch ""biết"" (có lẽ lỗi in thiếu ""không"")."
+25-089-07	insert		〻	không	"Hán 不知, bản dịch ""biết"" (có lẽ lỗi in thiếu ""không"")."
+25-089-07	replace	之	〻	không	"Hán 不知, bản dịch ""biết"" (có lẽ lỗi in thiếu ""không"")."
+25-089-07	replace	称	稱	không	"Hán 不知, bản dịch ""biết"" (có lẽ lỗi in thiếu ""không"")."
+25-089-07	replace	迸	送	không	"Hán 不知, bản dịch ""biết"" (có lẽ lỗi in thiếu ""không"")."
+25-089-08	replace	已	己	không	
+25-089-08	replace	吿	告	không	
+25-089-08	replace	巳	已	không	
+25-089-08	replace	弟	第	không	
+25-090-01	replace	鑌	璸	không	Ghép tiêu đề Việt (bản dịch in 阮濱).
+25-090-01	replace	烽	鋒	không	Ghép tiêu đề Việt (bản dịch in 阮濱).
+25-090-01	replace	称	稱	không	Ghép tiêu đề Việt (bản dịch in 阮濱).
+25-090-02	replace	觧	解	không	
+25-090-03	replace	会	會	không	
+25-090-03	replace	八	入	không	
+25-090-03	replace	弟	第	không	
+25-090-03	replace	梂	栐	không	
+25-090-04	replace	秫	栐	không	
+25-091-01	replace	米	六	có	Ghép tiêu đề Việt. Chữ đỏ 六 sửa 米; chữ đỏ 致 cạnh 教.
+25-091-01	replace	曽	曾	không	Ghép tiêu đề Việt. Chữ đỏ 六 sửa 米; chữ đỏ 致 cạnh 教.
+25-091-02	replace	埸	場	không	
+25-091-02	replace	黄一	黃甲	không	
+25-092-02	replace	斈	學	không	
+25-092-02	replace	巳	已	không	
+25-092-02	replace	継	繼	không	
+25-092-02	replace	没	沒	không	
+25-092-03	replace	趂	趁	không	
+25-092-03	replace	凉	涼	không	
+25-092-03	replace	之	〻	không	
+25-092-04	replace	声	聲	không	
+25-092-05	replace	旣	既	không	
+25-092-05	replace	母	毋	không	
+25-092-06	replace	輙	輒	không	
+25-092-06	replace	览	覧	không	
+25-092-08	replace	之	〻	không	"Bản dịch thêm ""học một biết mười""."
+25-092-09	replace	宻	密	không	Bản dịch lược chi tiết ngồi trên đuôi rùa đội bia.
+25-092-09	replace	监	監	không	Bản dịch lược chi tiết ngồi trên đuôi rùa đội bia.
+25-092-09	replace	题	題	không	Bản dịch lược chi tiết ngồi trên đuôi rùa đội bia.
+25-092-09	replace	八	入	không	Bản dịch lược chi tiết ngồi trên đuôi rùa đội bia.
+25-093-01	replace	亷	廉	không	Ghép tiêu đề Việt.
+25-093-02	replace	凢八	凡入	không	
+25-093-02	replace	肼	餅	không	
+25-093-03	replace	觧	解	không	
+25-093-04	replace	七	亡	có	Ảnh ghi 北七 (văn cảnh: 北亡), 始卧 (văn cảnh: 始驗).
+25-093-04	replace	卧	驗	có	Ảnh ghi 北七 (văn cảnh: 北亡), 始卧 (văn cảnh: 始驗).
+25-094-01	insert		嘉	có	Ghép tiêu đề Việt. Chú thích nhỏ 今嘉平 cạnh 定.
+25-094-01	replace	品寳	寶	không	Ghép tiêu đề Việt. Chú thích nhỏ 今嘉平 cạnh 定.
+25-094-02	replace	曁	暨	không	Bản dịch lược 慷慨悲悼.
+25-094-02	replace	莭	節	không	Bản dịch lược 慷慨悲悼.
+25-094-03	replace	斏难	艱難	không	
+25-094-04	replace	䦺	間	không	"Bỏ đoạn Việt kế tiếp (""Năm Tân-Dậu, Hoàng-Triều Tự-Đức thứ 14… Trung-Mẫn.""), Hán"
+25-095-01	replace	路	登	không	Ghép tiêu đề Việt (bản dịch in 裴輝攸; ảnh 黎輝瑜). Chữ đỏ 治 cạnh 不法.
+25-095-01	insert		繹書旨爲本	không	Ghép tiêu đề Việt (bản dịch in 裴輝攸; ảnh 黎輝瑜). Chữ đỏ 治 cạnh 不法.
+25-095-02	replace	為	爲	không	Ảnh ghi 孝官 (văn cảnh: 教官).
+25-095-02	replace	监孝	監教	có	Ảnh ghi 孝官 (văn cảnh: 教官).
+25-095-02	replace	入	人	không	Ảnh ghi 孝官 (văn cảnh: 教官).
+25-095-03	replace	弟	第	không	Hán: ông cho người đàn bà 5 quan; bản dịch: người đàn bà cho ông.
+25-095-03	replace	却	卻	không	Hán: ông cho người đàn bà 5 quan; bản dịch: người đàn bà cho ông.
+25-095-04	replace	啓弟	登第	không	
+25-095-04	replace	莧	覔	không	
+25-096-02	replace	軰	輩	không	
+25-096-03	replace	埸	場	không	
+25-096-03	replace	錢	不	không	
+25-096-04	replace	岑	山	không	Bản dịch tiếp lời giải thích ngay sau (không có trong Hán); cắt vế Việt tại đây.
+25-097-01	replace	叚	段	không	Ghép tiêu đề Việt.
+25-097-01	replace	八弟	入第	không	Ghép tiêu đề Việt.
+25-097-02	delete	一		không	
+25-097-03	replace	埸	場	không	"Bản dịch thêm ""thong thả để cho tôi nói rõ… chưa muộn""."
+25-097-03	replace	一	矣	không	"Bản dịch thêm ""thong thả để cho tôi nói rõ… chưa muộn""."
+25-097-05	replace	囘	回	không	
+25-097-05	replace	八埸	入場	không	
+25-097-05	replace	埸	場	không	
+25-097-05	replace	捶	插	không	
+25-097-05	replace	排	插	không	
+25-097-05	replace	排	插	không	
+25-097-05	replace	桃	插	không	
+25-097-05	replace	排	插	không	
+25-097-05	replace	為	爲	không	
+25-097-06	replace	説	說	không	"Bản dịch lược ""ông đỗ thứ hai""."
+25-097-06	replace	弟	第	không	"Bản dịch lược ""ông đỗ thứ hai""."
+25-097-07	replace	埸	場	không	Câu ngạn ngữ là chữ Nôm (旗鐄, 旗莊).
+25-097-09	replace	难	難	không	
+25-098-01	replace	陸	睦	không	Ghép tiêu đề Việt.
+25-098-02	replace	铱	懷	không	
+25-098-03	replace	捐	指	không	
+25-098-03	replace	靣	面	không	
+25-098-03	replace	犬	大	không	
+25-098-03	insert		一	không	
+25-098-03	delete	與		không	
+25-098-04	replace	善	喜	có	Ảnh ghi 令善 (lần hai), văn cảnh: 令喜 (bản dịch Lệnh-Hi). Chữ 鑑輞 là chữ Nôm.
+25-098-04	replace	噐	器	không	Ảnh ghi 令善 (lần hai), văn cảnh: 令喜 (bản dịch Lệnh-Hi). Chữ 鑑輞 là chữ Nôm.
+25-098-04	replace	穢	鑑	có	Ảnh ghi 令善 (lần hai), văn cảnh: 令喜 (bản dịch Lệnh-Hi). Chữ 鑑輞 là chữ Nôm.
+25-098-05	replace	监	監	không	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-05	replace	㸔于	者千	có	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-05	replace	摄	攝	không	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-05	replace	摄	攝	không	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-05	replace	难	難	không	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-05	replace	宻	密	không	Ảnh: chữ đỏ 千 cạnh 于, 十二卷 viết sửa.
+25-098-06	insert		阮瑜公新登第初預場事自任我	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	復	後	có	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	摄	攝	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	含	舍	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	埸	場	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	捨	舍	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-06	replace	摄	攝	không	Ảnh ghi 復日 có chữ đỏ 後 viết đè.
+25-098-07	replace	八	入	không	
+25-098-07	replace	摄	攝	không	
+25-098-07	replace	摄	攝	không	
+25-098-07	replace	摄	攝	không	
+25-098-07	replace	摄	攝	không	
+25-098-08	replace	摄	攝	không	
+25-098-08	replace	弟	第	không	
+25-098-08	replace	啓弟	登第	không	
+25-098-11	replace	顕	顯	không	
+25-099-01	replace	癸	登	không	"Ghép tiêu đề Việt (bản dịch in 阮棋; ảnh 阮堪). Hán 獺精 (rái cá), dịch ""hồ tinh""."
+25-099-01	replace	脈	獺	có	"Ghép tiêu đề Việt (bản dịch in 阮棋; ảnh 阮堪). Hán 獺精 (rái cá), dịch ""hồ tinh""."
+25-099-01	replace	凢	凡	không	"Ghép tiêu đề Việt (bản dịch in 阮棋; ảnh 阮堪). Hán 獺精 (rái cá), dịch ""hồ tinh""."
+25-099-01	replace	曾向	魚肉	không	"Ghép tiêu đề Việt (bản dịch in 阮棋; ảnh 阮堪). Hán 獺精 (rái cá), dịch ""hồ tinh""."
+25-099-02	replace	曰	日	không	"Bản in thiếu dấu chấm sau ""các thứ đó""."
+25-099-02	replace	礼	禮	không	"Bản in thiếu dấu chấm sau ""các thứ đó""."
+25-099-02	replace	曾	魚	không	"Bản in thiếu dấu chấm sau ""các thứ đó""."
+25-099-04	replace	囘	回	không	"Bản dịch thêm ""vì ông là kiếp sau của Hồ.tinh""."
+25-101-01	replace	埸	場	không	Ghép tiêu đề Việt. Ảnh ghi 于卷, chữ đỏ 千 bên cạnh. Bản dịch đặt mục này trước mục
+25-101-01	replace	干	千	có	Ghép tiêu đề Việt. Ảnh ghi 于卷, chữ đỏ 千 bên cạnh. Bản dịch đặt mục này trước mục
+25-101-01	replace	巳	已	không	Ghép tiêu đề Việt. Ảnh ghi 于卷, chữ đỏ 千 bên cạnh. Bản dịch đặt mục này trước mục
+25-101-02	replace	為	爲	không	
+25-101-02	replace	㸃	點	không	
+25-101-03	replace	吿	告	không	"Hán 公父 (cha ông), dịch ""ông""; Hán 不養猫, dịch ""nuôi mèo, mèo không làm hại chuột""."
+25-101-03	replace	思	恩	không	"Hán 公父 (cha ông), dịch ""ông""; Hán 不養猫, dịch ""nuôi mèo, mèo không làm hại chuột""."
+25-100-01	replace	恭塩	茶鹽	có	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-01	replace	柒杭	茶稅	có	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-01	replace	柴婦	茶婆	có	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-01	replace	靣靑六塩税搉	面青〻鹽稅榷	có	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-01	replace	塩	鹽	có	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-01	replace	白	〻	không	Ghép tiêu đề Việt. Bỏ chữ Hán và phiên âm in trong bản dịch. Ảnh ghi 恭塩/柒婦 (văn 
+25-100-02	KHONG_KHOP			Bản in nối bằng dấu phẩy sang câu sau; tách theo vế Hán.
+25-100-03	replace	弟	第	không	"Bỏ đoạn Việt kế tiếp (""Khoa danh phận mệnh… về khoa danh.""), Hán không có."
+25-100-03	replace	瑒	場	không	"Bỏ đoạn Việt kế tiếp (""Khoa danh phận mệnh… về khoa danh.""), Hán không có."
+25-102-01	insert		春雷社	có	Ghép tiêu đề Việt (bản dịch in 阮自彊). Chữ đỏ 春雷社 cạnh tên (lời ghi), bản dịch dùn
+25-102-03	replace	敉柄	粿餅	không	"Bản dịch thêm ""vì vợ ông là người biết liêm, sỉ…""."
+25-102-04	replace	巳	已	không	
+25-102-04	replace	説	說	không	
+25-102-05	replace	壌	壤	không	Bản dịch diễn rộng.
+25-102-05	replace	饃	饌	không	Bản dịch diễn rộng.
+25-102-05	replace	亷	廉	không	Bản dịch diễn rộng.
+25-102-05	replace	欲	粿	không	Bản dịch diễn rộng.
+25-102-06	replace	巳	已	không	"Vế Việt có câu thêm đầu (""Cha mẹ tôi gả bán… hy vọng nổi gì.""), Hán không có; gộ"
+25-102-07	replace	㸔	看	không	
+25-102-08	replace	觧	解	không	
+25-102-08	replace	顺	順	không	
+25-102-08	replace	靣一	面	không	
+25-102-08	insert		耶	không	
+25-102-09	replace	取	耶	có	Ảnh ghi 取 có chữ đỏ 耶.
+25-102-09	insert		之	không	Ảnh ghi 取 có chữ đỏ 耶.
+25-102-10	replace	巳	已	không	
+25-102-10	replace	䝉	蒙	không	
+25-102-10	replace	闻	聞	không	
+25-102-10	replace	又八	入	không	
+25-102-10	replace	巳	已	không	
+25-102-11	replace	八	入	không	
+25-102-11	replace	礼八	禮入	không	
+25-102-14	replace	之壽	妻問	có	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-14	replace	礼	禮	không	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-14	insert		一	không	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-14	replace	菑称	蒥稱	không	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-14	replace	吿	告	không	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-14	replace	难	難	không	Ảnh: chữ đỏ 伊 cạnh 妻問.
+25-102-15	delete	一		không	
+25-102-15	replace	摄	攝	không	
+25-102-16	replace	礼	禮	không	"Bản dịch thêm ""miễn là được việc…""."
+25-102-16	replace	辨	辦	không	"Bản dịch thêm ""miễn là được việc…""."
+25-102-16	replace	礼	禮	không	"Bản dịch thêm ""miễn là được việc…""."
+25-102-17	replace	妾	妻	không	Bản dịch diễn rộng danh sách thần thánh.
+25-102-17	delete	一		không	Bản dịch diễn rộng danh sách thần thánh.
+25-102-17	replace	曁	暨	không	Bản dịch diễn rộng danh sách thần thánh.
+25-102-18	replace	礼	禮	không	Bản dịch thêm câu cuối.
+25-102-18	replace	罹	羅	không	Bản dịch thêm câu cuối.
+25-102-18	replace	礼	禮	không	Bản dịch thêm câu cuối.
+25-102-20	replace	妾	妻	không	
+25-102-21	replace	禀	稟	không	"Hán 二日, dịch ""ba ngày""."
+25-102-21	replace	声久	聲人	không	"Hán 二日, dịch ""ba ngày""."
+25-102-22	replace	劳一	勞	không	"Bản dịch thêm ""Sau này con cái lớn…"". Ảnh: chữ nhỏ 不 cạnh 亦."
+25-102-23	replace	䖏	妻	không	
+25-102-23	replace	却	卻	không	
+25-102-23	replace	巳	已	không	
+25-102-24	replace	之	〻	không	"Hán 且笑, dịch ""vừa khóc""."
+25-102-24	replace	憇	憩	không	"Hán 且笑, dịch ""vừa khóc""."
+25-102-24	replace	示	下	không	"Hán 且笑, dịch ""vừa khóc""."
+25-102-25	replace	捐	指	không	
+25-102-25	replace	坚	堅	không	
+25-102-25	replace	畨	番	không	
+25-102-25	replace	麟	庶	không	
+25-102-28	delete	可		không	Bản dịch diễn rộng, đảo ý.
+25-102-28	replace	强	強	không	Bản dịch diễn rộng, đảo ý.
+25-102-28	replace	坚	堅	không	Bản dịch diễn rộng, đảo ý.
+25-102-28	replace	小	非	không	Bản dịch diễn rộng, đảo ý.
+25-102-28	replace	梁	染	không	Bản dịch diễn rộng, đảo ý.
+25-102-28	replace	䝉	蒙	không	Bản dịch diễn rộng, đảo ý.
+25-102-29	replace	畨	番	không	"Hán 謂公 (bảo ông), dịch ""bảo bà""."
+25-102-29	replace	巳	已	không	"Hán 謂公 (bảo ông), dịch ""bảo bà""."
