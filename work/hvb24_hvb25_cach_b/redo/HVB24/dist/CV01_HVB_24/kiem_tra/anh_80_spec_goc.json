@@ -1,0 +1,962 @@
+{
+  "24-001-16": {
+    "spec": "t01_tua.spec",
+    "row": [
+      "24-001-16",
+      "Bài tựa (御製越史總詠集序)",
+      "n-n",
+      "予於初年…曰補詠得三十首",
+      "Năm lrước đây…— Bồ vinh 30 bài",
+      "Hán 忠義得三十五首, OCR Việt ghi \"Trung nghĩa 55 bài\" (cần xem ảnh).",
+      "Có"
+    ]
+  },
+  "24-016-04": {
+    "spec": "t05.spec",
+    "row": [
+      "24-016-04",
+      "Phụ: Dương Đình Nghệ (楊廷藝)",
+      "1-1",
+      "唐莊尊長與二年…棄城遯",
+      "Năm thứ 32 niên-hiệu…bỏ thành chạy trốn.",
+      "Hán 二年; OCR Việt \"Năm thứ 32\".",
+      "Có"
+    ]
+  },
+  "24-027-02": {
+    "spec": "t07.spec",
+    "row": [
+      "24-027-02",
+      "Lý Thánh Tông (李聖宗)",
+      "1-1",
+      "在位十七年",
+      "Đế trị vì được 27 năm.",
+      "Hán 十七年, Việt \"27 năm\" (cần xem ảnh).",
+      "Có"
+    ]
+  },
+  "24-040-09": {
+    "spec": "t09.spec",
+    "row": [
+      "24-040-09",
+      "Trần Dụ Tông (陳裕宗)",
+      "1-1",
+      "穆陵明章陵名",
+      "oÖo (92) Mục-Lăng…vua Trần Minh-Tòng. ~ oÖo =>",
+      "Chú thích nhỏ về 穆陵 trong bản Hán; bản dịch để thành chú thích (92). Validator nhận nhầm Mục-Lăng là tiêu đề: đây là lời chú Hán 穆陵 và câu dịch tương ứng. Hán nói tên lăng, Việt nói tên vua: lệch nghĩa giữ nguyên. Hán 明章 có chữ hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-052-06": {
+    "spec": "t11.spec",
+    "row": [
+      "24-052-06",
+      "Lê Thánh Tông (黎聖宗)",
+      "1-1",
+      "貌二十八宿",
+      "Ngài chọn 38 vị…hội Tao-dàn ấy.",
+      "File ghi 貌 (văn cảnh: 號); OCR Việt \"38 vị\" (Hán 二十八).",
+      "Có"
+    ]
+  },
+  "24-053-03": {
+    "spec": "t11.spec",
+    "row": [
+      "24-053-03",
+      "Lê Hiến Tông (黎憲宗)",
+      "1-n",
+      "及登大位動遵成憲",
+      "Kip đến khi lên ngói…Đế Vương ngày trước.",
+      "Đã kiểm cặp nghi vấn độ dài: thành ngữ 動遵成憲 được bản Việt diễn giải thành nhiều vế cùng nghĩa theo khuôn phép cũ; giữ nguyên cả phần nghĩa là. Cụm thánh hiển OCR/nghĩa chưa chắc, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-061-10": {
+    "spec": "t13.spec",
+    "row": [
+      "24-061-10",
+      "Lê Anh Tông (黎英宗)",
+      "1-1",
+      "在位化十六年",
+      "Nhà vua ở ngôi được 10 năm.",
+      "Hán 十六年, Việt \"10 năm\".",
+      "Có"
+    ]
+  },
+  "24-067-06": {
+    "spec": "t13.spec",
+    "row": [
+      "24-067-06",
+      "Lê Dụ Tông (黎裕宗)",
+      "n-n",
+      "教尊大子…有千狄青史在",
+      "Thái-lử của vua lẻ Hiến-Tông…ngàn năm lưu lại›. - 「(185) Giúp Niệt…T va { Ác mm」",
+      "Lời chú của bản Hán (chuyện thái tử Duy Vĩ); file ghi 教尊大子維稀 (văn cảnh: 顯尊太子維禕).",
+      "Có"
+    ]
+  },
+  "24-070-05": {
+    "spec": "t14.spec",
+    "row": [
+      "24-070-05",
+      "Lê Hiển Tông (黎顯宗)",
+      "1-1",
+      "末年西山賊…兵民圖籍",
+      "Vào năm cuối cùng…dâng cho nhà vua.",
+      "Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Cùng chuyện Nguyễn Huệ diệt Trịnh và nộp sổ sách. Hán cụm 爲灸秋鄭樽 hỏng chữ, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-081-07": {
+    "spec": "t16.spec",
+    "row": [
+      "24-081-07",
+      "Trần Quang Khải (陳光啟)",
+      "n-n",
+      "初與興道王不協…公公爲称首",
+      "[Jờ12-a] Lúc ban đầu…vương thất nhà Trần. ~ [Jờ12-a] =>",
+      "Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng phạm vi chuyện tắm rửa giữa Quang Khải và Hưng Đạo; Hán lặp 下船下船, cần ảnh trật tự.",
+      "Có"
+    ]
+  },
+  "24-090-05": {
+    "spec": "t18.spec",
+    "row": [
+      "24-090-05",
+      "Trần Kiến (陳見)",
+      "1-n",
+      "尋遷八内行遣…爲笏難折",
+      "h Về sau, ông lại…Không bao giờ gấu. - 「TH Nguyên văn…Vị hối nan chiết.」 ~ h Về sau=>Về sau",
+      "Bài minh trên hốt; bỏ \"Nguyên văn\", phiên âm. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Cùng chức tước, ban hốt và bài minh; Hán phần cuối bài minh OCR hỏng, cần ảnh, không đoán.",
+      "Có"
+    ]
+  },
+  "24-091-10": {
+    "spec": "t18.spec",
+    "row": [
+      "24-091-10",
+      "Nguyễn Trung Ngạn (阮忠彥)",
+      "n-n",
+      "忠彦有才器…不負儒者",
+      "[J2 5-‡] Bình-sinh…tiếng Nhao-gid. » - 「Nguyên văn…Đất phụ Nha giả. »」 ~ [J2 5-‡] =>",
+      "Bài thơ tự thuật; bỏ \"Nguyên văn\", phiên âm. Trong thơ tự thuật, Hán 太學生 bị Việt dịch Hương-thi; số tuổi trong Hán OCR hỏng, cần xem ảnh. Giữ nguyên bản dịch.",
+      "Có"
+    ]
+  },
+  "24-092-01": {
+    "spec": "t19.spec",
+    "row": [
+      "24-092-01",
+      "Mạc Đĩnh Chi (莫挺之)",
+      "n-n",
+      "莫挺之史記…陳英尊狀元充内書家奉使如元",
+      "MẠC ĐỈNH-CHI…(nhà Nguyên). - 「lờ 6-b]@@Mốc tờ OCR chen giữa đoạn qua trang, không thuộc lời dịch.」",
+      "Ghép tiêu đề; gộp đoạn kể qua trang vì bản Việt nối dấu phẩy, bỏ riêng mốc tờ OCR, cần ảnh dấu câu.",
+      "Có"
+    ]
+  },
+  "24-097-12": {
+    "spec": "t21.spec",
+    "row": [
+      "24-097-12",
+      "Phan Thiên Tước (潘天爵)",
+      "1-n",
+      "公人启必釋贤才…其不可六也",
+      "[Tờ 18-a] « Là một vị nhân-quân…thứ sáu bè.ha không đúng. - 「Ngược lại, bệ-ha không làm thế…ban thưởng cho chúng.@@Câu bản dịch thêm, luồng Hán không có vế tương ứng (cần xem ảnh).」",
+      "Bỏ câu Việt \"Ngược lại… ban thưởng cho chúng\" vì luồng Hán không có vế tương ứng (cần xem ảnh xem bản Hán có câu này không).",
+      "Có"
+    ]
+  },
+  "24-098-13": {
+    "spec": "t21.spec",
+    "row": [
+      "24-098-13",
+      "Bùi Cầm Hổ (裴擒虎)",
+      "n-n",
+      "太尊又嘗欲充匠工十二人於…其不可太尊雖不用而憚其直",
+      "¶ Một lần k… ngay thẳng.",
+      "Gộp khi rà cùng kiểu: không chia câu Việt tại dấu phẩy. Hán 十二人, OCR Việt \"20) người\" (cần xem ảnh).",
+      "Có"
+    ]
+  },
+  "24-102-04": {
+    "spec": "t22.spec",
+    "row": [
+      "24-102-04",
+      "Phùng Khắc Khoan (馮克寬)",
+      "1-1",
+      "世尊光興四年…薩都給事中",
+      "[lờ 27.b] Tới niên hiệu Quang-Hưng…Đò-Cấp-Sựư- Trung.",
+      "Hán 光興四年, OCR Việt \"năm thứ ba\" (cần xem ảnh).",
+      "Có"
+    ]
+  },
+  "24-115-16": {
+    "spec": "t25.spec",
+    "row": [
+      "24-115-16",
+      "Trần Khát Chân (陳渴眞)",
+      "1-1",
+      "范可永姪祖收…按劍欲進",
+      "Phạm-Khả-Vĩnh, Điệt-Tôồ-Thâu…toan giết Quýỷ-Ly.",
+      "Hán 姪祖收 có thể chỉ người cháu Tổ Thu, Việt phiên thành tên Điệt Tổ Thâu; cần ảnh, giữ nguyên.",
+      "Có"
+    ]
+  },
+  "24-139-04": {
+    "spec": "t29.spec",
+    "row": [
+      "24-139-04",
+      "Nguyễn Văn Quyên (阮文涓)",
+      "1-1",
+      "就清鑲音榱…金簡知㑹簡不納",
+      "Tất cả đến gặp…không tiếp.",
+      "Chú thích nhỏ (八旗) chép liền trong file. Đã kiểm cặp nghi vấn độ dài: phần chú âm/giải thích Bát kỳ chép liền trong Hán, theo quy tắc mặc định giữ, không lược chú âm. Tên/chữ chú Hán có lỗi OCR, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-150-12": {
+    "spec": "t31.spec",
+    "row": [
+      "24-150-12",
+      "Lê Quát (黎括)",
+      "n-1",
+      "此吾所以深有愧於佛氏之徒也輙暴吾以書",
+      "Vì thế tôi lấy làm xấu hồ…bài thơ như trên».",
+      "Câu cuối OCR Hán hỏng (輙暴吾以書); Việt \"dám có bài thơ như trên\" (dịch lệch, nguyên văn là viết bài văn bia).",
+      "Có"
+    ]
+  },
+  "24-155-17": {
+    "spec": "t32.spec",
+    "row": [
+      "24-155-17",
+      "Thân Nhân Trung, Đỗ Nhuận (申仁忠杜潤)",
+      "1-1",
+      "遭際熙朝意氣孚…未識虞2四庭有是無",
+      "Tạm dịch May gặp…triều Ngu chuyện hữu vô.",
+      "Bài thơ; chữ Hán \"虞2四庭\" có rác OCR, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-156-17": {
+    "spec": "t33.spec",
+    "row": [
+      "24-156-17",
+      "Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益)",
+      "1-1",
+      "旣至燕八見清帝慰問備至賜御書日南世祚世禄四字",
+      "Lúc ông đến…am thế tộ ».",
+      "Chữ nhỏ 世禄 chép liền trong file; có thể là dị bản giải nghĩa, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-156-26": {
+    "spec": "t33.spec",
+    "row": [
+      "24-156-26",
+      "Quách Hữu Nghiêm, Phạm Khiêm Ích (郭有嚴范謙益)",
+      "1-n",
+      "陳建琛也琛南昌人一云東潮人",
+      "Chú-thích :…đông-triều).",
+      "Chú thích có Hán tương ứng; chữ Hán tên nhân vật OCR hỏng 陳建琛, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-159-01": {
+    "spec": "t34.spec",
+    "row": [
+      "24-159-01",
+      "Đoàn Nguyễn Thục (段院俶)",
+      "1-n",
+      "段院俶史記段院俶瓊琼瑰人",
+      "¶ ĐOAN.NGUY… Quỳnh-Khỏi.",
+      "Ghép tiêu đề; tên 段院俶 trong luồng có chữ OCR sai, giữ nguyên.",
+      "Có"
+    ]
+  },
+  "24-161-09": {
+    "spec": "t34.spec",
+    "row": [
+      "24-161-09",
+      "Phạm Cự Lượng (范巨倆)",
+      "1-1",
+      "天福六年進太保尉尋卒纠",
+      "Năm thứ sáu…ủy, rồi mất.",
+      "Chữ 纠 dính cuối truyện trong luồng, cần xem ảnh.",
+      "Có"
+    ]
+  },
+  "24-164-03": {
+    "spec": "t35.spec",
+    "row": [
+      "24-164-03",
+      "Dương Tự Minh (楊嗣明)",
+      "1-n",
+      "四年詔勾管陸路諸沿邊溪峒公事尋答主妻之拜駙馬郎",
+      "Nam thử tư,…Phò-ma Lang.",
+      "Chữ Hán 答主 có thể OCR sai, cần xem ảnh.",
+      "Có"
+    ]
+  },
+  "24-164-06": {
+    "spec": "t35.spec",
+    "row": [
+      "24-164-06",
+      "Dương Tự Minh (楊嗣明)",
+      "1-1",
+      "拔通農卅隴堵隘擒其黨伯大等二十一人還于宋呆",
+      "Các ông đan…ho nhà Tống.",
+      "Chữ 呆 dính cuối vế Hán, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-165-10": {
+    "spec": "t35.spec",
+    "row": [
+      "24-165-10",
+      "Võ Đới (武帶)",
+      "1-1",
+      "蠡莫之覺可其奏",
+      "Vua Anh-TLô…tâu là phải.",
+      "OCR Hán đầu câu hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-165-11": {
+    "spec": "t35.spec",
+    "row": [
+      "24-165-11",
+      "Võ Đới (武帶)",
+      "1-1",
+      "英武命捕帶等下獄治之遂遇害精切操縱自既",
+      "Tên Anh-Võ …đều ngộ hại.",
+      "Chữ nhỏ 精切操縱自既 chép liền; vị trí/ý nghĩa cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-167-10": {
+    "spec": "t36.spec",
+    "row": [
+      "24-167-10",
+      "Phạm Ngũ Lão (范五老)",
+      "1-n",
+      "性喜吟咏嘗有詩云横槊江山…功名債羞向作咱人間説武侯",
+      "Tánh ông ưa…õö-hầu. (19) - 「4 ở há ở & 4…Tu hướng nhơn gian thuyết Võ-hầu.@@Chữ Hán OCR hỏng và phiên âm.」",
+      "Thơ trong truyện; chữ Hán 作咱 có rác OCR, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-168-04": {
+    "spec": "t36.spec",
+    "row": [
+      "24-168-04",
+      "Thiều Thốn (韶寸)",
+      "1-1",
+      "軍中又爲語曰天知其冕韶公失官",
+      "Trong quân …u được quan. - 「A 3s 3t ^ # T Phiên âm: Thiên tri kỳ oan, Thiều công đắc quan.@@Chữ Hán OCR hỏng và phiên âm.」",
+      "Hán ghi 失官 trái với bản dịch \"được quan\", có thể chữ OCR sai; giữ nguyên, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-169-05": {
+    "spec": "t36.spec",
+    "row": [
+      "24-169-05",
+      "Trần Ngô Lang (陳吾郎)",
+      "1-1",
+      "日禮以吾郎用事不知吾3乡…定勿還累差諸軍無一人還者",
+      "Nhựt Lễ dùn…gười trở về.",
+      "Hán có rác \"3乡\" chen tên, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-169-13": {
+    "spec": "t36.spec",
+    "row": [
+      "24-169-13",
+      "Trần Ngô Lang (陳吾郎)",
+      "1-1",
+      "忍視娼兒濁紫宸潛通消息復…終遭詒明大哲哉伊誰善保身",
+      "Tạm dịch Nỡ…ết bảo thản.",
+      "Bài thơ; luồng Hán có chữ 明 chen trước 大哲哉, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-170-05": {
+    "spec": "t36.spec",
+    "row": [
+      "24-170-05",
+      "Đinh Liệt (丁列)",
+      "1-1",
+      "順天元年二月録隴崖功賜爵…大夫左奉宸術將軍爵大智字",
+      "¶ Ngày thán… Đại-trí-tự.",
+      "Gộp các vế nối dấu phẩy; chữ Hán 隴崖功 có thể OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-172-15": {
+    "spec": "t37.spec",
+    "row": [
+      "24-172-15",
+      "Trần Nguyên Hãn (陳元扞)",
+      "1-1",
+      "船至山東下津次元扦憤幾天大風覆舟",
+      "Lúc thuyền …chìm thuyền.",
+      "Hán 憤幾天 có chữ hỏng; Việt diễn cầu trời gây bão, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-172-17": {
+    "spec": "t37.spec",
+    "row": [
+      "24-172-17",
+      "Trần Nguyên Hãn (陳元扞)",
+      "1-1",
+      "允扦既没方民立祠祀之 - 「祀之」",
+      "¶ Ông Nguyê…ương làm nhà",
+      "Việt đứt cuối trang ở làm nhà; giữ 立祠 (dựng nhà thờ), cắt riêng vế 祀之 không còn bản dịch. Cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-173-05": {
+    "spec": "t37.spec",
+    "row": [
+      "24-173-05",
+      "Lê Sát (黎察)",
+      "1-1",
+      "至伏處一縱兵大起斬昇于馬鞍山",
+      "Đến chỗ phụ…i *„. Mã-an.",
+      "Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng sự kiện phục binh giết Liễu Thăng; Việt còn mốc chú thích hỏng (27, và rác giữa câu, cần xem ảnh, không sửa thân câu.",
+      "Có"
+    ]
+  },
+  "24-175-01": {
+    "spec": "t37.spec",
+    "row": [
+      "24-175-01",
+      "Nguyễn Văn Lang (阮文郎)",
+      "1-n",
+      "阮文郎史記阮文郎清化宋山人黎聖尊長樂皇后之親",
+      "NGUYEN-VAN.…c Hoàng hậu.",
+      "Ghép tiêu đề; Việt đứt sau chữ thuộc, thiếu tên tỉnh Thanh Hóa; giữ tên địa danh Hán và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-175-08": {
+    "spec": "t37.spec",
+    "row": [
+      "24-175-08",
+      "Nguyễn Văn Lang (阮文郎)",
+      "1-1",
+      "五年卒贈義勲王塟祭用王者禮鑄金爲像",
+      "¶ Năm thứ n…g cho ông, :",
+      "Trọn đoạn cuối tiểu truyện; dấu câu OCR cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-177-20": {
+    "spec": "t38.spec",
+    "row": [
+      "24-177-20",
+      "Trịnh Kiểm (鄭檢)",
+      "1-1",
+      "卵翼深恩竟不思忍忘盗馬盗…遺表愚兒襲權柄従兹巳下移",
+      "Tun dich : …dù khác xưa.",
+      "Bài thơ; Việt OCR hỏng nhiều, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-178-19": {
+    "spec": "t38.spec",
+    "row": [
+      "24-178-19",
+      "Võ Văn Uyên, Võ Văn Mật (武文淵武文密)",
+      "1-1",
+      "文密助兵輸餉仍命鎮守宣光…鎮守黎克慎等互相犄角進取",
+      "Ông Văn-Mật…mà tiến thủ:",
+      "Giữ trọn câu kết thúc bằng dấu hai chấm OCR; cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-183-05": {
+    "spec": "t39.spec",
+    "row": [
+      "24-183-05",
+      "Nguyễn Hữu Liêu (阮有僚)",
+      "1-1",
+      "鄭檜之變有僚與諸將與諸將…玉山諸縣擒莫将奮郡公以歸",
+      "Nhân cơn bi…cỏng đem về.",
+      "Hán lặp 與諸將與諸將, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-183-08": {
+    "spec": "t39.spec",
+    "row": [
+      "24-183-08",
+      "Nguyễn Hữu Liêu (阮有僚)",
+      "1-1",
+      "十四年設大舉討莫命有僚領…萬刻日鏖戦與官軍遇于粉上 - 「挑戦移辰」",
+      "¶ Năm thứ m…hấẩn-thượng. - 「T ty [Ác ¶ Lử Lá NGỰ-CHẾ VIỆT-SỬ TỒNG-VỊNH 218@@Dòng đầu trang chen trong tên Mậu Hợp.」",
+      "Hán lặp vế khiêu chiến 移辰 trước đoạn Mạc Mậu Hợp; cắt vế không có dịch, cần ảnh trật tự.",
+      "Có"
+    ]
+  },
+  "24-183-10": {
+    "spec": "t39.spec",
+    "row": [
+      "24-183-10",
+      "Nguyễn Hữu Liêu (阮有僚)",
+      "n-n",
+      "敵大潰敗茂洽單騎渡江走士…銳卒直抵昇龍城放灭一連燒",
+      "Quân địch t…ửa làm hiệu.",
+      "Gộp để không chia câu Việt tại dấu phẩy. Việt thêm định lượng hơn nửa vào cùng việc chết đuối; khác số giữ nguyên và ghi note. Lỗi nghĩa/OCR: Hán 放灭一連燒, Việt phóng lửa làm hiệu, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-186-09": {
+    "spec": "t39.spec",
+    "row": [
+      "24-186-09",
+      "Nguyễn Trọng Khang (阮仲康)",
+      "1-1",
+      "曰送不得已與仲康合進至綠…船二百餘艘及兵伏無一存者",
+      "Viết-Tuyển … . : Ñ ¶ cải",
+      "Câu Việt bị OCR mất dấu cuối trang, giữ hết câu đến \"cải\" trước câu Người ta; cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-193-26": {
+    "spec": "t41.spec",
+    "row": [
+      "24-193-26",
+      "Hồ Quý Ly (胡季犛)",
+      "1-1",
+      "四輔圖成墨尚新蒲黄異服巳…臨泉下逢陳主亦燕京見北居",
+      "¶ Tụm dịch.…ại Yên Kinh.",
+      "Bài thơ; chữ Hán câu cuối Bắc cư nghi OCR sai, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-195-08": {
+    "spec": "t41.spec",
+    "row": [
+      "24-195-08",
+      "Mạc Đăng Dung (莫登庸)",
+      "n-1",
+      "辰鐵山伯陳眞既平賊嵩威權…民女結爲黨援昭尊以讒殺真",
+      "Khi đó, Thi…, giết Chân.",
+      "Gộp do dấu phẩy; tên con gái Trần Chân 眞民女 có chữ hỏng, giữ nguyên. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đã đối chiếu toàn bộ hai vế trên luồng chữ; sự kiện, lời nói hoặc toàn bài thơ cùng phạm vi; không phát hiện vế thêm/lược hay ghép sai.",
+      "Có"
+    ]
+  },
+  "24-195-20": {
+    "spec": "t41.spec",
+    "row": [
+      "24-195-20",
+      "Mạc Đăng Dung (莫登庸)",
+      "1-1",
+      "署衛阮構都力士阮壽及覃舉皆朝廷心腹登庸竝敘之",
+      "Thự-Vệ Nguy…ung giết cả.",
+      "Hán 敘之 có thể sai OCR thay 殺之; giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-195-38": {
+    "spec": "t41.spec",
+    "row": [
+      "24-195-38",
+      "Mạc Đăng Dung (莫登庸)",
+      "1-1",
+      "一傳其子福海",
+      "Con Doanh l…ải nối ngôi.",
+      "Chữ 一 dính đầu vế Hán, cần xem ảnh.",
+      "Có"
+    ]
+  },
+  "24-196-02": {
+    "spec": "t42.spec",
+    "row": [
+      "24-196-02",
+      "Đỗ Thích (杜釋)",
+      "1-1",
+      "初爲潼闗吏夜卧橋上忽流星八以爲休祥遂隂圖依異圖",
+      "Xưa, khi cò…ởng làm vua.",
+      "Hán 依異圖 có chữ hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-196-08": {
+    "spec": "t42.spec",
+    "row": [
+      "24-196-08",
+      "Đỗ Thích (杜釋)",
+      "1-1",
+      "按太平立年得誠文曰社釋弑…路絶人行人以爲天数自定云",
+      "¶ Xét: Niên…iời đã định.",
+      "Giữ trọn sấm bốn câu; khác số năm trong Hán 太平立年 (OCR) và Việt năm thứ 5.",
+      "Có"
+    ]
+  },
+  "24-199-14": {
+    "spec": "t42.spec",
+    "row": [
+      "24-199-14",
+      "Trần Thủ Độ (陳守度)",
+      "1-1",
+      "杏尊匿柳于舶",
+      "Thái Đô dấu…oang thuyền.",
+      "Hán 杏尊 và Việt Thái Đô đều OCR hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-200-14": {
+    "spec": "t42.spec",
+    "row": [
+      "24-200-14",
+      "Trần Ích Tắc (陳益稷)",
+      "1-1",
+      "阮代乏使至鄠州見益稷與諸…稷曰汝無乃昭道王家書兒乎",
+      "Nguyễn Đại …Vương không.",
+      "OCR Việt đứt/hỏng lời đối thoại qua trang, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-201-08": {
+    "spec": "t43.spec",
+    "row": [
+      "24-201-08",
+      "Trần Khắc Chung (陳克終)",
+      "1-1",
+      "烏馬兒又問曰烏馬兒文問百…逺來何不倒戈相見却乃拒命",
+      "¶ „ Ô Mã Nh…ám chống cự.",
+      "Hán lặp lời dẫn 烏馬兒文問百, giữ và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-203-01": {
+    "spec": "t43.spec",
+    "row": [
+      "24-203-01",
+      "Trịnh Tùng (鄭松)",
+      "1-n",
+      "鄭松火記鄭松鄭檢次子初封福良侯",
+      "¶ TRỊNH-TÙN…c Lương Hầu.",
+      "Ghép tiêu đề; Hán 火記 là OCR của 史記, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-203-02": {
+    "spec": "t43.spec",
+    "row": [
+      "24-203-02",
+      "Trịnh Tùng (鄭松)",
+      "1-1",
+      "黎英尊正治十二年檢卒委長…領其眾檜日縱酒色軍士離心",
+      "Đời Lê Anh …sĩ chán nắn.",
+      "Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đúng việc Trịnh Kiểm giao quân cho con trưởng, nhưng Hán ghi con trưởng 檢 thay vì 檜; giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-203-11": {
+    "spec": "t43.spec",
+    "row": [
+      "24-203-11",
+      "Trịnh Tùng (鄭松)",
+      "1-1",
+      "潘廷彦言於帝曰左相兵權芳…難與竝立莫尊惶恐出幸乂安",
+      "¶ Phan đình…vào Nghệ An.",
+      "Hán 莫尊 nghi OCR sai của 英尊, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-203-13": {
+    "spec": "t43.spec",
+    "row": [
+      "24-203-13",
+      "Trịnh Tùng (鄭松)",
+      "n-1",
+      "嘉泰元年加6〇松都將平章…軍討莫屡破之移行在于萬賴",
+      "Niên hiệu G…tới Vạn Lại.",
+      "Gộp do dấu phẩy sau mọi việc tự quyết; Hán gia phong có rác 6〇, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-205-20": {
+    "spec": "t44.spec",
+    "row": [
+      "24-205-20",
+      "Nguyễn Hữu Chỉnh (阮有整)",
+      "1-1",
+      "整以鄭氏乆失人心又知順化鎮将范五吳俅無能",
+      "Chỉnh bàn r…ng „ có tài.",
+      "Tên Phạm Ngô Cầu trong Hán có chữ 五 chen vào, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-205-29": {
+    "spec": "t44.spec",
+    "row": [
+      "24-205-29",
+      "Nguyễn Hữu Chỉnh (阮有整)",
+      "n-1",
+      "昇龍旣陥整說惠朝見黎顯尊…人多就整意疑之夜潛師而歸",
+      "Chỉnh khuyê…ỏ Chỉnh lại. - 「, bỏ Chỉnh lại@@Vế Việt thêm sau rút quân; Hán không có.」",
+      "Gộp vì dấu phẩy; Việt thêm đối tượng báu vật trong cùng câu nộp sổ sách, giữ chi tiết và ghi note. Cắt riêng vế bỏ Chỉnh lại không có trong Hán.",
+      ""
+    ]
+  },
+  "24-205-30": {
+    "spec": "t44.spec",
+    "row": [
+      "24-205-30",
+      "Nguyễn Hữu Chỉnh (阮有整)",
+      "1-1",
+      "整惶恐乃請于出帝乞歸乂安合兵八術 - 「合兵八術」",
+      "Chỉnh khi đ… về Nghệ An.",
+      "Việt lược vế hợp binh vào bảo vệ vua, cắt riêng Hán; chữ 術 nghi OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-205-53": {
+    "spec": "t44.spec",
+    "row": [
+      "24-205-53",
+      "Nguyễn Hữu Chỉnh (阮有整)",
+      "1-1",
+      "扶黎滅鄭竞紛紛暮北朝南避…支事今其君轅音患車裂人也",
+      "¶ Dịch nghĩ…ng hai mang.",
+      "Bài thơ; luồng Hán câu cuối có chữ lẫn/hỏng, chú âm nghĩa 轅 chép liền, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-207-08": {
+    "spec": "t44.spec",
+    "row": [
+      "24-207-08",
+      "Trẻ Phù Đổng (扶董兒)",
+      "1-1",
+      "餘黨羅拜呼天將卽皆來烽",
+      "Bọn sống só…ồi xin hàng.",
+      "Chữ 烽 ở cuối vế Hán nghi OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-208-14": {
+    "spec": "t45.spec",
+    "row": [
+      "24-208-14",
+      "Nỏ thần An Dương (安陽神弩)",
+      "n-1",
+      "精氣孜晝王乃乞舘主取白鷄殺而祭之",
+      "Tinh khí th…t đi làm lễ.",
+      "Gộp vì Việt mất dấu câu sau tinh khí thu lại; Hán 精氣孜晝 nghi OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-214-12": {
+    "spec": "t46.spec",
+    "row": [
+      "24-214-12",
+      "Thuế ruộng Thác Đao (斫刀税)",
+      "1-n",
+      "奉曉謂李仁義宫臣楊乎盛李…將復何辞乃令宮士開門出戦",
+      "Phụng Hiểu …a ứng chiến.",
+      "Gộp lời tâu vì dấu phẩy; chữ trong luồng Hán nhiều lỗi OCR, giữ nguyên. Cần xem ảnh: OCR hoặc tên/điển/dấu câu chưa chắc; Đã đối chiếu toàn bộ hai vế trên luồng chữ; sự kiện, lời nói hoặc toàn bài thơ cùng phạm vi; không phát hiện vế thêm/lược hay ghép sai. Cần ảnh: tên riêng Hán OCR hỏng hoặc dấu phẩy cuối đoạn.",
+      "Có"
+    ]
+  },
+  "24-214-17": {
+    "spec": "t46.spec",
+    "row": [
+      "24-214-17",
+      "Thuế ruộng Thác Đao (斫刀税)",
+      "1-1",
+      "太子卽位以奉曉有靖難功拜都綂上將軍俟秩",
+      "Đến khi Thá… Tưởng Quân.",
+      "Hán 俟秩 có thể OCR chữ hầu/trật; giữ nguyên, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-215-05": {
+    "spec": "t46.spec",
+    "row": [
+      "24-215-05",
+      "Giáo Nguyễn Dương (阮楊戈)",
+      "1-1",
+      "帯使左興都譚以蒙抱楊奪其戈止之日",
+      "Vũ Đải sai …ông cho đâm.",
+      "Hán có tên Đàm Dĩ Mông, Việt không nêu tên; giữ note, chữ 日 cuối có thể OCR thừa.",
+      "Có"
+    ]
+  },
+  "24-216-02": {
+    "spec": "t46.spec",
+    "row": [
+      "24-216-02",
+      "Điệu Chiêm Thành (占城音)",
+      "1-n",
+      "僧副阮常曰吾聞詩序云亂國…紊乱民心乖離是敗七之兆也",
+      "Viên quan l…ệu nước mất.",
+      "Giữ trọn lời dẫn Thi tự; Hán 敗七 nghi OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-216-06": {
+    "spec": "t46.spec",
+    "row": [
+      "24-216-06",
+      "Điệu Chiêm Thành (占城音)",
+      "1-1",
+      "髙尊諱龍輪英尊之子在位三十韋 - 「英尊之子」",
+      "¶ \\ Cao Tôn…ngôi 35 năm.",
+      "Việt lược vế con Anh Tông, cắt riêng; Hán 三十韋 nghi OCR sai, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-217-26": {
+    "spec": "t47.spec",
+    "row": [
+      "24-217-26",
+      "Hương binh Lưu Gia (劉家鄉兵)",
+      "1-n",
+      "李自太租至惠尊凢八世至昭…位合二百六十年〇承李之子",
+      "Nhà Lý từ T…con Trần Lý.",
+      "Khác số: Hán nhà Lý 260 năm, Việt OCR 40U năm; giữ nguyên, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-221-12": {
+    "spec": "t47.spec",
+    "row": [
+      "24-221-12",
+      "Ngựa đá Chiêu Lăng (昭陵石馬)",
+      "1-1",
+      "興道王摩敏之擒平章奥魯赤及音庆基主烏馬兒等",
+      "Hưng Đạo Vư…c, Ô Mã Nhi.",
+      "Hán tên tướng 音庆基主 có chữ hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-223-09": {
+    "spec": "t48.spec",
+    "row": [
+      "24-223-09",
+      "Quốc công tắm rửa Thượng tướng (國公洗上相)",
+      "1-1",
+      "英尊世光啟五年十餘卒",
+      "¶ lưới triề…m mươi tuổi.",
+      "Hán 五年十餘 nghi đảo chữ OCR tuổi, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-224-01": {
+    "spec": "t48.spec",
+    "row": [
+      "24-224-01",
+      "Người đội biểu nhà vua (官家捧檄表人)",
+      "1-n",
+      "官家捧檄表人饭汝諧嘉福長…師徧觀宮殿英尊劇醉久不覺",
+      "¶ ” ss NGƯỜ… biết gì cã. ~ ss NGƯỜI=>NGƯỜI",
+      "Ghép tiêu đề; Hán tên Đoàn Nhữ Hài bị chữ 饭 trong luồng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-224-04": {
+    "spec": "t48.spec",
+    "row": [
+      "24-224-04",
+      "Người đội biểu nhà vua (官家捧檄表人)",
+      "1-n",
+      "遂引汝諸八曰頃者朕爲酒困…尊遂與汝諧偕往天長府謝罪",
+      "Nhà Văn bên…ên Trường tạ",
+      "Giữ trọn chuỗi dặn soạn biểu; câu Việt đứt sau chữ tạ, không tự điền.",
+      "Có"
+    ]
+  },
+  "24-224-09": {
+    "spec": "t48.spec",
+    "row": [
+      "24-224-09",
+      "Người đội biểu nhà vua (官家捧檄表人)",
+      "1-n",
+      "人有忌汝諧年少用事為詩誚…論談傳古語口存乳臭仪中贊",
+      "Có người th…u họ Đoàn... - 「Phong hiến luận đảm truyền cổ ngữ,…Tạm dịch@@Phiên âm và chữ Hán OCR hỏng bài thơ chế.」",
+      "Thơ chế Đoàn Nhữ Hài trong truyện; Hán 口存乳臭仪 bị OCR hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-225-01": {
+    "spec": "t48.spec",
+    "row": [
+      "24-225-01",
+      "Nghĩa khí Đặng – Lê (鄧黎高義)",
+      "1-n",
+      "鄧黎高義邻藻陳朝爲太學生…與藻及家兒主都黎鐘皆預焉",
+      "¶ NGHĨA KHÍ…ùng tham dự.",
+      "Ghép tiêu đề; gộp do dấu phẩy sau chức Thái học sinh; chữ 邻藻 trong Hán hỏng tên, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-228-09": {
+    "spec": "t49.spec",
+    "row": [
+      "24-228-09",
+      "Hội minh cửa nam Đông Quan (城南盟)",
+      "1-1",
+      "至是還國太祖遂混一天下紀元顺天在位六年",
+      "¶ Đến lúc q… dược 0 năm.",
+      "Khác số: Hán 6 năm, Việt OCR 0, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-228-10": {
+    "spec": "t49.spec",
+    "row": [
+      "24-228-10",
+      "Hội minh cửa nam Đông Quan (城南盟)",
+      "1-n",
+      "按太租自戊戍起兵至丁未九…汪通至王通還國凢二十二年",
+      "¶ KRề từ kh… gÔm 22 năm.",
+      "Hán 九十年 nghi OCR của 10 năm; Việt có niên đại Mậu Tuất (1118) khác năm đúng, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-229-19": {
+    "spec": "t49.spec",
+    "row": [
+      "24-229-19",
+      "Diệt Chiêm Thành (滅占城)",
+      "1-1",
+      "李太宗獲其主乍斗李仁尊擒…渴真所獲黎仁宗拾其主賁該",
+      "Lý Thái Tòn…m là Bí Cai.",
+      "Vài tên vua/chúa trong Hán bị lược âm OCR, giữ nguyên và cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-232-28": {
+    "spec": "t50.spec",
+    "row": [
+      "24-232-28",
+      "Ngục Thái tử (太子獄)",
+      "1-1",
+      "黎鄭之辰是何辰彝倫攸斁綱…創業未曾有見聞有限世變多",
+      "Tạm dịch : …âu hàm trò '",
+      "Bài thơ dài giữ trọn; câu cuối OCR Việt hỏng, cần ảnh.",
+      "Có"
+    ]
+  },
+  "24-234-01": {
+    "spec": "t50.spec",
+    "row": [
+      "24-234-01",
+      "Người giữ ngựa (馬僮)",
+      "1-n",
+      "馬僮黎出帝之北有馬僮阮文…百里外安置出帝由是一薰灼",
+      "¶ MÃ ĐÔNG L…ồn não ruột.",
+      "Ghép tiêu đề Việt; Hán tên và một số chữ OCR hỏng, cần ảnh.",
+      "Có"
+    ]
+  }
+}

@@ -1813,5 +1813,1023 @@
     "han_cat": [
       "合兵入衛"
     ]
+  },
+  "24-205-53": {
+    "han_pdf": [
+      73
+    ],
+    "viet_pdf": [
+      61
+    ],
+    "note": "Ảnh câu cuối ghi 百心安可事其君; OCR trộn chữ chú nhỏ vào chính văn. Chú âm 轘 là 胡慣切音患車裂人也, bản dịch lược, cắt riêng. Giữ nguyên thơ dịch.",
+    "han_sua": [
+      [
+        "竞",
+        "竟"
+      ],
+      [
+        "百心安可支事今其君",
+        "百心安可事其君"
+      ],
+      [
+        "轅音患車裂人也",
+        "胡慣切音患車裂人也"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Nguuễn",
+        "Nguyễn"
+      ]
+    ],
+    "can_kiem_anh": "",
+    "han_cat": [
+      "胡慣切音患車裂人也"
+    ]
+  },
+  "24-207-08": {
+    "han_pdf": [
+      77
+    ],
+    "viet_pdf": [
+      67
+    ],
+    "note": "Ảnh ghi 降 (hàng), không phải 烽; bản Việt in tướng nhà giời.",
+    "han_sua": [
+      [
+        "來烽",
+        "來降"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "tưởng nhà",
+        "tướng nhà"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-208-14": {
+    "han_pdf": [
+      78,
+      79
+    ],
+    "viet_pdf": [
+      70
+    ],
+    "note": "Ảnh ghi 精氣收盡. Lỗi dịch: Hán 收盡, bản dịch chỉ ghi thu lại; câu xin vời người chủ quán, con gà trắng in đúng như vậy, không tự thêm lấy.",
+    "han_sua": [
+      [
+        "孜晝",
+        "收盡"
+      ],
+      [
+        "舘",
+        "館"
+      ]
+    ],
+    "viet_sua": [],
+    "can_kiem_anh": ""
+  },
+  "24-214-12": {
+    "han_pdf": [
+      98
+    ],
+    "viet_pdf": [
+      94,
+      95
+    ],
+    "note": "Ảnh ghi 與李仁義、楊平盛、死得其所; sửa lỗi OCR, giữ trọn lời tâu và câu mở cửa ứng chiến.",
+    "han_sua": [
+      [
+        "謂李",
+        "與李"
+      ],
+      [
+        "宫臣",
+        "宮臣"
+      ],
+      [
+        "楊乎盛",
+        "楊平盛"
+      ],
+      [
+        "死得共所",
+        "死得其所"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "sChết",
+        "«Chết"
+      ],
+      [
+        "tôi, Chết",
+        "tôi. Chết"
+      ],
+      [
+        "ebỗ",
+        "chỗ"
+      ],
+      [
+        "đấu dám tử,.— [áu",
+        "đâu dám từ».— Tâu"
+      ],
+      [
+        "lính (trong",
+        "lính trong"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-214-17": {
+    "han_pdf": [
+      99
+    ],
+    "viet_pdf": [
+      95
+    ],
+    "note": "Ảnh ghi 都統上將軍侯秩; bản Việt in Hầu tước Đô Thống, Thượng Tướng Quân.",
+    "han_sua": [
+      [
+        "都綂",
+        "都統"
+      ],
+      [
+        "俟秩",
+        "侯秩"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Phụng Hiều",
+        "Phụng Hiểu"
+      ],
+      [
+        "Đo Thống",
+        "Đô Thống"
+      ],
+      [
+        "Thương Tưởng",
+        "Thượng Tướng"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-215-05": {
+    "han_pdf": [
+      102
+    ],
+    "viet_pdf": [
+      99,
+      100
+    ],
+    "note": "Ảnh có 左興都譚以蒙, bản Việt thay tên/chức bằng người trong cùng câu; ghi nhận lược tên, giữ cặp. Ảnh kết 止之, chữ 日 là OCR thừa; câu sau mới có 曰.",
+    "han_sua": [
+      [
+        "帯",
+        "帶"
+      ],
+      [
+        "止之日",
+        "止之"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "người Ôm",
+        "người ôm"
+      ],
+      [
+        "giảng lấy",
+        "giằng lấy"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-216-02": {
+    "han_pdf": [
+      104
+    ],
+    "viet_pdf": [
+      103
+    ],
+    "note": "Ảnh ghi 今民亂國困、是敗亡之兆也; giữ cách dịch Viên quan và triệu nước mất theo bản in.",
+    "han_sua": [
+      [
+        "合民",
+        "今民"
+      ],
+      [
+        "紊乱",
+        "紊亂"
+      ],
+      [
+        "敗七",
+        "敗亡"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Xguyễn",
+        "Nguyễn"
+      ],
+      [
+        "giận, Nay",
+        "giận. Nay"
+      ],
+      [
+        "khỏng",
+        "không"
+      ],
+      [
+        "rối nải",
+        "rối nát"
+      ],
+      [
+        "ly tắn",
+        "ly tán"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-216-06": {
+    "han_pdf": [
+      105
+    ],
+    "viet_pdf": [
+      103
+    ],
+    "note": "Ảnh ghi 龍輔、三十五年; giữ chữ 輔 đúng hình ảnh. Lỗi dịch: Hán 龍輔, bản dịch in Long Cán; giữ bản dịch. Vế 英尊之子 bản dịch lược, giữ phép cắt cũ.",
+    "han_sua": [
+      [
+        "龍輪",
+        "龍輔"
+      ],
+      [
+        "三十韋",
+        "三十五年"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Cản",
+        "Cán"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-217-26": {
+    "han_pdf": [
+      108
+    ],
+    "viet_pdf": [
+      107
+    ],
+    "note": "Ảnh Việt ghi 260 năm, phù hợp Hán 二百六十年; không phải lỗi dịch. Sửa OCR tên, số và chữ chen 〇.",
+    "han_sua": [
+      [
+        "太租",
+        "太祖"
+      ],
+      [
+        "凢",
+        "凡"
+      ],
+      [
+        "年〇承",
+        "年承"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Thải Tô",
+        "Thái Tổ"
+      ],
+      [
+        "gÔm Làm",
+        "gồm tám"
+      ],
+      [
+        "Chiều Hoàng",
+        "Chiêu Hoàng"
+      ],
+      [
+        "ngÒi",
+        "ngôi"
+      ],
+      [
+        "40U",
+        "260"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-221-12": {
+    "han_pdf": [
+      120,
+      121
+    ],
+    "viet_pdf": [
+      126
+    ],
+    "note": "Ảnh ghi 擊敗之、奧魯赤及昔戾基玉. Lỗi dịch: Hán 昔戾基玉 là một tên, bản dịch in Tích Lệ, Cơ Ngọc tách thành hai; giữ chữ và dấu câu bản dịch.",
+    "han_sua": [
+      [
+        "摩敏",
+        "擊敗"
+      ],
+      [
+        "奥魯",
+        "奧魯"
+      ],
+      [
+        "音庆基主",
+        "昔戾基玉"
+      ]
+    ],
+    "viet_sua": [],
+    "can_kiem_anh": ""
+  },
+  "24-223-09": {
+    "han_pdf": [
+      127,
+      128
+    ],
+    "viet_pdf": [
+      136
+    ],
+    "note": "Ảnh ghi 光啟年五十餘卒, thứ tự tuổi bị OCR đảo; bản Việt in trên năm mươi tuổi.",
+    "han_sua": [
+      [
+        "五年十",
+        "年五十"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "lưới triều",
+        "Dưới triều"
+      ],
+      [
+        "tạ thể",
+        "tạ thế"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-224-01": {
+    "han_pdf": [
+      128,
+      129
+    ],
+    "viet_pdf": [
+      139
+    ],
+    "note": "Ảnh tiêu đề 官家捧表人 không có 檄; tên 段汝諧, 一日. Chỉ sửa các chữ OCR Việt nhìn rõ, giữ nguyên câu dịch.",
+    "han_sua": [
+      [
+        "捧檄表",
+        "捧表"
+      ],
+      [
+        "饭汝",
+        "段汝"
+      ],
+      [
+        "二日上皇",
+        "一日上皇"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "BIỀU",
+        "BIỂU"
+      ],
+      [
+        "Tòngnhà",
+        "Tông nhà"
+      ],
+      [
+        "Nhân '-Tông",
+        "Nhân Tông"
+      ],
+      [
+        "Ảnh Tòng",
+        "Anh Tông"
+      ],
+      [
+        "Anh Lòng",
+        "Anh Tông"
+      ],
+      [
+        "rượu. mè-man:",
+        "rượu mê-man"
+      ],
+      [
+        "gì cã",
+        "gì cả"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-224-04": {
+    "han_pdf": [
+      129
+    ],
+    "viet_pdf": [
+      139
+    ],
+    "note": "Ảnh ghi 汝諧入、立秉筆. Bản Việt tr.139 có tội. ngay dòng sau tạ, bị OCR mất; khôi phục đúng chữ nhìn thấy, không viết lại lời dịch.",
+    "han_sua": [
+      [
+        "汝諸八",
+        "汝諧入"
+      ],
+      [
+        "棗筆",
+        "立秉筆"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Nhà Văn bên",
+        "Nhà Vua bèn"
+      ],
+      [
+        "Nhữ llài",
+        "Nhữ Hài"
+      ],
+      [
+        "Trầm",
+        "Trẫm"
+      ],
+      [
+        "đắc tôi",
+        "đắc tội"
+      ],
+      [
+        "muốn đèn",
+        "muốn đến"
+      ],
+      [
+        "hấy",
+        "hãy"
+      ],
+      [
+        "tờ biêu",
+        "tờ biểu"
+      ],
+      [
+        "Như Hài liên",
+        "Nhữ Hài liền"
+      ],
+      [
+        "ngay, Anh",
+        "ngay. Anh"
+      ],
+      [
+        "Nhữ hài",
+        "Nhữ Hài"
+      ],
+      [
+        "Trường tạ",
+        "Trường tạ tội."
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-224-09": {
+    "han_pdf": [
+      130
+    ],
+    "viet_pdf": [
+      140
+    ],
+    "note": "Ảnh ghi 曰、段中贊. Bản Việt in ba dòng thơ dịch, giữ nguyên, chỉ sửa chữ OCR rời nét. Phiên âm và chữ Hán giữa truyện vẫn cắt riêng theo phép cắt cũ.",
+    "han_sua": [
+      [
+        "誚之日",
+        "誚之曰"
+      ],
+      [
+        "仪中贊",
+        "段中贊"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "thầy Nhữ",
+        "thấy Nhữ"
+      ],
+      [
+        "íL LOÔi",
+        "ít tuổi"
+      ],
+      [
+        "dược",
+        "được"
+      ],
+      [
+        "trọng dung",
+        "trọng dụng"
+      ],
+      [
+        "nén",
+        "nên"
+      ],
+      [
+        "ghen phêt",
+        "ghen ghét"
+      ],
+      [
+        "cau ràng",
+        "câu rằng"
+      ],
+      [
+        "Luận van",
+        "Luận văn"
+      ],
+      [
+        "cô ngữ",
+        "cổ ngữ"
+      ],
+      [
+        "uy mẹng con",
+        "Duy miệng còn"
+      ],
+      [
+        "hỏi hoang",
+        "hôi hoang"
+      ],
+      [
+        "Âv quan",
+        "Ấy quan"
+      ],
+      [
+        "Trung Táu",
+        "Trung Tán"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-225-01": {
+    "han_pdf": [
+      131
+    ],
+    "viet_pdf": [
+      143
+    ],
+    "note": "Ảnh ghi 鄧藻、禪位、大斂. Bản Việt in Cảnh, Trùng Quang, Quốc Chân, Chủ-Đô, giữ đúng chữ bản in dù tên Hán 奣、國瑱 khác cách đọc; loại ký tự OCR rác chen tiêu đề.",
+    "han_sua": [
+      [
+        "邻藻",
+        "鄧藻"
+      ],
+      [
+        "祥位",
+        "禪位"
+      ],
+      [
+        "大飲",
+        "大斂"
+      ]
+    ],
+    "viet_sua": [
+      [
+        " : g Ạ",
+        ""
+      ],
+      [
+        "ĐĂNG",
+        "ĐẶNG"
+      ],
+      [
+        "Thải Học",
+        "Thái Học"
+      ],
+      [
+        "Quang:",
+        "Quang."
+      ],
+      [
+        "làm bÿ›h",
+        "lâm bệnh"
+      ],
+      [
+        "Tảo",
+        "Táo"
+      ],
+      [
+        "dường Ngự",
+        "giường Ngự"
+      ],
+      [
+        "thảo lờ",
+        "thảo lời"
+      ],
+      [
+        "Dến",
+        "Đến"
+      ],
+      [
+        "Ảnh Tỏng",
+        "Anh Tông"
+      ],
+      [
+        "Minh Tổng",
+        "Minh Tông"
+      ],
+      [
+        "Chủ-Đỏ",
+        "Chủ-Đô"
+      ],
+      [
+        "Tảo",
+        "Táo"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-228-09": {
+    "han_pdf": [
+      143
+    ],
+    "viet_pdf": [
+      158
+    ],
+    "note": "Ảnh Việt ghi 6 năm, phù hợp Hán 六年; không phải sai số của bản dịch.",
+    "han_sua": [
+      [
+        "顺",
+        "順"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "thiệu hạ",
+        "thiên hạ"
+      ],
+      [
+        "dát niên lượu",
+        "đặt niên hiệu"
+      ],
+      [
+        "HgÔI",
+        "ngôi"
+      ],
+      [
+        "dược 0",
+        "được 6"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-228-10": {
+    "han_pdf": [
+      143
+    ],
+    "viet_pdf": [
+      159
+    ],
+    "note": "Ảnh Hán ghi 戊戌、凡十年、明人自來侵; ảnh Việt ghi (1418), 10 năm, 22 năm, đều là lỗi OCR trước đây, không sửa bản dịch.",
+    "han_sua": [
+      [
+        "太租",
+        "太祖"
+      ],
+      [
+        "戊戍",
+        "戊戌"
+      ],
+      [
+        "九十年",
+        "凡十年"
+      ],
+      [
+        "汪通",
+        "來侵"
+      ],
+      [
+        "凢",
+        "凡"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "KRề",
+        "Kể"
+      ],
+      [
+        "Thải Tô",
+        "Thái Tổ"
+      ],
+      [
+        "1118",
+        "1418"
+      ],
+      [
+        "quận Minh",
+        "quân Minh"
+      ],
+      [
+        "vẻ Tàu",
+        "về Tàu"
+      ],
+      [
+        "gÔm",
+        "gồm"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-229-19": {
+    "han_pdf": [
+      147
+    ],
+    "viet_pdf": [
+      166
+    ],
+    "note": "Ảnh ghi 李太尊、李仁尊、陳英尊擒、入寇、黎仁尊擒. Giữ 乍斗、制至、蓬莪、陳渴真、賁該 theo ảnh; bản Việt in Sa Đẩu, Chế Chỉ, Chế Bồng Nga, Trần-Khát-Chân, Bí Cai. Không chuẩn hóa tên hoặc vua theo kiến thức ngoài ảnh.",
+    "han_sua": [
+      [
+        "李太宗",
+        "李太尊"
+      ],
+      [
+        "英尊捨",
+        "英尊擒"
+      ],
+      [
+        "莪八寇",
+        "莪入寇"
+      ],
+      [
+        "黎仁宗拾",
+        "黎仁尊擒"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "Thái Tòng",
+        "Thái Tông"
+      ],
+      [
+        "bÍt",
+        "bắt"
+      ],
+      [
+        "Sa Đâu",
+        "Sa Đẩu"
+      ],
+      [
+        "[rần",
+        "Trần"
+      ],
+      [
+        "t.hế Chỉ",
+        "Chế Chỉ"
+      ],
+      [
+        "cươi phổinướ:",
+        "cướp phá nước"
+      ],
+      [
+        "tướaz [rän-Khiát-Chìn",
+        "tướng Trần-Khát-Chân"
+      ],
+      [
+        "Nhẻn Tòng",
+        "Nhân Tông"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-232-28": {
+    "han_pdf": [
+      160,
+      161,
+      162
+    ],
+    "viet_pdf": [
+      189,
+      190
+    ],
+    "note": "Đối chiếu trọn bài thơ trên ảnh, giữ nguyên thơ dịch và chữ Thần hủ-tử theo bản in. Ảnh Hán ghi 四凶、凡幾、生死閒看、久阿、剏業; khôi phục OCR, không diễn lại thơ.",
+    "han_sua": [
+      [
+        "四囟",
+        "四凶"
+      ],
+      [
+        "凢幾",
+        "凡幾"
+      ],
+      [
+        "熏身",
+        "薰身"
+      ],
+      [
+        "㸔閔",
+        "閒看"
+      ],
+      [
+        "乆阿",
+        "久阿"
+      ],
+      [
+        "陳創業",
+        "陳剏業"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "nào nhi",
+        "nào nhỉ"
+      ],
+      [
+        "Di luần",
+        "Di luân"
+      ],
+      [
+        "cương-ktỷ đáo",
+        "cương-kỷ đảo"
+      ],
+      [
+        "Sảm",
+        "Sâm"
+      ],
+      [
+        "khó lưỡng",
+        "khó lường"
+      ],
+      [
+        "cảng lo",
+        "càng lo"
+      ],
+      [
+        "Thỏi đời",
+        "Thói đời"
+      ],
+      [
+        ". Duộc",
+        "Buộc"
+      ],
+      [
+        "nên tôi",
+        "nên tội"
+      ],
+      [
+        "dường chiếu",
+        "giường chiếu"
+      ],
+      [
+        "dảm có",
+        "dám có"
+      ],
+      [
+        "Soảt lường",
+        "Soát lường"
+      ],
+      [
+        "Xớt cầu",
+        "Xót câu"
+      ],
+      [
+        "«VÒò khả",
+        "«Vô khả"
+      ],
+      [
+        "triểu-dinh",
+        "triều-đình"
+      ],
+      [
+        "Mọội phen",
+        "Một phen"
+      ],
+      [
+        "trung hôn",
+        "trung hồn"
+      ],
+      [
+        "báo tôn",
+        "bảo tồn"
+      ],
+      [
+        "(Còn lợi",
+        "Còn lợi"
+      ],
+      [
+        "nỡ đề ở",
+        "nỡ để ô"
+      ],
+      [
+        "Thời Lẻ",
+        "Thời Lê"
+      ],
+      [
+        "hà đề",
+        "há dễ"
+      ],
+      [
+        "cảm chuyện rước",
+        "gẫm chuyện trước"
+      ],
+      [
+        "Wiến vấn",
+        "Kiến văn"
+      ],
+      [
+        "bé dâu hàm trò '",
+        "bể dâu lắm trò !"
+      ],
+      [
+        "đặt đề",
+        "đặt để"
+      ],
+      [
+        "nai hà,",
+        "nại hà»,"
+      ],
+      [
+        "nồi gai",
+        "nổi gai"
+      ],
+      [
+        "quái di",
+        "quái dị"
+      ]
+    ],
+    "can_kiem_anh": ""
+  },
+  "24-234-01": {
+    "han_pdf": [
+      165
+    ],
+    "viet_pdf": [
+      195
+    ],
+    "note": "Ảnh tên Hán là 阮文涓; bản dịch in Nguyễn văn Nguyên, giữ nguyên chữ in và ghi lệch tên. Ảnh ghi 清鑲黃旗都統、憂憤薰灼; sửa OCR, không đổi Nguyên theo tên dùng ở đoạn sau.",
+    "han_sua": [
+      [
+        "河康",
+        "清鑲"
+      ],
+      [
+        "都綂",
+        "都統"
+      ],
+      [
+        "一薰灼",
+        "憂憤薰灼"
+      ],
+      [
+        "共従亡",
+        "與従亡"
+      ]
+    ],
+    "viet_sua": [
+      [
+        "MÃ ĐÔNG",
+        "MÃ ĐỒNG"
+      ],
+      [
+        "Xuất-.Đế",
+        "Xuất-Đế"
+      ],
+      [
+        "Đông.Sơn",
+        "Đông-Sơn"
+      ],
+      [
+        "Yêu-kinh",
+        "Yên-kinh"
+      ],
+      [
+        "Xuất-Đẽ",
+        "Xuất-Đế"
+      ],
+      [
+        "dáng biểu",
+        "dâng biểu"
+      ],
+      [
+        "Thanh . Tương",
+        "Thanh Tương"
+      ],
+      [
+        "Gián",
+        "Giản"
+      ],
+      [
+        "quỹ kế",
+        "quỷ kế"
+      ],
+      [
+        "bề tỏi",
+        "bề tôi"
+      ]
+    ],
+    "can_kiem_anh": ""
   }
 }

@@ -23,7 +23,7 @@
 24-217-23 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 陳承子煚因八侍候爲正首 |  Con giai Tr…c Chính Thủ. |  | 
 24-217-24 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 一日當司盥洗昭皇見而悦之…降服勸進煚卽位是爲陳太尊 |  Một hôm, đư…ần Thái Tôn. | Giữ trọn lời kể về rửa mặt, quăng khăn, báo hôn nhân và thiện vị vì dấu phẩy nối. | 
 24-217-25 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 初李惠尊旣傳位服皇出居真…後卒爲所逼以縊死而李遂亡 |  ¶ Trước kia…ết triều Lý. |  | 
-24-217-26 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 李自太租至惠尊凢八世至昭…位合二百六十年〇承李之子 |  Nhà Lý từ T…con Trần Lý. | Khác số: Hán nhà Lý 260 năm, Việt OCR 40U năm; giữ nguyên, cần ảnh. | Có
+24-217-26 | Hương binh Lưu Gia (劉家鄉兵) | 1-n | 李自太租至惠尊凢八世至昭…位合二百六十年〇承李之子 ~ 太租=>太祖;凢=>凡;年〇承=>年承 | Nhà Lý từ T…con Trần Lý. ~ Thải Tô=>Thái Tổ;gÔm Làm=>gồm tám;Chiều Hoàng=>Chiêu Hoàng;ngÒi=>ngôi;40U=>260 | Ảnh Việt ghi 260 năm, phù hợp Hán 二百六十年; không phải lỗi dịch. Sửa OCR tên, số và chữ chen 〇. OCR Việt Thải Tô→Thái Tổ (ảnh PDF ha tr.107). OCR Việt gÔm Làm→gồm tám (ảnh PDF ha tr.107). OCR Việt Chiều Hoàng→Chiêu Hoàng (ảnh PDF ha tr.107). OCR Việt ngÒi→ngôi (ảnh PDF ha tr.107). OCR Việt 40U→260 (ảnh PDF ha tr.107). OCR Hán 太租→太祖 (ảnh PDF Hán ha tr.108). OCR Hán 凢→凡 (ảnh PDF Hán ha tr.108). OCR Hán 年〇承→年承 (ảnh PDF Hán ha tr.108). Đã xem ảnh PDF Việt ha tr.107; Hán cùng tập tr.108. |
 24-217-B1 | Hương binh Lưu Gia (劉家鄉兵) | BOV |  |  ¶ Thơ Vịnh:… kim hà tôn. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
 24-217-27 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 占城曲未闋劉家已播越哲婦…何言虔兒比市物昔愛今何存 |  ¶ lịch nghĩ…nay còn đâu. | Bài thơ dài giữ trọn; ý thơ nhiều chỗ Việt lệch nghĩa, giữ nguyên. | 
 24-217-28 | Hương binh Lưu Gia (劉家鄉兵) | 1-1 | 詩法甚密筆下森嚴臣范富庶…廷評臣阮有立臣陳文係奉閱 |  Thần : Phạm…nghiêm nghị. | Lời bình Phạm Phú Thứ và đồng duyệt. | 
@@ -74,7 +74,7 @@
 24-221-09 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 光啟人敗之于京城章陽渡 |  Quang Khải …hương Dương. |  | 
 24-221-10 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-n | 二帝乘勝進兵斬元帥唆都首 |  Hai vua Trầ… sủy Toa Đỏ. |  | 
 24-221-11 | Ngựa đá Chiêu Lăng (昭陵石馬) | n-n | 脱驩及烏馬兒等走脱二帝車…艘来侵四年元軍㑹于白藤江 |  Lũ Thoát Ho… Đằng Giang. | Gộp vì dấu phẩy sau hai vua về kinh; khác số thuyền: Hán 300, Việt 200, giữ nguyên. | 
-24-221-12 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 興道王摩敏之擒平章奥魯赤及音庆基主烏馬兒等 |  Hưng Đạo Vư…c, Ô Mã Nhi. | Hán tên tướng 音庆基主 có chữ hỏng, cần ảnh. | Có
+24-221-12 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 興道王摩敏之擒平章奥魯赤及音庆基主烏馬兒等 ~ 摩敏=>擊敗;奥魯=>奧魯;音庆基主=>昔戾基玉 | Hưng Đạo Vư…c, Ô Mã Nhi. | Ảnh ghi 擊敗之、奧魯赤及昔戾基玉. Lỗi dịch: Hán 昔戾基玉 là một tên, bản dịch in Tích Lệ, Cơ Ngọc tách thành hai; giữ chữ và dấu câu bản dịch. OCR Hán 摩敏→擊敗 (ảnh PDF Hán ha tr.120,121). OCR Hán 奥魯→奧魯 (ảnh PDF Hán ha tr.120,121). OCR Hán 音庆基主→昔戾基玉 (ảnh PDF Hán ha tr.120,121). Đã xem ảnh PDF Việt ha tr.126; Hán cùng tập tr.120,121. |
 24-221-13 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 脱驩及阿台遁歸 |  Thoát Hoan …ết (Tờ 24a). | Bản dịch lược tên 阿台, giữ cặp ghi note. | 
 24-221-14 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 二帝駕回龍興府提献于招陵 |  Hai vua xa … Chiêu Lăng. |  | 
 24-221-15 | Ngựa đá Chiêu Lăng (昭陵石馬) | 1-1 | 初元人嘗發昭陵欲壊之一而梓宮不犯 |  ¶ Trước đó,… huyệt được. |  | 

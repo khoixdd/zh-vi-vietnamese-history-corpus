@@ -17,7 +17,10 @@ for p in sorted(check.iterdir()):
 `merge_map.json` ánh xạ id cũ sang id sau gộp. `soat_tay_nghi_van_validate.tsv` ghi quyết định cho từng cặp nghi vấn.
 `rebuild_cuoi.log`, `export24.log`, `validate_package.log` là log kết quả cuối.
 `nguon_sha256.json` ghi hash từng trang text đầu vào. Toàn bộ đặc tả và script ở repo `redo/HVB24/spec`, `redo/HVB24/scripts`.
-Không có bước xem ảnh; 01_nguon hiện chỉ chứa ghi chú thiếu tệp nguồn, cần chủ dự án bổ sung.
+Đợt bổ sung đã xem đủ 80 cặp ưu tiên trên PDF Hán/Việt trong Data/CV01_HVB_24/01_nguon.
+`soat_anh_80.json` ghi trang PDF thực tế, chữ OCR sửa và quyết định; `can_xem_anh_uu_tien.tsv` giữ đúng phạm vi 80 id.
+`anh_61_80_rebuild.log`, `anh_61_80_export.log`, `anh_61_80_validate.log` là mốc cuối lượt kiểm ảnh.
+01_nguon trong gói chỉ có ghi chú; không đóng kèm PDF/ảnh theo yêu cầu. Cờ ngoài danh sách 80 không soát.
 ''',encoding='utf-8')
 manifest=[]
 for p in sorted(out.rglob('*')):

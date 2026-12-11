@@ -1,8 +1,8 @@
 {
-  "so_noi_dung_da_quet": 327,
+  "so_noi_dung_da_quet": 392,
   "chuoi_giong_token": 0,
-  "zip_bytes": 2633787,
-  "zip_sha256": "28f4c754405314ff8e534db9b03d03253b89d8c677e12084070b3135e83d316e",
-  "so_file_goi": 35,
+  "zip_bytes": 2810159,
+  "zip_sha256": "542e10bb629c6e011864c732f592e013593821b9ea28f1d29ccdca7f0ca9423a",
+  "so_file_goi": 51,
   "ghi_chu": "Không ghi token hay thông tin xác thực vào tệp; quét mẫu prefix phổ biến, không phải bảo đảm phát hiện mọi bí mật."
 }

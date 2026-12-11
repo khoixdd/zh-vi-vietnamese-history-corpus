@@ -8,8 +8,8 @@
 | Kiểu dóng | 1-1: 2,155; 1-n: 779; n-1: 55; n-n: 188 |
 | Luồng Hán đã xử lý (gồm đoạn bỏ) | 73,634/73,634 — 100%, trang 159 |
 | Việt Thượng / Trung / Hạ | hết PDF 323 / 227 / 207 |
-| Cặp cần xem ảnh | 360 |
-| Đoạn không dóng / dòng notes | 624 / 1150 |
+| Cặp cần xem ảnh | 340 |
+| Đoạn không dóng / dòng notes | 625 / 1150 |
 | Mẫu cố định trước sửa | 323/3222 (seed 20261211) |
 | Cặp có lỗi trước sửa | 16/323 = 4.95%; Wilson 95% 3.07–7.89% |
 | Nhãn OMISSION / ADDITION / MISSING | 3 / 6 / 7 |
@@ -56,6 +56,6 @@ Khi nộp chính thức, chủ dự án tự gắn PDF thật vào 01_nguon. Ch�
 
 ## Đợt soát ảnh 80 cặp ưu tiên
 
-Đã xem 60/80; còn 20 chưa xem; trong phần đã xem còn 2 cờ Có. Tổng cờ ưu tiên hiện còn 22; 338 cờ ngoài danh sách giữ nguyên. Có 52 cặp sửa OCR Hán và 48 cặp sửa OCR Việt theo ảnh, 0 cặp có [MASK]. Các nhóm có thể giao nhau. Đây là lượt kiểm có mục tiêu, không phải mẫu ngẫu nhiên/tỷ lệ lỗi mới.
+Đã xem 80/80; còn 0 chưa xem; trong phần đã xem còn 2 cờ Có. Tổng cờ ưu tiên hiện còn 2; 338 cờ ngoài danh sách giữ nguyên. Có 72 cặp sửa OCR Hán và 66 cặp sửa OCR Việt theo ảnh, 0 cặp có [MASK]. Các nhóm có thể giao nhau. Đây là lượt kiểm có mục tiêu, không phải mẫu ngẫu nhiên/tỷ lệ lỗi mới.
 
 Quyết định chi tiết ở check/soat_anh_80.json, check/can_xem_anh_uu_tien.tsv và đúng dòng id trong đặc tả. Sai số/nghĩa có sẵn trong bản dịch giữ nguyên; không đọc chắc thì mỗi chữ một [MASK], giữ Có và ghi đã xem ảnh, chưa chắc.

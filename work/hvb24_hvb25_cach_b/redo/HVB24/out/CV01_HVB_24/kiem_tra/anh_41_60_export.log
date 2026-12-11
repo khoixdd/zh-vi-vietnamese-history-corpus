@@ -1,0 +1,95 @@
+{
+  "so_cap": 3177,
+  "so_dong_han": 3177,
+  "so_dong_viet": 3177,
+  "kieu_dong": {
+    "1-n": 779,
+    "n-n": 188,
+    "1-1": 2155,
+    "n-1": 55
+  },
+  "so_lo": 50,
+  "so_muc": 237,
+  "han_da_xu_ly": 73634,
+  "han_tong_luong": 73634,
+  "han_phan_tram": 100.0,
+  "han_trang_ket_thuc": 159,
+  "viet_tien_do": {
+    "thuong": {
+      "con_tro": 297070,
+      "do_dai_luong": 297073,
+      "trang_ket_thuc": 323,
+      "du_cuoi": "' ¶ '"
+    },
+    "trung": {
+      "con_tro": 201467,
+      "do_dai_luong": 201468,
+      "trang_ket_thuc": 227,
+      "du_cuoi": "' '"
+    },
+    "ha": {
+      "con_tro": 165082,
+      "do_dai_luong": 165083,
+      "trang_ket_thuc": 207,
+      "du_cuoi": "' '"
+    }
+  },
+  "ocr_tho": {
+    "han": {
+      "so_file": 159,
+      "trang_dau": 1,
+      "trang_cuoi": 159
+    },
+    "thuong": {
+      "so_file": 323,
+      "trang_dau": 1,
+      "trang_cuoi": 323
+    },
+    "trung": {
+      "so_file": 227,
+      "trang_dau": 1,
+      "trang_cuoi": 227
+    },
+    "ha": {
+      "so_file": 207,
+      "trang_dau": 1,
+      "trang_cuoi": 207
+    }
+  },
+  "cap_can_kiem_anh": 360,
+  "dong_notes": 1150,
+  "doan_khong_dong": 624,
+  "chu_han_trong_cap": 71264,
+  "am_tiet_viet": 96548,
+  "lam_sach_hai_dau": 13,
+  "tu_kiem": {
+    "seed": 20261211,
+    "tong_goc": 3222,
+    "n": 323,
+    "quy_tac": "ceil(10%); random.Random(seed).sample; giữ nguyên mẫu và ảnh chụp văn bản trước sửa",
+    "cap_co_loi_truoc_sua": 16,
+    "ti_le_loi_truoc_sua_pct": 4.953560371517028,
+    "wilson95_pct": [
+      3.0717864544153395,
+      7.894221025179476
+    ],
+    "OMISSION": 3,
+    "ADDITION": 6,
+    "MISSING": 7,
+    "cap_loi_da_xu_ly": 16,
+    "kiem_tren": "Hai luồng chữ; không có ảnh, không phải kiểm định độc lập; không đo lại tỷ lệ sau sửa"
+  },
+  "nguon_anh_pdf": "Đọc PDF Hán/Việt có sẵn trong Data/CV01_HVB_24/01_nguon; không sửa Data, không chép PDF/ảnh vào gói hay commit.",
+  "sha256_parallel_tsv": "6d8bd6066b462a044f7cdb398a8790c951bdeb3203e1ebf6fdfbddc6040319dd",
+  "soat_anh_uu_tien": {
+    "pham_vi": 80,
+    "da_xem": 60,
+    "chua_xem": 20,
+    "da_xem_van_Co": 2,
+    "con_Co_uu_tien": 22,
+    "ngoai_80_khong_soat": 338,
+    "cap_sua_OCR_Han": 52,
+    "cap_sua_OCR_Viet": 48,
+    "cap_co_MASK": 0
+  }
+}

@@ -31,43 +31,113 @@
   },
   {
     "path": "03_text_sach/han.txt",
-    "bytes": 217008,
-    "sha256": "018b101bffe6bb02eced577c8ab5844218da06a6e2edfc52c3fa895938bb56d6"
+    "bytes": 216981,
+    "sha256": "834d2f49f9baa3b08c9ad339ce969fb11eb112877e9d2230206a88c6e8f1433c"
   },
   {
     "path": "03_text_sach/viet.txt",
-    "bytes": 639154,
-    "sha256": "90711518d4deb89a402a66ecedb337d85be7e7a91c9a3f09471754eb2c3935cf"
+    "bytes": 639151,
+    "sha256": "a1a5432a71b90fa06938ab5a11f61affa28adad310b7afe065e0581c4d3167a3"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.tsv",
-    "bytes": 856162,
-    "sha256": "6d8bd6066b462a044f7cdb398a8790c951bdeb3203e1ebf6fdfbddc6040319dd"
+    "bytes": 856132,
+    "sha256": "f604235a937f10ad26f2de789390add6731792c50735abd0b63320a3b9894e6d"
   },
   {
     "path": "04_dong_hang/HVB_24_parallel.xlsx",
-    "bytes": 681169,
-    "sha256": "b695a20a3fe2be593bc2df79c6cbb0471d476da60ee5b097204fc0a1209bee69"
+    "bytes": 685852,
+    "sha256": "bc3ddbe48d79b36754a81624873d44800c2ff53c0178f50cf20213381f76526f"
   },
   {
     "path": "README.md",
-    "bytes": 6846,
-    "sha256": "7ed5502364d55e8b9a83b081d169f49dd89cbe037b3c6b6e74fb09e0b44735e0"
+    "bytes": 6844,
+    "sha256": "22c04e63a0d33cf6986caa3174969b89a083a0e9de0b52b57c1f4f3eacc443f1"
   },
   {
     "path": "doan_khong_dong.tsv",
-    "bytes": 286999,
-    "sha256": "11afdc29ec066a6adadb813b73b21d8b913cdf27dbe67c015c652d6017ead70c"
+    "bytes": 287212,
+    "sha256": "af0bb0240b8d8464d35ced963c29f7ae747447355760b1a8259a7c899b49e1c8"
   },
   {
     "path": "kiem_tra/README.md",
-    "bytes": 722,
-    "sha256": "a50c97c5f401d1369714c72afe3b58c0ffe0442893e4a2569863c4ce511d4365"
+    "bytes": 1083,
+    "sha256": "439745fa9bd6831c930b4b8c2718d3dcda89fad6d529bd2a531374945b102a1d"
+  },
+  {
+    "path": "kiem_tra/anh_01_20_export.log",
+    "bytes": 2303,
+    "sha256": "f2d15fe861a9ba93cfa9313fbaed8960b65aec234300d00b3acbf5412a086bd1"
+  },
+  {
+    "path": "kiem_tra/anh_01_20_rebuild.log",
+    "bytes": 4671,
+    "sha256": "79a47d2bcbf7793c6981de851a80c360935cc3d89356c003d5e42fb8aa61f187"
+  },
+  {
+    "path": "kiem_tra/anh_01_20_validate.log",
+    "bytes": 479,
+    "sha256": "7fe5ae46793d5191c795d6ca186e3610ce9c6e6e54f2f85e6f6015c1fbfdad54"
+  },
+  {
+    "path": "kiem_tra/anh_21_40_export.log",
+    "bytes": 2303,
+    "sha256": "eef969ecbfb6b780e1c238faa465d70daa849e1620b09f87e3ac1a0f12ac4ea8"
+  },
+  {
+    "path": "kiem_tra/anh_21_40_rebuild.log",
+    "bytes": 4671,
+    "sha256": "6227f1f4bf1f13fb429e618bdc1cd9352ca28c761f7826d42fc0fb2535e90fb4"
+  },
+  {
+    "path": "kiem_tra/anh_21_40_validate.log",
+    "bytes": 479,
+    "sha256": "7fe5ae46793d5191c795d6ca186e3610ce9c6e6e54f2f85e6f6015c1fbfdad54"
+  },
+  {
+    "path": "kiem_tra/anh_41_60_export.log",
+    "bytes": 2303,
+    "sha256": "dd15a427494130ed4df8050d2cd682a04513b8b6b1bd126fcdfcbae05561fe64"
+  },
+  {
+    "path": "kiem_tra/anh_41_60_rebuild.log",
+    "bytes": 4671,
+    "sha256": "75bc030e582f1bb99f8ac9c36642fe5076f49f0b81f94435cc0d4d09e5623f31"
+  },
+  {
+    "path": "kiem_tra/anh_41_60_validate.log",
+    "bytes": 479,
+    "sha256": "7fe5ae46793d5191c795d6ca186e3610ce9c6e6e54f2f85e6f6015c1fbfdad54"
+  },
+  {
+    "path": "kiem_tra/anh_61_80_export.log",
+    "bytes": 2301,
+    "sha256": "898f2fcee0615cf357bbdb82b231507d022e615f0fd91722c6d2069ab87be0ee"
+  },
+  {
+    "path": "kiem_tra/anh_61_80_rebuild.log",
+    "bytes": 4671,
+    "sha256": "150fa00fe015920f3e352d3df790b267a2594995026ca1d1c67704e03e51f993"
+  },
+  {
+    "path": "kiem_tra/anh_61_80_validate.log",
+    "bytes": 479,
+    "sha256": "7fe5ae46793d5191c795d6ca186e3610ce9c6e6e54f2f85e6f6015c1fbfdad54"
+  },
+  {
+    "path": "kiem_tra/anh_80_spec_goc.json",
+    "bytes": 32015,
+    "sha256": "183a344a46943317861b276fa2eb76f0294f1a415ece5ad235273dd1ba0a44b2"
   },
   {
     "path": "kiem_tra/bo_moc_trang_sau_gop.json",
     "bytes": 400,
     "sha256": "53f492d50847227af4ef6a60873ec8eb36585c1815ec60b781a0cc4731e81072"
+  },
+  {
+    "path": "kiem_tra/can_xem_anh_uu_tien.tsv",
+    "bytes": 55856,
+    "sha256": "5da7ebd2ce8a65d35c676888088223ba18a706d18ad4f72d19690d41056af102"
   },
   {
     "path": "kiem_tra/cham_10pct.json",
@@ -76,8 +146,8 @@
   },
   {
     "path": "kiem_tra/export24.log",
-    "bytes": 2023,
-    "sha256": "ecce417861590fe63e11974c440986381129fcaf5d8bd003259b57dcdd396423"
+    "bytes": 2301,
+    "sha256": "898f2fcee0615cf357bbdb82b231507d022e615f0fd91722c6d2069ab87be0ee"
   },
   {
     "path": "kiem_tra/khoi_phuc_ocr_nguyen_van.json",
@@ -85,9 +155,14 @@
     "sha256": "75945eb1d71ed5d5cf0253cfed6e5bba4b5e483535234c6d6eb96624fb5efabb"
   },
   {
+    "path": "kiem_tra/kiem_pham_vi_80.json",
+    "bytes": 296,
+    "sha256": "58439e6c17a7ae89bbd86d6d328a2dd35027cd59cd04b226b3d057a529f39dff"
+  },
+  {
     "path": "kiem_tra/lam_sach_dau_cuoi.tsv",
-    "bytes": 7273,
-    "sha256": "b7737167aa57456ed1ffb623240545a95db6441e987a678fb905b97b76e82a3a"
+    "bytes": 7271,
+    "sha256": "fb2d1e1d2386ef2ac335b92463c87968b89a3a6b6dabbf788cfb39da96b81400"
   },
   {
     "path": "kiem_tra/mau_10pct.json",
@@ -122,7 +197,7 @@
   {
     "path": "kiem_tra/rebuild_cuoi.log",
     "bytes": 4671,
-    "sha256": "7105c8758ff89e17e4ad0ee09b141b2b409e799795d3d8d2b3b2ba1e3352239f"
+    "sha256": "150fa00fe015920f3e352d3df790b267a2594995026ca1d1c67704e03e51f993"
   },
   {
     "path": "kiem_tra/rebuild_sau_ra_soat.log",
@@ -133,6 +208,11 @@
     "path": "kiem_tra/rebuild_sau_tu_kiem.log",
     "bytes": 4670,
     "sha256": "c0f27027a528b59c7d94372ed9f2d51c15c9c3b10409af7966b79f4de6915e59"
+  },
+  {
+    "path": "kiem_tra/soat_anh_80.json",
+    "bytes": 53952,
+    "sha256": "609986a108fed7deeabb3654122513e95c8bd785e155178c655207995b8fc78e"
   },
   {
     "path": "kiem_tra/soat_tay_nghi_van_validate.tsv",
@@ -151,22 +231,22 @@
   },
   {
     "path": "kiem_tra/validate_package.log",
-    "bytes": 733,
-    "sha256": "e3971f9cb2c51d6934d6892767c001a264412362d277ff82f04eafe3bd42e9a3"
+    "bytes": 479,
+    "sha256": "7fe5ae46793d5191c795d6ca186e3610ce9c6e6e54f2f85e6f6015c1fbfdad54"
   },
   {
     "path": "notes.xlsx",
-    "bytes": 570020,
-    "sha256": "bf6d2a04a15c1ba0361d97c5f68bdb40763ab90456a8bf9644c92e204253af68"
+    "bytes": 567030,
+    "sha256": "63c736cf96c5ac6d71bcc6cf27ffd9f175930b0f1b45a5d3125b80fd600d5b00"
   },
   {
     "path": "thong_ke.json",
-    "bytes": 2303,
-    "sha256": "dd15a427494130ed4df8050d2cd682a04513b8b6b1bd126fcdfcbae05561fe64"
+    "bytes": 2301,
+    "sha256": "898f2fcee0615cf357bbdb82b231507d022e615f0fd91722c6d2069ab87be0ee"
   },
   {
     "path": "tu_kiem_tra_10pct.tsv",
-    "bytes": 200476,
-    "sha256": "740ffdd436a47d9be5c22b00246ef4594be27dfa0138fc874e249a7138fa43d9"
+    "bytes": 200470,
+    "sha256": "c1f4e5e0799618916842ef4946bbf905530affe87d21ba2582c614d0788eb226"
   }
 ]

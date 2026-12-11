@@ -78,7 +78,7 @@
 24-205-51 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 賊將問整何故見反整曰勢而巳 |  lướng giác …hải như thế. |  | 
 24-205-52 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 賊遂車裂之 |  Giặc cho xe…ía, sé xác). | Giữ lời giải thích ngắn trong ngoặc về hình phạt xe xé xác. | 
 24-205-B1 | Nguyễn Hữu Chỉnh (阮有整) | BOV |  |  -Thơ Vịnh N… sự kỳ quản. | Dòng dẫn, chữ Hán OCR hỏng và phiên âm. | 
-24-205-53 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 扶黎滅鄭竞紛紛暮北朝南避…支事今其君轅音患車裂人也 |  ¶ Dịch nghĩ…ng hai mang. | Bài thơ; luồng Hán câu cuối có chữ lẫn/hỏng, chú âm nghĩa 轅 chép liền, cần ảnh. | Có
+24-205-53 | Nguyễn Hữu Chỉnh (阮有整) | 1-1 | 扶黎滅鄭竞紛紛暮北朝南避…支事今其君轅音患車裂人也 - 「胡慣切音患車裂人也」 ~ 竞=>竟;百心安可支事今其君=>百心安可事其君;轅音患車裂人也=>胡慣切音患車裂人也 | ¶ Dịch nghĩ…ng hai mang. ~ Nguuễn=>Nguyễn | Ảnh câu cuối ghi 百心安可事其君; OCR trộn chữ chú nhỏ vào chính văn. Chú âm 轘 là 胡慣切音患車裂人也, bản dịch lược, cắt riêng. Giữ nguyên thơ dịch. OCR Việt Nguuễn→Nguyễn (ảnh PDF ha tr.61). OCR Hán 竞→竟 (ảnh PDF Hán ha tr.73). OCR Hán 百心安可支事今其君→百心安可事其君 (ảnh PDF Hán ha tr.73). OCR Hán 轅音患車裂人也→胡慣切音患車裂人也 (ảnh PDF Hán ha tr.73). Đã xem ảnh PDF Việt ha tr.61; Hán cùng tập tr.73. |
 24-205-54 | Nguyễn Hữu Chỉnh (阮有整) | 1-n | 總評字挾風霜足爲千古烱戒…庶臣潘廷評奉閲臣綿寊奉閱 | ¶ TÔNG-BÌNH…Phụng duyệt, | Tổng bình và dòng ký cuối quyển 8. Cuối toàn đoạn/bài thơ/lời phê có dấu phẩy OCR; giữ ranh giới theo đơn vị trọn vẹn và cần xem ảnh dấu câu. | Có
 24-205-X1 | Nguyễn Hữu Chỉnh (阮有整) | BO | 們製越史總詠集卷九佳事補詠上十六首 |  | Tiêu đề quyển 9, giai sự bổ vịnh thượng. | 
 24-205-B2 | Nguyễn Hữu Chỉnh (阮有整) | BOV |  |  ¶ VIỆT.SỬ T…6 BÀI TRÊN # | Trang tiêu đề, tên dịch giả, dòng đầu trang và tiêu đề quyển 9. | 
@@ -95,7 +95,7 @@
 24-207-05 | Trẻ Phù Đổng (扶董兒) | 1-1 | 官軍従後 |  Quân quan theo sau. |  | 
 24-207-06 | Trẻ Phù Đổng (扶董兒) | 1-1 | 破賊于武寕山脚 |  Phá giặc tạ…núi Vũ Ninh. |  | 
 24-207-07 | Trẻ Phù Đổng (扶董兒) | 1-n | 贼自倒戈相攻死者甚衆 |  Giặc quay g…t rất nhiều. |  | 
-24-207-08 | Trẻ Phù Đổng (扶董兒) | 1-1 | 餘黨羅拜呼天將卽皆來烽 |  Bọn sống só…ồi xin hàng. | Chữ 烽 ở cuối vế Hán nghi OCR sai, cần ảnh. | Có
+24-207-08 | Trẻ Phù Đổng (扶董兒) | 1-1 | 餘黨羅拜呼天將卽皆來烽 ~ 來烽=>來降 | Bọn sống só…ồi xin hàng. ~ tưởng nhà=>tướng nhà | Ảnh ghi 降 (hàng), không phải 烽; bản Việt in tướng nhà giời. OCR Việt tưởng nhà→tướng nhà (ảnh PDF ha tr.67). OCR Hán 來烽→來降 (ảnh PDF Hán ha tr.77). Đã xem ảnh PDF Việt ha tr.67; Hán cùng tập tr.77. |
 24-207-09 | Trẻ Phù Đổng (扶董兒) | 1-1 | 小兒躍馬騰空而去 |  Đứa trẻ cởi…n khỏng mất. |  | 
 24-207-10 | Trẻ Phù Đổng (扶董兒) | 1-1 | 王命開所居園宅立廟祀之 |  |…ây miếu thờ. |  | 
 24-207-11 | Trẻ Phù Đổng (扶董兒) | 1-1 | 後李太祖封爲冲天神王 |  Đời sau, vu… Thần Vương. |  | 

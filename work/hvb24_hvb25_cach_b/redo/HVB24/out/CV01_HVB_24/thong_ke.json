@@ -56,11 +56,11 @@
       "trang_cuoi": 207
     }
   },
-  "cap_can_kiem_anh": 360,
+  "cap_can_kiem_anh": 340,
   "dong_notes": 1150,
-  "doan_khong_dong": 624,
-  "chu_han_trong_cap": 71264,
-  "am_tiet_viet": 96548,
+  "doan_khong_dong": 625,
+  "chu_han_trong_cap": 71256,
+  "am_tiet_viet": 96546,
   "lam_sach_hai_dau": 13,
   "tu_kiem": {
     "seed": 20261211,
@@ -80,16 +80,16 @@
     "kiem_tren": "Hai luồng chữ; không có ảnh, không phải kiểm định độc lập; không đo lại tỷ lệ sau sửa"
   },
   "nguon_anh_pdf": "Đọc PDF Hán/Việt có sẵn trong Data/CV01_HVB_24/01_nguon; không sửa Data, không chép PDF/ảnh vào gói hay commit.",
-  "sha256_parallel_tsv": "6d8bd6066b462a044f7cdb398a8790c951bdeb3203e1ebf6fdfbddc6040319dd",
+  "sha256_parallel_tsv": "f604235a937f10ad26f2de789390add6731792c50735abd0b63320a3b9894e6d",
   "soat_anh_uu_tien": {
     "pham_vi": 80,
-    "da_xem": 60,
-    "chua_xem": 20,
+    "da_xem": 80,
+    "chua_xem": 0,
     "da_xem_van_Co": 2,
-    "con_Co_uu_tien": 22,
+    "con_Co_uu_tien": 2,
     "ngoai_80_khong_soat": 338,
-    "cap_sua_OCR_Han": 52,
-    "cap_sua_OCR_Viet": 48,
+    "cap_sua_OCR_Han": 72,
+    "cap_sua_OCR_Viet": 66,
     "cap_co_MASK": 0
   }
 }
