@@ -21,7 +21,7 @@
 24-033-01 | Phụ: Lý Chiêu Hoàng (附昭皇) | 1-n | 附昭皇…禪于陳 | oÖQDo ¶ Phụ chép:…truyền ngôi cho nhà Trần. ~ oÖQDo => |  |
 24-033-X1 | Phụ: Lý Chiêu Hoàng (附昭皇) | BO | 臣綿寊奉閱 |  | Tên người duyệt (Miên Trinh), bản dịch không có lời bình tương ứng. |
 24-034-X1 | Quyển 2 | BO | 御製越史總詠集卷二帝主下三十首煚陳紀 |  | Tên quyển, đề mục. |
-24-034-B1 | Trần Thái Tông (陳太宗) | BOV |  | (70) Trần Thái-Tông…; m | Chú thích (70). |
+24-034-B0 | Quyển 2 | BOV |  | NGỰ-CHÊ VIỆT-SỬ TÔNG-VỊNH QUYỀN THỨ HAI…SỰ TÍCH VỀ ĐỜI NHÀ TRẦN | Tên quyển, người dịch, đề mục. |
 24-034-01 | Trần Thái Tông (陳太宗) | 1-n | 太尊史記本紀…承之次子也 | VUA TRẦN THÁI-TÔNG (70) -…con thứ của ông Trần-Thừa. | Ghép tiêu đề Việt. Rà nguyên văn: bỏ phép sửa OCR cũ Tao sách=>Sách; giữ chữ trong luồng, cần ảnh. | Có
 24-034-02 | Trần Thái Tông (陳太宗) | 1-1 | 昭皇辰…見而悦之 | Về đời vua Lý Chiêu-Hoàng…liền ưng ÿ. l ~ ưng ÿ. l=>ưng ÿ. |  |
 24-034-03 | Trần Thái Tông (陳太宗) | 1-1 | 帝隂以告守度 | Trần-Cảnh âm-thầm…Trẩn-Cảnh). L. ~ Cảnh). L.=>Cảnh). |  |
