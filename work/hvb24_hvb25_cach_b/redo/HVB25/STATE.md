@@ -39,3 +39,5 @@
 4. Chỉ cắt cặp ở dấu chấm/câu hỏi/chấm than (không cắt ở dấu phẩy, chấm phẩy). Câu Việt nối bằng dấu phẩy → gộp nhiều vế Hán.
 5. Đoạn bản dịch thêm (không có trong Hán) → bỏ, ghi `pilot/lo01_bo_khong_dong.tsv`. Bản dịch lược hẳn một vế Hán → cắt vế đó khỏi Hán, ghi note "đã cắt khỏi vế Hán (ghi notes)". Lược/thêm vài chữ → giữ, ghi note.
 6. Ghi lô `lo/loNN_*.tsv` (9 cột: id han_img viet_pdf section kieu han viet note can_kiem_anh), cập nhật dòng "Tiếp theo" ở trên.
+
+- Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1–100 (lũy kế 100/1406); đợt này DAT 90, OMISSION 5, ADDITION 5, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.

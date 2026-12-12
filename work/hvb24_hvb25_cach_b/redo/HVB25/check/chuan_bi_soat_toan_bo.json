@@ -7,5 +7,7 @@
   "tsv_khop_tung_byte": true,
   "sha256": "d1b2d37991fd4d7923ddf2d6d5fc33bd239b62a553475b4bb70264f6756cf8de",
   "sao_luu_pilot_lo": "Đã sao lưu và so hash từng tệp",
-  "xem_anh": "Chưa thử"
+  "xem_anh": "Đã mở trực tiếp H8; đã render và đọc PDF Việt trang 35, đọc được rõ",
+  "bon_buoc_chuan_bi": "Đạt",
+  "commit_sao_luu": "2985dde"
 }
