@@ -57,3 +57,5 @@
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 701–800 (lũy kế 800/1406); đợt này DAT 85, OMISSION 7, ADDITION 8, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
 
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 801–900 (lũy kế 900/1406); đợt này DAT 86, OMISSION 7, ADDITION 7, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
+
+- Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 901–1000 (lũy kế 1000/1406); đợt này DAT 81, OMISSION 5, ADDITION 14, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
