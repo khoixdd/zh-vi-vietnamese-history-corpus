@@ -1,0 +1,42 @@
+{
+  "da_soat": 1406,
+  "tong": 1406,
+  "nhan_truoc_sua": {
+    "DAT": 1224,
+    "ADDITION": 88,
+    "OMISSION": 94
+  },
+  "ti_le_loi_dong_truoc_sua_pct": 12.9445,
+  "loi_chu": {
+    "CHU_HAN": 2,
+    "MASK": 1,
+    "CHEP_VIET": 10
+  },
+  "thao_tac": {
+    "N": 343,
+    "V": 99,
+    "H": 99,
+    "HREP": 3,
+    "VREP": 10,
+    "MOVE": 2
+  },
+  "so_cap_thay_chu_hai_ve": 186,
+  "so_cap_co_thao_tac": 528,
+  "chua_chac": 34,
+  "chua_chac_co_nhan_loi": 7,
+  "so_cap_sau_sua": 1406,
+  "sheet_notes": {
+    "notes": 599,
+    "CAN_RA_SOAT": 379,
+    "CAN_KIEM_ANH": 34
+  },
+  "so_cap_quet_cung_kieu": 1406,
+  "so_cap_trung_mau_cung_kieu": 613,
+  "trang_thai_mau_141": {
+    "Đã sửa sau soát toàn bộ": 52,
+    "Không đổi": 89
+  },
+  "validate": "LỖI: không có; CẢNH BÁO: không có; 2 nghi vấn đã xem ảnh lại",
+  "hash_data_tsv": "d1b2d37991fd4d7923ddf2d6d5fc33bd239b62a553475b4bb70264f6756cf8de",
+  "hash_out_tsv": "ee08e60ace29f131d49717262e313109d34b26b71fec11f1a99ad54d5dee5679"
+}

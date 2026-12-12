@@ -4,23 +4,24 @@
  "so_dong_viet": 1406,
  "kieu_dong": {
   "1-n": 272,
-  "1-1": 734,
-  "n-1": 80,
+  "1-1": 733,
+  "n-1": 81,
   "n-n": 320
  },
- "cap_co_MASK": 8,
- "cap_can_kiem_anh": 71,
- "dong_notes": 219,
+ "cap_co_MASK": 7,
+ "cap_can_kiem_anh": 34,
+ "dong_notes": 599,
  "loai_notes": {
-  "Sai số": 4,
+  "Soát toàn bộ (Codex; xem ghi chú và biên bản)": 528,
+  "Sai số": 11,
   "Khác biệt Hán–dịch (tên, số, chức danh)": 84,
   "Bản dịch lược một vế Hán (đã cắt vế Hán)": 29,
-  "Bản dịch lược chi tiết": 46,
+  "Bản dịch lược chi tiết": 47,
   "Bản dịch thêm/diễn rộng": 97,
   "Lệch nghĩa giữa Hán và bản dịch": 1
  },
- "doan_khong_dong": 181,
+ "doan_khong_dong": 379,
  "so_tieu_su_section": 118,
- "chu_han_trong_cap": 39402,
- "am_tiet_viet": 47657
+ "chu_han_trong_cap": 38869,
+ "am_tiet_viet": 46676
 }

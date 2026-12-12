@@ -1,0 +1,14 @@
+{
+  "so_cap_truoc": 1406,
+  "so_cap_sau": 1406,
+  "so_cap_co_thao_tac": 528,
+  "thao_tac": {
+    "N": 343,
+    "V": 99,
+    "H": 99,
+    "HREP": 3,
+    "VREP": 10,
+    "MOVE": 2
+  },
+  "doan_cat_bo": 198
+}

@@ -1,0 +1,10 @@
+== redo/HVB25/out/CV01_HVB_25: 1406 cặp
+LỖI: không có
+CẢNH BÁO: không có
+CẶP NGHI VẤN cần soát: 2
+  [218] tỉ lệ âm tiết/chữ 0.44
+     H: 阮德亮公（初名漢御竿改為劣亮）青威耕獲人
+     V: NGUYỄN-ĐỨC-LƯỢNG Người làng Canh-Hoạch, huyện Thanh-Oai, tỉnh Hà-Nội.
+  [576] nhãn 條/mốc trang trong vế Hán
+     H: 没後有以文祭云蓋世文章推之爲庭元一舉古今科目之所無満腔忠義發之爲一封書十條斧鉞奸雄於既死
+     V: Sau khi ông mất, trong văn tế có câu rằng : Nghĩa là : Lấy tột bực văn chương, một phen thi đỗ Đình - Nguyên, nổi tiếng 

@@ -1,0 +1,9 @@
+{
+  "idempotent": true,
+  "so_tep_hash_khop": 43,
+  "khong_thay_chu_ngoai_OPS": true,
+  "mau_141_giu_nguyen_6_cot_cu": true,
+  "backup_khop_commit_main": true,
+  "tsv_text_xlsx_khop": true,
+  "Data_khong_thay_doi": true
+}

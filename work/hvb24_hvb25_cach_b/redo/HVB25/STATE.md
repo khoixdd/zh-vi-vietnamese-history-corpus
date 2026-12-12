@@ -1,4 +1,6 @@
 # Trạng thái làm lại HVB25
+
+- XONG SOÁT TOÀN BỘ 12/12/2026 trên nhánh hvb25-soat-toan-bo. Đã xem ảnh 1.406/1.406 cặp, áp sửa, xuất lại, validate đạt. Còn 34 cặp CHƯA CHẮC để người kiểm xem tiếp. Chi tiết mới nhất ở cuối tệp và out/CV01_HVB_25/README.md.
 - Lô xong: pilot (tiểu sử 1–10: Hán ảnh 1–8 phải, Việt tr.20–35 giữa).
 - Lô xong: lo03 (tiểu sử 11–15; Hán ảnh 8 trái → 12 trái cột 5 「…諸子爭立」; Việt tr.35 → 41 hết).
 - Lô xong: lo04 (Đàm Thận Huy hết → Nguyễn Đức Lượng 「…土虫已培之矣」 Hán ảnh 16 phải cột 7; Việt tr.47 「…mối đã đùn lên lấp kín.」).
@@ -69,3 +71,14 @@
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1301–1400 (lũy kế 1400/1406); đợt này DAT 87, OMISSION 4, ADDITION 9, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
 
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1401–1406 (lũy kế 1406/1406); đợt này DAT 3, OMISSION 3, ADDITION 0, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
+
+## Kết thúc lượt soát toàn bộ 12/12/2026
+
+- Đã xem ảnh hai phía đủ 1.406 cặp. Trước sửa DAT 1.224, OMISSION 94, ADDITION 88, MISSING 0. Tỷ lệ lỗi dóng được chấm trên toàn bộ là 182/1.406 = 12,94%, gồm 7 phán đoán nhãn lỗi còn CHƯA CHẮC.
+- Lỗi chữ CHEP_VIET 10, CHU_HAN 2, MASK 1. Thao tác V 99, H 99, VREP 10, HREP 3, MOVE 2, DROP 0, N 343. Có 186 cặp thay chữ hai vế và 528 cặp có thao tác kể cả ghi chú/cờ.
+- Đã chạy b_sua_soat_toan_bo.py từ bản sao trước soát, xuất b_export.py, rà cùng kiểu đủ 1.406 cặp và lưu 613 cặp trúng mẫu trong check/soat_toan_bo_cung_kieu.tsv. 198 đoạn cắt có nguyên văn và lý do trong lo/lo35_soat_toan_bo_bo.tsv.
+- Đầu ra 1.406 cặp. Notes 599 dòng, CAN_RA_SOAT 379 đoạn, CAN_KIEM_ANH 34 cặp. Còn 7 cặp với 9 token [MASK].
+- Validate LỖI: không có, CẢNH BÁO: không có. Đã xem lại cả 2 nghi vấn dòng 218 và 576, lưu quyết định trong check/nghi_van_validate_soat_toan_bo.tsv.
+- Kiểm chứng chạy lại 43 tệp khớp hash, bảo toàn chữ ngoài OPS, TSV/text/XLSX khớp, bản sao lưu khớp commit main d55f8ce. Mẫu 141 giữ nguyên 6 cột lịch sử, chỉ cập nhật 2 cột cuối, 52 Đã sửa sau soát toàn bộ và 89 Không đổi. Trạng thái Đã sửa tính cả ghi chú/cờ.
+- Gói làm việc dùng liên kết nguồn chỉ đọc tới Data để validate. Liên kết được bỏ qua bởi .gitignore, ảnh/PDF/render không nằm trong commit.
+- Còn 34 cặp CHƯA CHẮC và cần lượt kiểm đo chất lượng sau sửa. Đây là kết quả lượt soát Codex. Danh sách cặp chưa chắc ở README mục 6 và biên bản check/soat_toan_bo.tsv.

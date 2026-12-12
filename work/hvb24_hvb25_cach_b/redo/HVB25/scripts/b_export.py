@@ -3,12 +3,19 @@
 Thứ tự cặp = thứ tự bản Hán: lô chính theo số lô; lô bổ sung (phú 掖庭羊車賦, câu đối 四目) chèn sau cặp cuối cùng của cùng tiểu sử."""
 import csv, json, re, collections, sys
 from pathlib import Path
+from os.path import relpath
 import openpyxl
 from openpyxl.styles import Font, Alignment
 
 B = Path(__file__).resolve().parents[1]
 OUT = B / 'out/CV01_HVB_25'
 DOC = 'Đăng khoa lục sưu giảng (登科錄搜講)'
+
+# Nguồn chỉ đọc trong checkout; không chép/commit PDF hay ảnh vào bản làm việc.
+source = B.parents[3] / 'Data/CV01_HVB_25/01_nguon'
+source_link = OUT / '01_nguon'
+if source.is_dir() and not source_link.exists():
+    source_link.symlink_to(relpath(source, OUT), target_is_directory=True)
 
 
 def read(f):
@@ -60,6 +67,7 @@ wb.save(OUT / '04_dong_hang/HVB_25_parallel.xlsx')
 
 # notes.xlsx
 PAT = [
+    (r'\[Soát toàn bộ:', 'Soát toàn bộ (Codex; xem ghi chú và biên bản)'),
     (r'[Ll]ệch nghĩa', 'Lệch nghĩa giữa Hán và bản dịch'),
     (r'[Ss]ai số|dịch thành', 'Sai số'),
     (r'đã cắt khỏi vế Hán|cắt khỏi vế Hán', 'Bản dịch lược một vế Hán (đã cắt vế Hán)'),
