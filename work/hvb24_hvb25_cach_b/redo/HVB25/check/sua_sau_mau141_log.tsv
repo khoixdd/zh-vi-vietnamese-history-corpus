@@ -1,0 +1,25 @@
+id	loai	chuoi_hoac_cap_gop	thay	can_cu
+25-061-06	MERGE	25-061-07		Không cắt cặp ở dấu phẩy: câu Việt của 25-061-06 chưa hết, 25-061-07 viết tiếp bằng chữ thường.
+25-062-05	MERGE	25-062-06		Không cắt cặp ở dấu phẩy: câu Việt của 25-062-05 chưa hết, 25-062-06 viết tiếp bằng chữ thường.
+25-062-13	MERGE	25-062-14		Không cắt cặp ở dấu phẩy: câu Việt của 25-062-13 chưa hết, 25-062-14 viết tiếp bằng chữ thường.
+25-062-16	MERGE	25-062-17		Không cắt cặp ở dấu phẩy: câu Việt của 25-062-16 chưa hết, 25-062-17 viết tiếp bằng chữ thường.
+25-062-19	MERGE	25-062-20		Không cắt cặp ở dấu phẩy: câu Việt của 25-062-19 chưa hết, 25-062-20 viết tiếp bằng chữ thường.
+25-065-06	MERGE	25-065-07		Không cắt cặp ở dấu phẩy: câu Việt của 25-065-06 chưa hết, 25-065-07 viết tiếp bằng chữ thường.
+25-066-01	MERGE	25-066-02		Không cắt cặp ở dấu phẩy: câu Việt của 25-066-01 chưa hết, 25-066-02 viết tiếp bằng chữ thường.
+25-070-01	MERGE	25-070-02		Không cắt cặp ở dấu phẩy: câu Việt của 25-070-01 chưa hết, 25-070-02 viết tiếp bằng chữ thường.
+25-071-04	MERGE	25-071-05		Không cắt cặp ở dấu phẩy: câu Việt của 25-071-04 chưa hết, 25-071-05 viết tiếp bằng chữ thường.
+25-074-04	MERGE	25-074-05		Không cắt cặp ở dấu phẩy: câu Việt của 25-074-04 chưa hết, 25-074-05 viết tiếp bằng chữ thường.
+25-074-16	MERGE	25-074-17		Không cắt cặp ở dấu phẩy: câu Việt của 25-074-16 chưa hết, 25-074-17 viết tiếp bằng chữ thường.
+25-074-18	MERGE	25-074-19		Không cắt cặp ở dấu phẩy: câu Việt của 25-074-18 chưa hết, 25-074-19 viết tiếp bằng chữ thường.
+25-079-04	MERGE	25-079-05		Không cắt cặp ở dấu phẩy: câu Việt của 25-079-04 chưa hết, 25-079-05 viết tiếp bằng chữ thường.
+25-079-14	MERGE	25-079-15		Không cắt cặp ở dấu phẩy: câu Việt của 25-079-14 chưa hết, 25-079-15 viết tiếp bằng chữ thường.
+25-081-06	MERGE	25-081-07		Không cắt cặp ở dấu phẩy: câu Việt của 25-081-06 chưa hết, 25-081-07 viết tiếp bằng chữ thường.
+25-081-08	MERGE	25-081-09		Không cắt cặp ở dấu phẩy: câu Việt của 25-081-08 chưa hết, 25-081-09 viết tiếp bằng chữ thường.
+25-086-05	MERGE	25-086-06		Không cắt cặp ở dấu phẩy: câu Việt của 25-086-05 chưa hết, 25-086-06 viết tiếp bằng chữ thường.
+25-087-02	MERGE	25-087-03		Không cắt cặp ở dấu phẩy: câu Việt của 25-087-02 chưa hết, 25-087-03 viết tiếp bằng chữ thường.
+25-100-02	MERGE	25-100-03		Không cắt cặp ở dấu phẩy: câu Việt của 25-100-02 chưa hết, 25-100-03 viết tiếp bằng chữ thường.
+25-102-24	MERGE	25-102-25		Không cắt cặp ở dấu phẩy: câu Việt của 25-102-24 chưa hết, 25-102-25 viết tiếp bằng chữ thường.
+25-022-17	V	 Bà cứ nói		"ADDITION: Hán 公曰何害 chỉ có lời hỏi lại; ""Bà cứ nói"" bản dịch thêm (ảnh Việt PDF 49)."
+25-102-33	V	 ngày qua tháng lại, sức học gấp trăm gấp nghìn lần người khác,		ADDITION: so sánh sức học bản dịch thêm, Hán không có (ảnh Việt PDF 192).
+25-102-33	V	 dễ dàng như người thò vào túi lấy của vậy		ADDITION: hình ảnh so sánh bản dịch thêm (ảnh Việt PDF 192).
+25-102-33	H	聰明異常		OMISSION: bản dịch không dịch 聰明異常 (chỉ dịch 學業大進).

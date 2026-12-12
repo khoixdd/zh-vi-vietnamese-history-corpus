@@ -1,22 +1,22 @@
 # CV01 — HVB_25: Đăng khoa lục sưu giảng (登科錄搜講)
 
-Bản làm lại ngày 11/12/2026, thay cho bản đã bị trả về (giáo viên chấm mẫu 151 cặp, 143 cặp lỗi). Toàn bộ cặp được dóng lại từ đầu theo từng tiểu sử. Không dùng lại cặp nào của bản cũ.
+Bản làm lại ngày 11/12/2026, thay cho bản đã bị trả về (giáo viên chấm mẫu 151 cặp, 143 cặp lỗi). Toàn bộ cặp được dóng lại từ đầu theo từng tiểu sử. Không dùng lại cặp nào của bản cũ. Ngày 12/12/2026 bản này được soát lại toàn bộ 1.406 cặp có xem ảnh (Codex), đo lại bằng mẫu mới 141 cặp (Claude) rồi sửa tiếp (mục 6).
 
 ## 1. Kết quả
 
 | Mục | Số liệu |
 |---|---:|
-| Số cặp Hán–Việt | 1.406 |
-| Số dòng Hán (`03_text_sach/han.txt`) | 1.406 |
-| Số dòng Việt (`03_text_sach/viet.txt`) | 1.406 |
-| Kiểu dóng 1-1 / 1-n / n-1 / n-n | 733 / 272 / 81 / 320 |
+| Số cặp Hán–Việt | **1.386** |
+| Số dòng Hán (`03_text_sach/han.txt`) | 1.386 |
+| Số dòng Việt (`03_text_sach/viet.txt`) | 1.386 |
+| Kiểu dóng 1-1 / 1-n / n-1 / n-n | 717 / 269 / 77 / 323 |
 | Số mục (tiểu sử, truyện, bài phú) | 118 |
-| Chữ Hán trong các cặp | 38.869 |
-| Âm tiết Việt trong các cặp | 46.676 |
+| Chữ Hán trong các cặp | 38.865 |
+| Âm tiết Việt trong các cặp | 46.650 |
 | Cặp còn `[MASK]` (số token `[MASK]`) | 7 (9) |
 | Cặp gắn cờ cần xem ảnh (`can_kiem_anh`) | 34 |
-| Dòng trong sheet `notes` | 599 |
-| Đoạn không dóng, có ghi lý do (sheet `CAN_RA_SOAT`) | 379 |
+| Dòng trong sheet `notes` | 596 |
+| Đoạn không dóng, có ghi lý do (sheet `CAN_RA_SOAT`) | 383 |
 
 Tệp `04_dong_hang/HVB_25_parallel.tsv` là UTF-8, mỗi dòng có dạng `Hán<TAB>Việt`, không có dòng tiêu đề. Sheet `DONG_HANG` của `HVB_25_parallel.xlsx` giống hệt TSV, có thêm hàng tiêu đề `Hán`/`Việt`. Sheet `TRA_CUU` ghi cho từng dòng: mã cặp, ảnh Hán, trang PDF Việt, mục, kiểu dóng, ghi chú và cờ cần xem ảnh.
 
@@ -73,8 +73,8 @@ Bản PDF Việt có các lỗi sau:
 - Lỗi dịch không sửa trong cột Việt.
 
 **`notes.xlsx` gồm ba sheet**
-- `notes`: 599 dòng. Các cột: Tên tài liệu, Câu Hán, Câu Việt, Loại lỗi, Bản chỉnh sửa, Dòng trong file dóng hàng, Mã cặp, Ghi chú.
-- `CAN_RA_SOAT`: 379 đoạn không dóng hoặc đã cắt khỏi cặp, mỗi đoạn có lý do.
+- `notes`: 596 dòng. Các cột: Tên tài liệu, Câu Hán, Câu Việt, Loại lỗi, Bản chỉnh sửa, Dòng trong file dóng hàng, Mã cặp, Ghi chú.
+- `CAN_RA_SOAT`: 383 đoạn không dóng hoặc đã cắt khỏi cặp, mỗi đoạn có lý do.
 - `CAN_KIEM_ANH`: 34 cặp còn chỗ đọc ảnh chưa chắc.
 
 ## 5. Công cụ và vai trò của trợ lý AI
@@ -83,6 +83,7 @@ Bản PDF Việt có các lỗi sau:
   - `render.sh`: cắt ảnh trang Hán và Việt.
   - `b_make.py`: cắt vế Hán theo mốc và kiểm tra tính liền mạch.
   - `b_tra_dithe.py`: trả dị thể về dạng văn bản Việt Điển.
+  - `b_sua_soat_toan_bo.py`, `b_sua_sau_mau141.py`: áp các sửa của lượt soát toàn bộ và của mẫu đo sau sửa, có log.
   - `b_export.py`: xuất TSV, XLSX, notes.
 - openpyxl dùng để ghi Excel. Không chạy OCR hay API mới cho bản làm lại này.
 - **Trợ lý AI (Claude):**
@@ -90,6 +91,7 @@ Bản PDF Việt có các lỗi sau:
   - chép vế Việt theo ảnh, viết script, rà cặp nghi vấn;
   - chấm mẫu tự kiểm tra.
 - **Codex, lượt soát toàn bộ 12/12/2026:** đối chiếu 1.406 cặp với ảnh hai phía và ranh giới; ghi từng quyết định, sửa bằng `b_sua_soat_toan_bo.py` luôn đọc từ bản sao trước soát; xuất lại và validate. Chỉ sửa lỗi chép theo ảnh, không sửa nghĩa bản dịch.
+- **Claude, đo sau sửa 12/12/2026:** chấm mẫu mới 141 cặp trên bản sau soát toàn bộ, gộp các cặp bị cắt ở dấu phẩy, sửa 2 lỗi trong mẫu.
 - Đầu ra của AI không mặc nhiên được coi là đúng. Những chỗ chưa chắc được giữ trong cột `note`, trong `CAN_KIEM_ANH` hoặc ghi `[MASK]`. Không dùng AI để dịch bù phần thiếu.
 
 ## 6. Tự kiểm tra
@@ -145,7 +147,7 @@ Có 3 cặp lệch nhẹ: bản dịch tóm lược hoặc thêm một vế ng�
 | DROP | 0 |
 | N | 343 |
 
-Có 528 cặp thay chữ, ranh giới, ghi chú hoặc cờ; riêng 186 cặp có thay chữ trong hai vế. 198 đoạn cắt được ghi nguyên văn và lý do trong `lo/lo35_soat_toan_bo_bo.tsv`; không bỏ cả cặp. N chỉ ghi chú/cờ, không sửa chữ. Dữ liệu sau sửa vẫn 1406 cặp, 34 cờ Có, 7 cặp còn [MASK]. Cờ cũ đã đọc rõ được bỏ; chỗ chưa chắc giữ Có.
+Có 528 cặp thay chữ, ranh giới, ghi chú hoặc cờ; riêng 186 cặp có thay chữ trong hai vế. 198 đoạn cắt được ghi nguyên văn và lý do trong `lo/lo35_soat_toan_bo_bo.tsv`; không bỏ cả cặp. N chỉ ghi chú/cờ, không sửa chữ. Ngay sau lượt này dữ liệu vẫn 1.406 cặp, 34 cờ Có, 7 cặp còn [MASK] (số cặp cuối cùng là 1.386, xem phần đo sau sửa). Cờ cũ đã đọc rõ được bỏ; chỗ chưa chắc giữ Có.
 
 Còn 34 cặp **CHƯA CHẮC**; 7 cặp trong số đó được chấm nhãn lỗi theo phán đoán tốt nhất và nằm trong tỷ lệ trước sửa. Không cắt hay thay chữ ở các cặp này; chỉ ghi chú để người kiểm xem tiếp:
 
@@ -172,27 +174,34 @@ Còn 34 cặp **CHƯA CHẮC**; 7 cặp trong số đó được chấm nhãn l�
 | 610 | 25-052-02 | 42 / 92 | DAT |
 | 611 | 25-052-03 | 42 / 92 | DAT |
 | 720 | 25-056-09 | 50 / 103 | DAT |
-| 786 | 25-062-06 | 54 / 111 | OMISSION |
-| 912 | 25-073-06 | 65–66 / 134 | DAT |
-| 940 | 25-075-04 | 68 / 138 | DAT |
-| 997 | 25-080-04 | 72–73 / 147 | DAT |
-| 1004 | 25-080-11 | 73 / 147 | ADDITION |
-| 1005 | 25-080-12 | 73 / 147 | OMISSION |
-| 1068 | 25-082-10 | 78 / 156 | DAT |
-| 1077 | 25-082-19 | 79 / 156 | OMISSION |
-| 1123 | 25-083-13 | 82 / 163–164 | OMISSION |
-| 1297 | 25-102-30 | 96 / 191–192 | DAT |
-| 1324 | 25-104-13 | 98 / 195 | OMISSION |
-| 1375 | 25-113-02 | 101 / 201 | OMISSION |
-| 1395 | 25-115-15 | 102 / 203–204 | DAT |
+| 784 | 25-062-06 (đã gộp vào 25-062-05) | 54 / 111 | OMISSION |
+| 903 | 25-073-06 | 65–66 / 134 | DAT |
+| 928 | 25-075-04 | 68 / 138 | DAT |
+| 983 | 25-080-04 | 72–73 / 147 | DAT |
+| 990 | 25-080-11 | 73 / 147 | ADDITION |
+| 991 | 25-080-12 | 73 / 147 | OMISSION |
+| 1052 | 25-082-10 | 78 / 156 | DAT |
+| 1061 | 25-082-19 | 79 / 156 | OMISSION |
+| 1107 | 25-083-13 | 82 / 163–164 | OMISSION |
+| 1277 | 25-102-30 | 96 / 191–192 | DAT |
+| 1304 | 25-104-13 | 98 / 195 | OMISSION |
+| 1355 | 25-113-02 | 101 / 201 | OMISSION |
+| 1375 | 25-115-15 | 102 / 203–204 | DAT |
 
 Đã rà đủ 1.406 cặp sau sửa theo kiểu lời bàn, nguyên nhân thêm, chuỗi thao tác, [MASK] và cờ; 613 cặp trúng mẫu được ghi trong `check/soat_toan_bo_cung_kieu.tsv`. Đây là rà từ khóa kết hợp biên bản ảnh đã xem, không phải mẫu kiểm mới. Hai nghi vấn validate đã xem lại: dòng 218 là chú thích tên ngắn (còn cờ chữ nhỏ); dòng 576 có 十條 trong văn tế, không phải nhãn/mốc trang. Validate: **LỖI: không có; CẢNH BÁO: không có**.
 
-Mẫu 141 cặp giữ nguyên mã, thứ tự, hai vế lúc rút, nhãn và ghi chú cũ; chỉ hai cột cuối được cập nhật: Đã sửa sau soát toàn bộ: 52, Không đổi: 89. Trạng thái Đã sửa gồm cả sửa ghi chú/cờ.
+Mẫu 141 cặp giữ nguyên mã, thứ tự, hai vế lúc rút, nhãn và ghi chú cũ; chỉ hai cột cuối được cập nhật theo bản cuối: Không đổi: 86, Đã sửa sau soát toàn bộ: 51, Đã gộp vào cặp trước (sau mẫu 141): 3, Đã sửa sau mẫu 141: 1. Trạng thái Đã sửa gồm cả sửa ghi chú/cờ. Số dòng trong bảng 34 cặp CHƯA CHẮC ở trên là số dòng của bản cuối.
 
 **Đây là lượt soát của Codex và số lỗi trước sửa trên toàn bộ; chưa phải mẫu đo sau sửa.** Không suy ra tỷ lệ lỗi còn lại bằng 0 từ validate. Chưa có chuyên gia Hán Nôm kiểm lại 34 chỗ chưa chắc hay đo chất lượng sau sửa.
 
-Gói làm việc dùng liên kết `01_nguon` tới nguồn chỉ đọc trong `Data/CV01_HVB_25`; `b_export.py` tự tạo khi nguồn có sẵn. Liên kết, ảnh/PDF và ảnh render không được commit. Khi mang gói ra ngoài checkout phải kèm bộ nguồn đã có, không đổi nguồn.
+**Đo sau sửa (Claude, 12/12/2026)**
+- Rút mẫu mới **141 cặp** trên bản sau soát toàn bộ (1.406 cặp) bằng `random.seed(20261213); random.sample(range(1406), 141)`. **Seed: 20261213.** Chấm theo chuẩn chặt như trên, đọc hai vế cùng các đoạn đã cắt của từng cặp; mở ảnh ở cặp nghi vấn.
+- Kết quả: **2/141 = 1,4%** (Wilson 95%: 0,4–5,0%), cả hai là ADDITION: 25-022-17 (bản dịch thêm "Bà cứ nói" sau 公曰何害) và 25-102-33 (bản dịch thêm câu so sánh sức học, Hán không có; vế Hán 聰明異常 không được dịch). Nếu tính cả 4 cặp sát ngưỡng (thêm vài chữ như "thiên hạ không hai", "là do thất-tiết"): **6/141 = 4,3%** (Wilson 95%: 2,0–9,0%).
+- Giới hạn: người chấm là người đã dóng bản gốc (không phải các sửa của Codex); lượt chấm này không mở ảnh cho mọi cặp nên không đo lỗi chép chữ. Nên đọc tỷ lệ lỗi sau soát toàn bộ là **khoảng 2–4%**.
+- **Sửa sau mẫu** (`b_sua_sau_mau141.py`, log `check/sua_sau_mau141_log.tsv` trong bản làm việc):
+  1. Sửa 2 cặp lỗi trên theo ảnh Việt PDF 49 và 192; phần cắt ghi trong `CAN_RA_SOAT`.
+  2. Gộp **20 chỗ vế Việt bị cắt ở dấu phẩy** (câu Việt của cặp trước chưa hết, cặp sau viết tiếp bằng chữ thường, vd. "Quan trường khen ngợi," / "lấy ông đỗ.") vào cặp trước, kiểu n-n. Số cặp còn **1.386**.
+  - Mẫu không rút lại sau khi sửa.
 
 **Giới hạn**
 - Cả hai lượt chấm đều do AI. Chưa có chuyên gia Hán Nôm chấm.
@@ -206,9 +215,9 @@ CV01_HVB_25/
 ├── 01_nguon/viet/       DKLSG_viet.pdf
 ├── 02_ocr_tho/han/      han_ocr_tho_theo_trang.txt (văn bản Việt Điển 359, mốc =====page N=====)
 ├── 02_ocr_tho/viet/     viet_ocr_tho_theo_trang.txt (OCR Tesseract, mốc =====page N=====)
-├── 03_text_sach/        han.txt, viet.txt (1.406 dòng, khớp từng dòng với TSV)
+├── 03_text_sach/        han.txt, viet.txt (1.386 dòng, khớp từng dòng với TSV)
 ├── 04_dong_hang/        HVB_25_parallel.tsv, HVB_25_parallel.xlsx (DONG_HANG, TRA_CUU)
-├── notes.xlsx           notes (599), CAN_RA_SOAT (379), CAN_KIEM_ANH (34)
+├── notes.xlsx           notes (596), CAN_RA_SOAT (383), CAN_KIEM_ANH (34)
 ├── tu_kiem_tra_10pct.tsv
 └── README.md
 ```
