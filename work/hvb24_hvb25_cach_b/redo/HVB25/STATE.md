@@ -63,3 +63,5 @@
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1001–1100 (lũy kế 1100/1406); đợt này DAT 85, OMISSION 8, ADDITION 7, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
 
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1101–1200 (lũy kế 1200/1406); đợt này DAT 83, OMISSION 10, ADDITION 7, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
+
+- Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1201–1300 (lũy kế 1300/1406); đợt này DAT 82, OMISSION 3, ADDITION 15, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
