@@ -41,3 +41,5 @@
 6. Ghi lô `lo/loNN_*.tsv` (9 cột: id han_img viet_pdf section kieu han viet note can_kiem_anh), cập nhật dòng "Tiếp theo" ở trên.
 
 - Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 1–100 (lũy kế 100/1406); đợt này DAT 90, OMISSION 5, ADDITION 5, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
+
+- Soát toàn bộ 12/12/2026: đã xem ảnh hai bên dòng 101–200 (lũy kế 200/1406); đợt này DAT 94, OMISSION 5, ADDITION 1, MISSING 0. Chưa sửa dữ liệu, chờ soát hết.
